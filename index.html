@@ -133,7 +133,7 @@
   <header class="sticky top-0 z-40 bg-charcoal/95 backdrop-blur-md border-b border-parchgold/20">
     <div class="max-w-5xl mx-auto px-3 sm:px-5 py-2.5 flex items-center justify-between gap-2">
       <!-- 左侧：实时像素头像徽章 + 角色基础状态 -->
-      <button id="btn-open-creator" title="点击打开像素捏人与身世设定" class="flex items-center gap-2.5 pl-1.5 pr-3 py-1 rounded-xl bg-slatebox hover:bg-slatesoft border border-slate-700/80 hover:border-parchgold/55 transition cursor-pointer active:scale-95 min-w-0 shrink">
+      <button id="btn-open-creator" type="button" title="点击打开像素捏人与身世设定" class="flex items-center gap-2.5 pl-1.5 pr-3 py-1 rounded-xl bg-slatebox hover:bg-slatesoft border border-slate-700/80 hover:border-parchgold/55 transition cursor-pointer active:scale-95 min-w-0 shrink">
         <canvas id="header-avatar-canvas" width="36" height="36" class="pixel-canvas w-9 h-9 rounded-lg bg-[#10131c] border border-slate-700 shrink-0"></canvas>
         <div class="text-left min-w-0">
           <div class="flex items-center gap-1.5">
@@ -150,12 +150,12 @@
 
       <!-- 居中：桌面端三视图导航 -->
       <nav class="hidden md:flex items-center gap-1 bg-[#13161f] p-1 rounded-xl border border-slate-800/90">
-        <button data-tab="theater" class="nav-btn-desktop px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer">🏮 像素剧场与照料</button>
-        <button data-tab="sync" class="nav-btn-desktop px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer flex items-center gap-1.5">
+        <button type="button" data-tab="theater" class="nav-btn-desktop px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer">🏮 像素剧场与照料</button>
+        <button type="button" data-tab="sync" class="nav-btn-desktop px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer flex items-center gap-1.5">
           <span>📊 表格同步与核对</span>
           <span id="badge-anomaly-desktop" class="hidden px-1.5 py-0.5 rounded-full bg-amber-500 text-charcoal text-[10px] font-mono">0</span>
         </button>
-        <button data-tab="archive" class="nav-btn-desktop px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer flex items-center gap-1.5">
+        <button type="button" data-tab="archive" class="nav-btn-desktop px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer flex items-center gap-1.5">
           <span>🕯️ 往日残卷与墓园</span>
           <span id="badge-grave-desktop" class="hidden px-1.5 py-0.5 rounded-full bg-slate-700 text-slate-200 text-[10px] font-mono">0</span>
         </button>
@@ -163,18 +163,18 @@
 
       <!-- 右侧：快捷同步 + 音效开关 + 设定与GAS云端 -->
       <div class="flex items-center gap-1.5 shrink-0">
-        <button id="btn-quick-sync" title="一键同步 SpendPulse & STEADY 表格" class="flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl bg-parchgold/15 hover:bg-parchgold/25 border border-parchgold/45 text-parchgold text-xs font-semibold transition cursor-pointer active:scale-95">
+        <button id="btn-quick-sync" type="button" title="一键同步 SpendPulse & STEADY 表格" class="flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl bg-parchgold/15 hover:bg-parchgold/25 border border-parchgold/45 text-parchgold text-xs font-semibold transition cursor-pointer active:scale-95">
           <svg id="icon-quick-sync" class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
           </svg>
           <span class="hidden sm:inline">同步表格</span>
         </button>
 
-        <button id="btn-audio-master" title="音效与 8-bit 晚安八音盒开关" class="p-2 rounded-xl bg-slatebox hover:bg-slatesoft border border-slate-700/80 text-parchink transition cursor-pointer active:scale-95">
-          <span id="ui-audio-icon" class="text-sm leading-none block">🔇</span>
+        <button id="btn-audio-master" type="button" title="主音效开关" class="p-2 rounded-xl bg-slatebox hover:bg-slatesoft border border-slate-700/80 text-parchink transition cursor-pointer active:scale-95">
+          <span id="ui-audio-icon" class="text-sm leading-none block">🔊</span>
         </button>
 
-        <button id="btn-open-settings" title="设定与 GAS 云端" class="flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl bg-slatebox hover:bg-slatesoft border border-slate-700/80 text-parchdim hover:text-parchink text-xs font-medium transition cursor-pointer active:scale-95">
+        <button id="btn-open-settings" type="button" title="设定与 GAS 云端" class="flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl bg-slatebox hover:bg-slatesoft border border-slate-700/80 text-parchdim hover:text-parchink text-xs font-medium transition cursor-pointer active:scale-95">
           <span>⚙️</span>
           <span class="hidden lg:inline">设定与GAS云端</span>
         </button>
@@ -199,7 +199,7 @@
         <p id="death-epitaph" class="font-serif text-sm text-parchdim max-w-xl mx-auto leading-relaxed"></p>
         <div id="death-lost-summary" class="text-xs text-rose-300/85 bg-black/35 rounded-xl p-3 max-w-lg mx-auto"></div>
         <div class="pt-1">
-          <button id="btn-reincarnate" class="candle-btn px-6 py-3 rounded-xl font-serif font-bold text-sm cursor-pointer">
+          <button id="btn-reincarnate" type="button" class="candle-btn px-6 py-3 rounded-xl font-serif font-bold text-sm cursor-pointer">
             🌱 迎接下一位旅人（开启新周目）
           </button>
         </div>
@@ -224,7 +224,7 @@
           <canvas id="pixel-theater-canvas" width="320" height="180" class="pixel-canvas w-full h-full block"></canvas>
 
           <!-- 中央播放遮罩 -->
-          <button id="btn-canvas-play" aria-label="播放或暂停" class="absolute inset-0 flex items-center justify-center bg-black/25 transition-opacity duration-300 cursor-pointer">
+          <button id="btn-canvas-play" type="button" aria-label="播放或暂停" class="absolute inset-0 flex items-center justify-center bg-black/25 transition-opacity duration-300 cursor-pointer">
             <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-charcoal/85 border-2 border-parchgold/80 flex items-center justify-center shadow-[0_0_30px_rgba(230,157,69,0.35)] hover:scale-105 transition-transform">
               <svg class="w-6 h-6 sm:w-7 sm:h-7 text-parchgold ml-1" fill="currentColor" viewBox="0 0 24 24">
                 <path d="M8 5v14l11-7z" />
@@ -250,26 +250,26 @@
               <span class="pointer-events-none absolute top-0 bottom-0 left-3/4 w-[2px] bg-[#0d1017]"></span>
             </div>
             <div class="grid grid-cols-4 text-[10px] text-parchdim/75 mt-1.5 select-none">
-              <button data-jump="0" class="act-jump text-left hover:text-parchgold cursor-pointer truncate">I. 晨雾启程</button>
-              <button data-jump="15" class="act-jump text-left hover:text-parchgold cursor-pointer truncate pl-1">II. 白昼营生</button>
-              <button data-jump="30" class="act-jump text-left hover:text-parchgold cursor-pointer truncate pl-1">III. 暮色食肆</button>
-              <button data-jump="45" class="act-jump text-left hover:text-parchgold cursor-pointer truncate pl-1">IV. 深夜油灯</button>
+              <button type="button" data-jump="0" class="act-jump text-left hover:text-parchgold cursor-pointer truncate">I. 晨雾启程</button>
+              <button type="button" data-jump="15" class="act-jump text-left hover:text-parchgold cursor-pointer truncate pl-1">II. 白昼营生</button>
+              <button type="button" data-jump="30" class="act-jump text-left hover:text-parchgold cursor-pointer truncate pl-1">III. 暮色食肆</button>
+              <button type="button" data-jump="45" class="act-jump text-left hover:text-parchgold cursor-pointer truncate pl-1">IV. 深夜油灯</button>
             </div>
           </div>
 
           <div class="flex items-center justify-between gap-2">
             <div class="flex items-center gap-2">
-              <button id="btn-play-pause" class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-parchgold/18 hover:bg-parchgold/28 border border-parchgold/50 text-parchgold text-xs font-bold cursor-pointer active:scale-95">
+              <button id="btn-play-pause" type="button" class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-parchgold/18 hover:bg-parchgold/28 border border-parchgold/50 text-parchgold text-xs font-bold cursor-pointer active:scale-95">
                 <span id="ui-play-icon">▶</span>
                 <span id="ui-play-label">播放</span>
               </button>
-              <button id="btn-replay" class="px-2.5 py-1.5 rounded-lg bg-slatebox hover:bg-slatesoft border border-slate-700 text-parchdim hover:text-parchink text-xs cursor-pointer active:scale-95">
+              <button id="btn-replay" type="button" class="px-2.5 py-1.5 rounded-lg bg-slatebox hover:bg-slatesoft border border-slate-700 text-parchdim hover:text-parchink text-xs cursor-pointer active:scale-95">
                 ↺ 重播
               </button>
             </div>
             <div class="flex items-center gap-2">
-              <button id="btn-speed" class="px-2.5 py-1.5 rounded-lg bg-slatebox hover:bg-slatesoft border border-slate-700 text-parchink font-mono text-xs cursor-pointer">1x</button>
-              <button id="btn-bgm-toggle" class="px-3 py-1.5 rounded-lg bg-slatebox hover:bg-slatesoft border border-slate-700 text-parchdim hover:text-parchgold text-xs cursor-pointer">
+              <button id="btn-speed" type="button" class="px-2.5 py-1.5 rounded-lg bg-slatebox hover:bg-slatesoft border border-slate-700 text-parchink font-mono text-xs cursor-pointer">1x</button>
+              <button id="btn-bgm-toggle" type="button" class="px-3 py-1.5 rounded-lg bg-slatebox hover:bg-slatesoft border border-slate-700 text-parchdim hover:text-parchgold text-xs cursor-pointer">
                 <span id="ui-bgm-text">🎵 八音盒：关</span>
               </button>
             </div>
@@ -343,16 +343,16 @@
 
         <!-- 四个照料入口 -->
         <div id="care-buttons-grid" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
-          <button data-care="feed" class="care-trigger-btn flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-amber-950/40 hover:bg-amber-900/50 border border-amber-700/50 text-amber-200 text-xs font-bold transition cursor-pointer active:scale-95">
+          <button type="button" data-care="feed" class="care-trigger-btn flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-amber-950/40 hover:bg-amber-900/50 border border-amber-700/50 text-amber-200 text-xs font-bold transition cursor-pointer active:scale-95">
             <span>🍖</span><span>喂食 (+饱食)</span>
           </button>
-          <button data-care="clean" class="care-trigger-btn flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-sky-950/40 hover:bg-sky-900/50 border border-sky-700/50 text-sky-200 text-xs font-bold transition cursor-pointer active:scale-95">
+          <button type="button" data-care="clean" class="care-trigger-btn flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-sky-950/40 hover:bg-sky-900/50 border border-sky-700/50 text-sky-200 text-xs font-bold transition cursor-pointer active:scale-95">
             <span>🧼</span><span>清洁 (+清洁)</span>
           </button>
-          <button data-care="heal" class="care-trigger-btn flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-rose-950/40 hover:bg-rose-900/50 border border-rose-700/50 text-rose-200 text-xs font-bold transition cursor-pointer active:scale-95">
+          <button type="button" data-care="heal" class="care-trigger-btn flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-rose-950/40 hover:bg-rose-900/50 border border-rose-700/50 text-rose-200 text-xs font-bold transition cursor-pointer active:scale-95">
             <span>💊</span><span>治病疗伤 (+健康)</span>
           </button>
-          <button data-care="cheer" class="care-trigger-btn flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-emerald-950/40 hover:bg-emerald-900/50 border border-emerald-700/50 text-emerald-200 text-xs font-bold transition cursor-pointer active:scale-95">
+          <button type="button" data-care="cheer" class="care-trigger-btn flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-xl bg-emerald-950/40 hover:bg-emerald-900/50 border border-emerald-700/50 text-emerald-200 text-xs font-bold transition cursor-pointer active:scale-95">
             <span>🎲</span><span>提振心情 (+心情)</span>
           </button>
         </div>
@@ -374,10 +374,10 @@
             <p id="task-isekai-map" class="text-xs font-serif text-parchgold/90"></p>
           </div>
           <div class="flex flex-wrap items-center gap-2 pt-1">
-            <button id="btn-complete-task" class="px-4 py-2 rounded-xl bg-herb hover:brightness-110 text-charcoal font-extrabold text-xs cursor-pointer active:scale-95 transition">
+            <button id="btn-complete-task" type="button" class="px-4 py-2 rounded-xl bg-herb hover:brightness-110 text-charcoal font-extrabold text-xs cursor-pointer active:scale-95 transition">
               ✅ 我已完成现实任务
             </button>
-            <button id="btn-abandon-task" class="px-3 py-2 rounded-xl bg-slatebox hover:bg-slatesoft border border-slate-700 text-parchdim text-xs cursor-pointer">
+            <button id="btn-abandon-task" type="button" class="px-3 py-2 rounded-xl bg-slatebox hover:bg-slatesoft border border-slate-700 text-parchdim text-xs cursor-pointer">
               放弃任务 (-5心情)
             </button>
           </div>
@@ -408,7 +408,7 @@
           <div class="text-[11px] text-parchdim/80 flex items-center gap-2">
             <span id="ui-silent-clue">后台已悄然收束当日账单与训练线索</span>
           </div>
-          <button id="btn-generate-diary" class="candle-btn px-5 py-3 rounded-xl font-serif font-bold text-sm flex items-center justify-center gap-2 shrink-0 cursor-pointer">
+          <button id="btn-generate-diary" type="button" class="candle-btn px-5 py-3 rounded-xl font-serif font-bold text-sm flex items-center justify-center gap-2 shrink-0 cursor-pointer">
             <span>🔥</span>
             <span id="ui-gen-label">点燃夜灯 · 生成今日残卷</span>
           </button>
@@ -492,12 +492,12 @@
           <p id="sync-meta-line" class="text-xs text-parchdim mt-1">所有枯燥的账单与运动明细收纳于此，前台主屏保持纯粹的异世界沉浸感。</p>
         </div>
         <div class="flex flex-wrap items-center gap-2 shrink-0">
-          <button id="btn-sync-tab-pull" class="candle-btn px-3.5 py-2 rounded-xl font-bold text-xs cursor-pointer">🔄 拉取 SpendPulse & STEADY</button>
-          <button id="btn-sync-tab-settings" class="px-3.5 py-2 rounded-xl bg-slatebox hover:bg-slatesoft border border-slate-700 text-xs text-parchink cursor-pointer">⚙️ 配置 GAS 链接</button>
+          <button id="btn-sync-tab-pull" type="button" class="candle-btn px-3.5 py-2 rounded-xl font-bold text-xs cursor-pointer">🔄 拉取 SpendPulse & STEADY</button>
+          <button id="btn-sync-tab-settings" type="button" class="px-3.5 py-2 rounded-xl bg-slatebox hover:bg-slatesoft border border-slate-700 text-xs text-parchink cursor-pointer">⚙️ 配置 GAS 链接</button>
         </div>
       </div>
 
-      <!-- 现实财务与训练三核心摘要（仅在此页可见） -->
+      <!-- 现实财务与训练三核心摘要 -->
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
         <div class="panel-card rounded-2xl p-4">
           <div class="text-xs text-parchdim flex justify-between">
@@ -589,13 +589,13 @@
   <!-- ==================== 移动端底部导航栏 ==================== -->
   <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-charcoal/96 backdrop-blur-md border-t border-parchgold/25 px-2 py-1.5">
     <div class="grid grid-cols-3 gap-1">
-      <button data-tab="theater" class="nav-btn-mobile flex flex-col items-center py-1.5 rounded-xl text-[11px] font-bold">
+      <button type="button" data-tab="theater" class="nav-btn-mobile flex flex-col items-center py-1.5 rounded-xl text-[11px] font-bold">
         <span class="text-base leading-none mb-1">🏮</span><span>剧场与照料</span>
       </button>
-      <button data-tab="sync" class="nav-btn-mobile flex flex-col items-center py-1.5 rounded-xl text-[11px] font-bold">
+      <button type="button" data-tab="sync" class="nav-btn-mobile flex flex-col items-center py-1.5 rounded-xl text-[11px] font-bold">
         <span class="text-base leading-none mb-1">📊</span><span>表格同步</span>
       </button>
-      <button data-tab="archive" class="nav-btn-mobile flex flex-col items-center py-1.5 rounded-xl text-[11px] font-bold">
+      <button type="button" data-tab="archive" class="nav-btn-mobile flex flex-col items-center py-1.5 rounded-xl text-[11px] font-bold">
         <span class="text-base leading-none mb-1">🕯️</span><span>残卷与墓园</span>
       </button>
     </div>
@@ -609,7 +609,7 @@
           <h3 class="font-serif text-base sm:text-lg font-bold text-parchgold">🎨 像素捏人与身世设定</h3>
           <p class="text-[11px] text-parchdim">外观实时同步至像素剧场，样貌与身世会直接融入每日轻小说日记</p>
         </div>
-        <button id="btn-close-creator" class="p-2 rounded-xl hover:bg-slate-800 text-parchdim hover:text-white cursor-pointer">✕</button>
+        <button id="btn-close-creator" type="button" class="p-2 rounded-xl hover:bg-slate-800 text-parchdim hover:text-white cursor-pointer">✕</button>
       </div>
 
       <div class="p-4 sm:p-5 overflow-y-auto space-y-4">
@@ -664,8 +664,8 @@
       </div>
 
       <div class="px-5 py-3.5 border-t border-slate-800 bg-[#12151e] flex justify-end gap-2">
-        <button id="btn-cancel-creator" class="px-4 py-2 rounded-xl bg-slatebox text-parchdim text-xs cursor-pointer">取消</button>
-        <button id="btn-save-creator" class="candle-btn px-5 py-2 rounded-xl font-bold text-xs cursor-pointer">保存化身设定</button>
+        <button id="btn-cancel-creator" type="button" class="px-4 py-2 rounded-xl bg-slatebox text-parchdim text-xs cursor-pointer">取消</button>
+        <button id="btn-save-creator" type="button" class="candle-btn px-5 py-2 rounded-xl font-bold text-xs cursor-pointer">保存化身设定</button>
       </div>
     </div>
   </div>
@@ -678,7 +678,7 @@
           <h3 class="font-serif text-base sm:text-lg font-bold text-parchgold">⚙️ 设定与三端 GAS 表格云端</h3>
           <p class="text-[11px] text-parchdim">本地存储键 <code class="font-mono text-parchgold">guild_pixel_life_v2</code> · 已兼容旧版迁移</p>
         </div>
-        <button id="btn-close-settings" class="p-2 rounded-xl hover:bg-slate-800 text-parchdim hover:text-white cursor-pointer">✕</button>
+        <button id="btn-close-settings" type="button" class="p-2 rounded-xl hover:bg-slate-800 text-parchdim hover:text-white cursor-pointer">✕</button>
       </div>
 
       <div class="p-4 sm:p-5 overflow-y-auto space-y-5 text-xs">
@@ -711,23 +711,23 @@
         <div class="p-3.5 rounded-xl bg-parchgold/10 border border-parchgold/35 space-y-2.5">
           <div class="flex items-center justify-between gap-2">
             <span class="font-bold text-parchgold">☁️ 2. 本应用专属云端表格同步 (Guild GAS)</span>
-            <button id="btn-copy-guild-gs" class="px-2.5 py-1 rounded-lg bg-slatebox hover:bg-slatesoft border border-parchgold/45 text-parchgold font-semibold cursor-pointer">
+            <button id="btn-copy-guild-gs" type="button" class="px-2.5 py-1 rounded-lg bg-slatebox hover:bg-slatesoft border border-parchgold/45 text-parchgold font-semibold cursor-pointer">
               📋 一键复制 Guild_Code.gs
             </button>
           </div>
           <input id="set-guild-url" type="url" placeholder="部署 Guild_Code.gs 后粘贴 Web App URL" class="w-full bg-charcoal border border-slate-700 focus:border-parchgold rounded-lg px-3 py-2 font-mono text-parchink focus:outline-none" />
           <div class="flex flex-wrap gap-2">
-            <button id="btn-guild-push" class="px-3.5 py-2 rounded-lg bg-parchgold text-charcoal font-bold cursor-pointer active:scale-95">⬆️ 推送当前人物与日记至表格</button>
-            <button id="btn-guild-pull" class="px-3.5 py-2 rounded-lg bg-slatebox hover:bg-slatesoft border border-parchgold/40 text-parchink font-semibold cursor-pointer active:scale-95">⬇️ 从表格拉取恢复</button>
+            <button id="btn-guild-push" type="button" class="px-3.5 py-2 rounded-lg bg-parchgold text-charcoal font-bold cursor-pointer active:scale-95">⬆️ 推送当前人物与日记至表格</button>
+            <button id="btn-guild-pull" type="button" class="px-3.5 py-2 rounded-lg bg-slatebox hover:bg-slatesoft border border-parchgold/40 text-parchink font-semibold cursor-pointer active:scale-95">⬇️ 从表格拉取恢复</button>
           </div>
         </div>
 
         <!-- 保存配置按钮 -->
         <div class="flex flex-wrap items-center gap-2">
-          <button id="btn-save-sync-all" class="candle-btn px-4 py-2 rounded-xl font-bold cursor-pointer">💾 保存配置并立即同步两表</button>
-          <button id="btn-save-settings-only" class="px-4 py-2 rounded-xl bg-slatebox hover:bg-slatesoft border border-slate-700 text-parchink cursor-pointer">仅保存配置</button>
-          <button id="btn-load-demo" class="px-3.5 py-2 rounded-xl bg-herb/20 hover:bg-herb/30 border border-herb/50 text-emerald-200 font-semibold cursor-pointer">⚡ 一键载入演示数据</button>
-          <button id="btn-sim-next-day" class="px-3.5 py-2 rounded-xl bg-amber-950/60 hover:bg-amber-900/60 border border-amber-600/50 text-amber-200 font-semibold cursor-pointer">⏳ 模拟流逝一天 (测试衰减/生病/死亡)</button>
+          <button id="btn-save-sync-all" type="button" class="candle-btn px-4 py-2 rounded-xl font-bold cursor-pointer">💾 保存配置并立即同步两表</button>
+          <button id="btn-save-settings-only" type="button" class="px-4 py-2 rounded-xl bg-slatebox hover:bg-slatesoft border border-slate-700 text-parchink cursor-pointer">仅保存配置</button>
+          <button id="btn-load-demo" type="button" class="px-3.5 py-2 rounded-xl bg-herb/20 hover:bg-herb/30 border border-herb/50 text-emerald-200 font-semibold cursor-pointer">⚡ 一键载入演示数据</button>
+          <button id="btn-sim-next-day" type="button" class="px-3.5 py-2 rounded-xl bg-amber-950/60 hover:bg-amber-900/60 border border-amber-600/50 text-amber-200 font-semibold cursor-pointer">⏳ 模拟流逝一天 (测试衰减/生病/死亡)</button>
         </div>
 
         <!-- 离线 CSV 导入 -->
@@ -756,13 +756,13 @@
         <!-- 本地 JSON 导出/导入/重置 -->
         <div class="pt-3 border-t border-slate-800 flex flex-wrap items-center justify-between gap-2">
           <div class="flex flex-wrap gap-2">
-            <button id="btn-export-json" class="px-3 py-2 rounded-xl bg-slatebox hover:bg-slatesoft border border-slate-700 text-parchink cursor-pointer">⬇️ 导出存档 JSON</button>
+            <button id="btn-export-json" type="button" class="px-3 py-2 rounded-xl bg-slatebox hover:bg-slatesoft border border-slate-700 text-parchink cursor-pointer">⬇️ 导出存档 JSON</button>
             <label class="px-3 py-2 rounded-xl bg-slatebox hover:bg-slatesoft border border-slate-700 text-parchink cursor-pointer">
               ⬆️ 导入存档 JSON
               <input id="input-import-json" type="file" accept=".json" class="hidden" />
             </label>
           </div>
-          <button id="btn-reset-data" class="px-3 py-2 rounded-xl bg-blood/15 hover:bg-blood/25 border border-blood/45 text-rose-300 cursor-pointer">🗑️ 重置本地存档</button>
+          <button id="btn-reset-data" type="button" class="px-3 py-2 rounded-xl bg-blood/15 hover:bg-blood/25 border border-blood/45 text-rose-300 cursor-pointer">🗑️ 重置本地存档</button>
         </div>
       </div>
     </div>
@@ -781,8 +781,8 @@
         <input id="discard-custom-reason" type="text" maxlength="80" placeholder="写下你的理由，或直接选上方快捷项..." class="w-full bg-charcoal border border-slate-700 focus:border-parchgold rounded-xl px-3 py-2 text-xs text-parchink focus:outline-none" />
       </div>
       <div class="flex justify-end gap-2">
-        <button id="btn-discard-cancel" class="px-4 py-2 rounded-xl bg-slatebox text-parchdim text-xs cursor-pointer">取消</button>
-        <button id="btn-discard-confirm" class="px-4 py-2 rounded-xl bg-blood hover:brightness-110 text-white font-bold text-xs cursor-pointer">确认丢弃 / 断交</button>
+        <button id="btn-discard-cancel" type="button" class="px-4 py-2 rounded-xl bg-slatebox text-parchdim text-xs cursor-pointer">取消</button>
+        <button id="btn-discard-confirm" type="button" class="px-4 py-2 rounded-xl bg-blood hover:brightness-110 text-white font-bold text-xs cursor-pointer">确认丢弃 / 断交</button>
       </div>
     </div>
   </div>
@@ -793,8 +793,8 @@
       <h3 id="confirm-title" class="font-serif text-base font-bold text-parchgold">确认操作</h3>
       <p id="confirm-msg" class="text-xs text-parchdim leading-relaxed"></p>
       <div class="flex justify-end gap-2">
-        <button id="btn-confirm-no" class="px-4 py-2 rounded-xl bg-slatebox text-parchdim text-xs cursor-pointer">取消</button>
-        <button id="btn-confirm-yes" class="px-4 py-2 rounded-xl bg-blood text-white font-bold text-xs cursor-pointer">确认</button>
+        <button id="btn-confirm-no" type="button" class="px-4 py-2 rounded-xl bg-slatebox text-parchdim text-xs cursor-pointer">取消</button>
+        <button id="btn-confirm-yes" type="button" class="px-4 py-2 rounded-xl bg-blood text-white font-bold text-xs cursor-pointer">确认</button>
       </div>
     </div>
   </div>
@@ -843,8 +843,11 @@
         g.gain.setValueAtTime(0.0001, now);
         g.gain.linearRampToValueAtTime(vol, now + 0.015);
         g.gain.exponentialRampToValueAtTime(0.0001, now + dur);
-        osc.connect(f); f.connect(g); g.connect(this.ctx.destination);
-        osc.start(now); osc.stop(now + dur + 0.03);
+        osc.connect(f);
+        f.connect(g);
+        g.connect(this.ctx.destination);
+        osc.start(now);
+        osc.stop(now + dur + 0.03);
       }
 
       playSync() {
@@ -852,10 +855,14 @@
         this.tone(987.77, { type: 'sine', start: 0.08, dur: 0.22, vol: 0.12 });
       }
       playCareSuccess() {
-        [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => this.tone(f, { type: 'triangle', start: i * 0.07, dur: 0.28, vol: 0.14 }));
+        [523.25, 659.25, 783.99, 1046.5].forEach((f, i) =>
+          this.tone(f, { type: 'triangle', start: i * 0.07, dur: 0.28, vol: 0.14 })
+        );
       }
       playSurprise() {
-        [587.33, 880, 1174.66].forEach((f, i) => this.tone(f, { type: 'sine', start: i * 0.09, dur: 0.35, vol: 0.13 }));
+        [587.33, 880, 1174.66].forEach((f, i) =>
+          this.tone(f, { type: 'sine', start: i * 0.09, dur: 0.35, vol: 0.13 })
+        );
       }
       playDiscard() {
         this.tone(180, { type: 'triangle', start: 0, dur: 0.16, vol: 0.18, slide: 62, lp: 600 });
@@ -895,7 +902,10 @@
       }
 
       stopBgmLoop() {
-        if (this.bgmTimer) { clearInterval(this.bgmTimer); this.bgmTimer = null; }
+        if (this.bgmTimer) {
+          clearInterval(this.bgmTimer);
+          this.bgmTimer = null;
+        }
       }
     }
 
@@ -983,7 +993,7 @@ function doPost(e) {
 
     /**
      * ============================================================================
-     * 模块 3：全局常量、状态管理 (guild_pixel_life_v2) 与旧版静默迁移
+     * 模块 3：全局常量、工具函数与状态声明（彻底避免 TDZ）
      * ============================================================================
      */
     const STORAGE_KEY = 'guild_pixel_life_v2';
@@ -997,17 +1007,25 @@ function doPost(e) {
       { id: '佣兵', icon: '🪓', desc: '拎手斧重囊' }
     ];
     const HAIR_COLORS = [
-      { name: '乌黑', hex: '#23242d' }, { name: '栗棕', hex: '#6e452b' },
-      { name: '浅金', hex: '#e4cc7d' }, { name: '银白', hex: '#cfd6e0' },
-      { name: '暗红', hex: '#8c3434' }, { name: '雾蓝', hex: '#587496' }
+      { name: '乌黑', hex: '#23242d' },
+      { name: '栗棕', hex: '#6e452b' },
+      { name: '浅金', hex: '#e4cc7d' },
+      { name: '银白', hex: '#cfd6e0' },
+      { name: '暗红', hex: '#8c3434' },
+      { name: '雾蓝', hex: '#587496' }
     ];
     const HAIR_STYLES = ['短发', '中长发', '束发'];
     const CLOAK_COLORS = [
-      { name: '苔藓绿', hex: '#44634b' }, { name: '旧麻灰', hex: '#656975' },
-      { name: '深海蓝', hex: '#354b6e' }, { name: '暗酒红', hex: '#6e313b' },
+      { name: '苔藓绿', hex: '#44634b' },
+      { name: '旧麻灰', hex: '#656975' },
+      { name: '深海蓝', hex: '#354b6e' },
+      { name: '暗酒红', hex: '#6e313b' },
       { name: '炭黑', hex: '#2a2c34' }
     ];
     const COMPANIONS = ['无', '流浪黑猫', '旧铜提灯'];
+
+    // 先声明全局 state，彻底杜绝 TDZ
+    let state = null;
 
     function pad2(n) { return String(n).padStart(2, '0'); }
     function formatLocalDate(d) {
@@ -1015,6 +1033,7 @@ function doPost(e) {
       return `${dt.getFullYear()}-${pad2(dt.getMonth() + 1)}-${pad2(dt.getDate())}`;
     }
     function getTodayStr() { return formatLocalDate(new Date()); }
+    function clamp(v, lo, hi) { return Math.min(hi, Math.max(lo, v)); }
     function escapeHTML(s) {
       const d = document.createElement('div');
       d.textContent = s == null ? '' : String(s);
@@ -1028,9 +1047,10 @@ function doPost(e) {
       let c = String(hex || '#656975').replace('#', '');
       if (c.length === 3) c = c.split('').map(x => x + x).join('');
       const num = parseInt(c, 16);
-      const r = Math.min(255, Math.max(0, ((num >> 16) & 255) + amt));
-      const g = Math.min(255, Math.max(0, ((num >> 8) & 255) + amt));
-      const b = Math.min(255, Math.max(0, (num & 255) + amt));
+      if (isNaN(num)) return '#656975';
+      const r = clamp(((num >> 16) & 255) + amt, 0, 255);
+      const g = clamp(((num >> 8) & 255) + amt, 0, 255);
+      const b = clamp((num & 255) + amt, 0, 255);
       return `rgb(${r},${g},${b})`;
     }
 
@@ -1063,28 +1083,35 @@ function doPost(e) {
       return getTodayStr();
     }
 
-    function isOldDebt(rec) {
+    function isOldDebt(rec, st = state) {
       if (!rec || rec.type === 'income') return false;
-      if (state.debtOverrides && Object.prototype.hasOwnProperty.call(state.debtOverrides, rec.id)) {
-        return !!state.debtOverrides[rec.id];
+      if (st && st.debtOverrides && Object.prototype.hasOwnProperty.call(st.debtOverrides, rec.id)) {
+        return !!st.debtOverrides[rec.id];
       }
       const txt = `${rec.note || ''} ${Array.isArray(rec.tags) ? rec.tags.join(' ') : ''}`;
       return DEBT_KEYWORDS.some(k => txt.includes(k));
     }
 
-    function isAnomalyLog(l) {
+    function isAnomalyLog(l, st = state) {
       if (!l) return false;
-      if (state.approvedAnomalyIds.includes(l.id)) return false;
+      if (st && Array.isArray(st.approvedAnomalyIds) && st.approvedAnomalyIds.includes(l.id)) return false;
       return Number(l.dose) > 5 || Number(l.sets) > 30;
     }
 
     function getBillingCycle(startDay = 16, refDateStr = getTodayStr()) {
-      const sd = Math.min(28, Math.max(1, parseInt(startDay, 10) || 16));
+      const sd = clamp(parseInt(startDay, 10) || 16, 1, 28);
       const [y, m, d] = refDateStr.split('-').map(Number);
       let s, e;
-      if (sd === 1) { s = new Date(y, m - 1, 1); e = new Date(y, m, 0); }
-      else if (d >= sd) { s = new Date(y, m - 1, sd); e = new Date(y, m, sd - 1); }
-      else { s = new Date(y, m - 2, sd); e = new Date(y, m - 1, sd - 1); }
+      if (sd === 1) {
+        s = new Date(y, m - 1, 1);
+        e = new Date(y, m, 0);
+      } else if (d >= sd) {
+        s = new Date(y, m - 1, sd);
+        e = new Date(y, m, sd - 1);
+      } else {
+        s = new Date(y, m - 2, sd);
+        e = new Date(y, m - 1, sd - 1);
+      }
       const curr = new Date(y, m - 1, d);
       return {
         startStr: formatLocalDate(s),
@@ -1093,6 +1120,11 @@ function doPost(e) {
       };
     }
 
+    /**
+     * ============================================================================
+     * 模块 4：演示数据、后台数据核算引擎与本地编剧
+     * ============================================================================
+     */
     function buildDemoData() {
       const makeTs = (ds, h, m) => {
         const [y, mo, d] = ds.split('-').map(Number);
@@ -1127,118 +1159,6 @@ function doPost(e) {
       };
     }
 
-    function createInitialState() {
-      const demo = buildDemoData();
-      const char = {
-        name: '阿灰',
-        charClass: '剑士',
-        hairColor: '#23242d',
-        hairStyle: '短发',
-        cloakColor: '#44634b',
-        companion: '流浪黑猫',
-        appearance: '左眉尾有道浅浅的旧疤，常穿洗得发白的旧斗篷，收工后总爱蹲在屋檐下擦鞋底的泥。',
-        backstory: '背负几个月前远征遗留旧债的底层冒险者，每个月都要被商会收债人截走一笔钱，只能勒紧裤腰带接杂活过日子。'
-      };
-      const st = {
-        version: 2,
-        activeTab: 'theater',
-        selectedDate: '2026-11-30',
-        character: char,
-        life: {
-          alive: true,
-          daysSurvived: 3,
-          hunger: 74,
-          hygiene: 68,
-          health: 86,
-          mood: 72,
-          ailment: '健康', // 健康 | 轻伤拉伤 | 风寒发热 | 肠胃不适
-          lastDecayTs: Date.now(),
-          deathCause: '',
-          deathEpitaph: ''
-        },
-        activeTask: null, // { id, type, label, realTask, isekaiDesc, expiresAt, durationMin }
-        todayCareLog: [], // 当日完成照料记录，喂给AI写日记
-        items: [
-          { id: 'it_init_1', icon: '🫖', name: '缺口的锡酒壶', origin: '在南码头帮商船卸完货后，船老大顺手塞来的旧家伙，装温水挺顺手。' },
-          { id: 'it_init_2', icon: '🪙', name: '生锈的铜哨子', origin: '雨夜在桥洞避雨时捡到的，吹起来有点漏风。' }
-        ],
-        relations: [
-          { id: 'rel_init_1', icon: '🧔', name: '独眼搬运工老巴', subtitle: '点头之交', origin: '南码头的老熟人，偶尔会把轻一点的木箱留给你扛。' }
-        ],
-        discardFeedback: {
-          oocBanned: [],      // 玩家标为 OOC/太奇怪 的屏蔽列表
-          inWorldEvents: []   // 玩家典当/断交的世界观内事件，下篇日记会呼应
-        },
-        graveyard: [],
-        settings: {
-          spendPulseUrl: '',
-          steadyUrl: '',
-          guildGasUrl: '',
-          geminiApiKey: '',
-          cycleStartDay: 16
-        },
-        syncMeta: { lastSyncAt: '预置演示卷', source: '演示数据' },
-        spendConfig: demo.spendConfig,
-        spendRecords: demo.spendRecords,
-        steadyConfig: demo.steadyConfig,
-        steadyLogs: demo.steadyLogs,
-        ignoredAnomalyIds: [],
-        approvedAnomalyIds: [],
-        debtOverrides: {},
-        diaries: {}
-      };
-
-      // 预置 11/29 与 11/30 两集可直接播放的残卷
-      st.diaries['2026-11-29'] = buildLocalChronicle(buildDayDigest('2026-11-29', st), char, '在桥洞喂流浪猫', st);
-      st.diaries['2026-11-30'] = buildLocalChronicle(buildDayDigest('2026-11-30', st), char, '', st);
-      return st;
-    }
-
-    let state = loadState();
-
-    function loadState() {
-      try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        if (raw) {
-          const parsed = JSON.parse(raw);
-          const base = createInitialState();
-          return {
-            ...base,
-            ...parsed,
-            character: { ...base.character, ...(parsed.character || {}) },
-            life: { ...base.life, ...(parsed.life || {}) },
-            settings: { ...base.settings, ...(parsed.settings || {}) },
-            discardFeedback: { ...base.discardFeedback, ...(parsed.discardFeedback || {}) },
-            diaries: parsed.diaries && Object.keys(parsed.diaries).length ? parsed.diaries : base.diaries
-          };
-        }
-        // 若首次启动，尝试从旧版 guild_core_data 静默迁移 URL 和 API Key
-        const st = createInitialState();
-        const legacyRaw = localStorage.getItem(LEGACY_KEY);
-        if (legacyRaw) {
-          const leg = JSON.parse(legacyRaw);
-          if (leg && leg.settings) {
-            st.settings.spendPulseUrl = leg.settings.spendPulseUrl || '';
-            st.settings.steadyUrl = leg.settings.steadyUrl || '';
-            st.settings.geminiApiKey = leg.settings.geminiApiKey || '';
-            st.settings.cycleStartDay = leg.settings.cycleStartDay || 16;
-          }
-        }
-        return st;
-      } catch (e) {
-        return createInitialState();
-      }
-    }
-
-    function saveState() {
-      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (_) {}
-    }
-
-    /**
-     * ============================================================================
-     * 模块 4：后台数据核算引擎（SpendPulse + STEADY 浓缩成当日摘要）
-     * ============================================================================
-     */
     function computeRealityStats(refDate = getTodayStr(), st = state) {
       const cycle = getBillingCycle(st.settings.cycleStartDay, refDate);
       const cur = st.spendConfig?.currency || '¥';
@@ -1254,7 +1174,7 @@ function doPost(e) {
           if (r.type === 'income') cycleSpent -= amt;
           else {
             cycleSpent += amt;
-            if (isOldDebt(r)) cycleDebt += amt;
+            if (isOldDebt(r, st)) cycleDebt += amt;
             else if (d === refDate) todayReg += amt;
           }
         }
@@ -1263,10 +1183,9 @@ function doPost(e) {
       const realBalance = disposable - cycleSpent;
       const safeDaily = Math.max(0, Math.floor(realBalance / cycle.remainDays));
 
-      // 本周 STEADY 有效训练
       const ignored = new Set(st.ignoredAnomalyIds || []);
-      const validLogs = (st.steadyLogs || []).filter(l => !ignored.has(l.id) && !isAnomalyLog(l));
-      const quarantined = (st.steadyLogs || []).filter(l => !ignored.has(l.id) && isAnomalyLog(l));
+      const validLogs = (st.steadyLogs || []).filter(l => !ignored.has(l.id) && !isAnomalyLog(l, st));
+      const quarantined = (st.steadyLogs || []).filter(l => !ignored.has(l.id) && isAnomalyLog(l, st));
 
       const [y, m, d] = refDate.split('-').map(Number);
       const dt = new Date(y, m - 1, d);
@@ -1299,419 +1218,1000 @@ function doPost(e) {
       daySpend.forEach(r => {
         if (r.type === 'income') return;
         const amt = Number(r.amount) || 0;
-        if (isOldDebt(r)) oldDebtSpent += amt;
-        else {
+        if (isOldDebt(r, st)) {
+          oldDebtSpent += amt;
+        } else {
           regularSpent += amt;
           const cat = String(r.category || '').toLowerCase();
-          const note = String(r.note || '');
-          if (cat.includes('food') || /饭|肉|茶|蛋|面|咖喱|定食|餐/.test(note)) {
+          if (cat.includes('food') || cat.includes('餐') || (r.note || '').includes('吃') || (r.note || '').includes('饭') || (r.note || '').includes('茶')) {
             foodSpent += amt;
-            if (note) foodNotes.push(note);
-          }
-          if (cat.includes('hobby') || /书|游戏|设定集|周边/.test(note)) {
+            if (r.note) foodNotes.push(r.note);
+          } else if (cat.includes('hobby') || cat.includes('娱') || cat.includes('游戏')) {
             hobbySpent += amt;
-            if (note) hobbyNotes.push(note);
+            if (r.note) hobbyNotes.push(r.note);
           }
         }
       });
 
-      let mealTier = 'normal';
-      if (foodSpent <= 1500 && regularSpent < 2000) mealTier = 'poor';
-      else if (foodSpent >= 3800) mealTier = 'feast';
-
       let strDose = 0, durDose = 0, hardCount = 0;
-      let hasBoxing = false, hasJog = false, hasStrength = false;
+      let hasBoxing = false, hasRun = false;
       const workoutNames = [];
       daySteady.forEach(l => {
         const d = Number(l.dose) || 0;
-        if (l.category === 'strength') { strDose += d; hasStrength = true; }
+        if (l.category === 'strength') strDose += d;
         else durDose += d;
-        const nm = String(l.actionName || '');
-        if (/拳|沙袋/.test(nm)) hasBoxing = true;
-        if (/跑|散步|走/.test(nm)) hasJog = true;
-        if (/吃力|极难/.test(String(l.effort || ''))) hardCount++;
-        workoutNames.push(`${nm}(${l.effort || '适中'})`);
+        if (String(l.effort).includes('吃力') || String(l.effort).includes('极难')) hardCount++;
+        const n = String(l.actionName || '');
+        workoutNames.push(n);
+        if (n.includes('拳') || n.includes('搏击')) hasBoxing = true;
+        if (n.includes('跑') || n.includes('走') || n.includes('散步')) hasRun = true;
       });
 
       const totalDose = Number((strDose + durDose).toFixed(2));
-      let workScene = 'attic';
-      if (st.life.ailment !== '健康' && totalDose < 0.8) workScene = 'attic';
-      else if (hasBoxing) workScene = 'alley';
-      else if (hasStrength && hardCount >= 2) workScene = 'dock';
-      else if (hasStrength) workScene = 'forest';
-      else if (hasJog) workScene = 'wall';
+      let workType = 'rest';
+      if (hasBoxing) workType = 'spar';
+      else if (strDose >= 0.7 && hardCount >= 2) workType = 'dock';
+      else if (strDose > 0) workType = 'hunt';
+      else if (hasRun || durDose > 0) workType = 'errand';
 
-      const weather = (oldDebtSpent > 0 || st.life.mood < 40 || st.life.ailment !== '健康') ? 'rain' : (totalDose > 2 ? 'fog' : 'clear');
+      let mealTier = 'normal';
+      if (foodSpent === 0 || foodSpent < 1500) mealTier = 'poor';
+      else if (foodSpent >= 3500) mealTier = 'feast';
+
       return {
-        date: dateStr, mealTier, foodSpent, foodNotes, regularSpent, oldDebtSpent, hobbySpent, hobbyNotes,
-        totalDose, hardCount, workoutCount: daySteady.length, workoutNames, workScene, weather,
-        safeDaily: stats.safeDaily
+        date: dateStr,
+        cur: stats.cur,
+        foodSpent,
+        regularSpent,
+        oldDebtSpent,
+        hobbySpent,
+        foodNotes,
+        hobbyNotes,
+        safeDaily: stats.safeDaily,
+        realBalance: stats.realBalance,
+        totalDose,
+        strDose: Number(strDose.toFixed(2)),
+        durDose: Number(durDose.toFixed(2)),
+        hardCount,
+        workoutNames,
+        workType,
+        mealTier
+      };
+    }
+
+    // AI 专属偶发惊喜池（用于本地编剧兜底）
+    const SURPRISE_ITEMS_POOL = [
+      { icon: '🕯️', name: '半截蜂蜡烛', origin: '酒馆老板娘看你淋得狼狈，随手塞来的残烛，点起来有淡淡蜜香。' },
+      { icon: '🧶', name: '褪色毛线护腕', origin: '旧货摊老头找不开零钱，硬塞给你的抵账小物。' },
+      { icon: '📜', name: '缺页的草药手抄本', origin: '在桥洞石缝里翻到的潮湿小册，上面画着几种路边止血草。' },
+      { icon: '🔔', name: '裂纹黄铜小铃', origin: '赶路时踢到的，挂在背包带子上走起路来叮当响。' },
+      { icon: '🥣', name: '豁口粗陶汤碗', origin: '替杂货铺搬完面粉后老板送的，比旅馆的木碗保温。' },
+      { icon: '🪶', name: '灰羽渡鸦翎毛', origin: '清晨推开阁楼木窗时落在窗台上的，顺手夹进了旧笔记。' }
+    ];
+    const SURPRISE_RELATIONS_POOL = [
+      { icon: '🧓', name: '旧书摊瞎眼老周', subtitle: '熟脸摊主', origin: '总爱用茶水换你讲几句城外的见闻，偶尔留几本便宜破书。' },
+      { icon: '🐈‍⬛', name: '断尾三花猫', subtitle: '饭点常客', origin: '每晚蹲在酒馆后门等残渣，今天居然蹭了蹭你的裤脚。' },
+      { icon: '👩‍🍳', name: '汤锅摊阿婶', subtitle: '关照邻里', origin: '看你瘦得肋骨突兀，盛菜汤时总偷偷多舀一勺底下的碎肉。' },
+      { icon: '⚒️', name: '铁匠铺学徒小铁', subtitle: '半熟同乡', origin: '同样欠着行会学徒费的苦命人，偶尔借你砂纸磨装备。' }
+    ];
+
+    function buildLocalChronicle(digest, char, pickedAction = '', st = state, allowSurprise = false) {
+      const name = char.name || '阿灰';
+      const cls = char.charClass || '剑士';
+      const weathers = ['微凉 · 细雨', '阴沉 · 雾霭', '晴冷 · 晚风'];
+      const weatherIdx = (digest.date.charCodeAt(digest.date.length - 1) || 0) % 3;
+      const weatherStr = weathers[weatherIdx];
+      const weatherCode = weatherIdx === 0 ? 'rain' : (weatherIdx === 1 ? 'fog' : 'clear');
+
+      // 1. 现实锐评（2-3句，损友口吻，绝无AI教练说教）
+      let roast = '';
+      if (digest.oldDebtSpent > 0 && digest.hobbySpent > 0) {
+        roast = `前脚刚被历史延期账单狠狠刮走一层皮，后脚又管不住手给自己添了点精神食粮。嘴上喊着要勒紧裤腰带，身体倒是很诚实地给今天找了点甜头。`;
+      } else if (digest.oldDebtSpent > 0) {
+        roast = `历史遗留的旧账如约而至，钱包瞬间薄得能透光。好在今天没跟着自暴自弃，该流的汗没少流，算是硬扛住了这一记闷棍。`;
+      } else if (digest.mealTier === 'poor' && digest.totalDose >= 1.5) {
+        roast = `吃得像苦行僧，练得像明天就要上战场。这种一边省饭钱一边往死里消耗的狠劲，也就你干得出来了。`;
+      } else if (digest.totalDose === 0) {
+        roast = `今天运动记录干干净净，属于是彻底把身体交给地心引力的一天。偶尔偷懒不算罪，只要别顺手把钱包也一起放飞就行。`;
+      } else {
+        roast = `花销算计得明明白白，训练也没含糊。虽然离大富大贵还远着，但至少今天没让生活把你按在地上摩擦。`;
+      }
+
+      // 2. 异世界小人物轻小说日记（零现代词汇）
+      const weaponDesc = cls === '剑士' ? '腰间那柄卷了刃的旧铁剑'
+        : cls === '魔法师' ? '手里那根裂了纹的橡木法杖'
+        : cls === '游侠' ? '背上那张弦已起毛的短弓'
+        : '肩头那柄沉甸甸的缺口手斧';
+
+      const workSceneText = {
+        dock: `下午去了南码头替商队扛矿石木箱，湿滑的跳板踩得脚底发虚，收工时两条胳膊酸得连${weaponDesc}都快攥不住。`,
+        hunt: `白天接了张城郊林地的低阶清剿单，和几只黏糊糊的史莱姆、缩头哥布林在泥地里周旋了半晌，裤脚沾满草屑才换来几枚沉甸甸的铜板。`,
+        errand: `替药铺和杂货行绕着外城墙跑了一整天的腿，风灌进洗得发白的斗篷领口，肺里火辣辣的，好在腿脚还算利索。`,
+        spar: `傍晚钻进酒馆后巷，被退役老兵抓着拆了二十来个回合。虎口震得发麻，额角渗出一层薄汗，倒把胸口积着的闷气打散了不少。`,
+        rest: `外头天色阴得发沉，索性没去公会大厅挤着抢单，窝在吱呀作响的木阁楼里发了半天呆，顺手把磨损的鞋带重新绑紧。`
+      }[digest.workType];
+
+      const mealSceneText = {
+        poor: `天黑后兜里只剩叮当几枚碎铜，缩在廉价食肆最靠墙的油腻木桌边，要了半块硬得能敲晕地精的黑麦面包，泡进飘着两片菜叶的清汤里慢慢咽下去。`,
+        normal: `晚间在码头边的小酒馆要了一碗滚烫的碎肉萝卜炖菜，配上半杯温热的麦茶。热汤滑进胃里那一刻，冻僵的指节总算缓过劲来。`,
+        feast: `今晚难得狠了狠心，在炭火酒馆点了盘滋滋冒油的烤兽肉配松软麦饼。香气扑鼻的那几分钟里，连明天房租的事都被暂时抛到了脑后。`
+      }[digest.mealTier];
+
+      const debtLine = digest.oldDebtSpent > 0
+        ? `\n\n回旅馆的半路上又撞见了商会的收债人，刚捂热的半袋银币被对方面无表情地划走一大半。我没吭声，只是默默把空了大半的钱袋重新系回腰间。`
+        : '';
+
+      const actionLine = pickedAction
+        ? `\n\n趁着暮色还没彻底压下来，我特意绕路去做了件惦记着的小事——${pickedAction}。不算什么惊天动地的壮举，却让这一天多了点属于自己的温度。`
+        : '';
+
+      const careNotes = (st.todayCareLog || []).length > 0
+        ? `\n\n不知为何，今天冥冥之中总觉得有股暖意照拂着自己（${st.todayCareLog.slice(-2).join('、')}），疲惫散去了大半。`
+        : '';
+
+      const farewellNote = (st.discardFeedback?.inWorldEvents || []).length > 0
+        ? `\n\n摸了摸空出一块的行囊，想起不久前${st.discardFeedback.inWorldEvents[st.discardFeedback.inWorldEvents.length - 1]}，心里略微空落落的，但轻装上阵或许也没什么不好。`
+        : '';
+
+      const fantasyDiary = `${weatherStr.split('·')[0].trim()}的晨雾还没散尽，我拢了拢旧斗篷推开旅馆木门。${workSceneText}${actionLine}${debtLine}\n\n${mealSceneText}${careNotes}${farewellNote}\n\n回到狭小的阁楼点起豆大的油灯，听着窗外细碎的风声，把剩下那点微薄的铜板一枚枚数清楚。小人物的日子向来如此，熬过今天，明天太阳照常升起。`;
+
+      // 3. 四幕像素剧场字幕
+      const actSubtitles = [
+        `清晨，${name}拢紧旧斗篷，迎着${weatherStr.split('·')[1] || '微风'}推开旅馆的木门。`,
+        pickedAction ? `白昼营生之余，${name}顺路去${pickedAction}。` : {
+          dock: '南码头的木箱沉得压肩，汗水顺着额角滚进衣领。',
+          hunt: '城郊草丛沙沙作响，握紧手里的旧家伙勉力周旋。',
+          errand: '沿着灰白城墙一路奔走，换来几枚微薄却踏实的铜板。',
+          spar: '后巷尘土飞扬，在一拳一脚的闷响里把疲惫统统甩掉。',
+          rest: '难得偷闲的阴天，窝在阁楼修补磨损的旧装备。'
+        }[digest.workType],
+        digest.mealTier === 'poor'
+          ? '昏暗酒馆角落，硬黑麦面包配菜汤就是今晚的全部犒劳。'
+          : digest.mealTier === 'feast'
+            ? '炭火炙烤的香气弥漫餐桌，难得让自己痛快地饱餐一顿。'
+            : '一碗冒着热气的碎肉炖菜，驱散了奔波一整天的寒意。',
+        digest.oldDebtSpent > 0
+          ? '油灯下数着被商会收债人抽走后所剩无几的铜板，长叹一声吹熄灯火。'
+          : '深夜油灯微微摇曳，记完今天这页残卷，终于可以安心睡去。'
+      ];
+
+      // 4. AI 偶发惊喜（本地兜底约 55% 概率触发，避开 oocBanned）
+      let surprise = null;
+      if (allowSurprise && Math.random() < 0.58) {
+        const banned = (st.discardFeedback?.oocBanned || []).map(x => String(x));
+        const existingItemNames = new Set((st.items || []).map(i => i.name));
+        const existingRelNames = new Set((st.relations || []).map(r => r.name));
+        const availItems = SURPRISE_ITEMS_POOL.filter(i => !existingItemNames.has(i.name) && !banned.some(b => i.name.includes(b)));
+        const availRels = SURPRISE_RELATIONS_POOL.filter(r => !existingRelNames.has(r.name) && !banned.some(b => r.name.includes(b)));
+
+        if (availItems.length && (Math.random() < 0.6 || !availRels.length)) {
+          const pick = availItems[Math.floor(Math.random() * availItems.length)];
+          surprise = { kind: 'item', data: { id: `it_${Date.now()}`, ...pick } };
+        } else if (availRels.length) {
+          const pick = availRels[Math.floor(Math.random() * availRels.length)];
+          surprise = { kind: 'relation', data: { id: `rel_${Date.now()}`, ...pick } };
+        }
+      }
+
+      return {
+        date: digest.date,
+        source: '本地编剧',
+        pickedAction: pickedAction || '',
+        weather: weatherStr,
+        realityRoast: roast,
+        fantasyDiary,
+        sceneConfig: {
+          workType: digest.workType,
+          mealTier: digest.mealTier,
+          weather: weatherCode
+        },
+        actSubtitles,
+        surprise
       };
     }
 
     /**
      * ============================================================================
-     * 模块 5：本地编剧 + Gemini API (gemini-3-flash-preview) 两段式残卷生成
+     * 模块 5：状态初始化与持久化 (guild_pixel_life_v2)
      * ============================================================================
      */
-    function pickOneDirectedAction(rawText) {
-      const list = String(rawText || '')
-        .split(/[\n、,，;；]+/)
-        .map(s => s.trim())
-        .filter(Boolean);
-      if (list.length === 0) return '';
-      return list[Math.floor(Math.random() * list.length)];
+    function createInitialState() {
+      const demo = buildDemoData();
+      const char = {
+        name: '阿灰',
+        charClass: '剑士',
+        hairColor: '#23242d',
+        hairStyle: '短发',
+        cloakColor: '#44634b',
+        companion: '流浪黑猫',
+        appearance: '左眉尾有道浅浅的旧疤，常穿洗得发白的旧斗篷，收工后总爱蹲在屋檐下擦鞋底的泥。',
+        backstory: '背负几个月前远征遗留旧债的底层冒险者，每个月都要被商会收债人截走一笔钱，只能勒紧裤腰带接杂活过日子。'
+      };
+      const st = {
+        version: 2,
+        activeTab: 'theater',
+        selectedDate: '2026-11-30',
+        character: char,
+        life: {
+          alive: true,
+          daysSurvived: 3,
+          hunger: 74,
+          hygiene: 68,
+          health: 86,
+          mood: 72,
+          ailment: '健康',
+          lastDecayTs: Date.now(),
+          deathCause: '',
+          deathEpitaph: ''
+        },
+        activeTask: null,
+        todayCareLog: [],
+        items: [
+          { id: 'it_init_1', icon: '🫖', name: '缺口的锡酒壶', origin: '在南码头帮商船卸完货后，船老大顺手塞来的旧家伙，装温水挺顺手。' },
+          { id: 'it_init_2', icon: '🪙', name: '生锈的铜哨子', origin: '雨夜在桥洞避雨时捡到的，吹起来有点漏风。' }
+        ],
+        relations: [
+          { id: 'rel_init_1', icon: '🧔', name: '独眼搬运工老巴', subtitle: '点头之交', origin: '南码头的老熟人，偶尔会把轻一点的木箱留给你扛。' }
+        ],
+        discardFeedback: {
+          oocBanned: [],
+          inWorldEvents: []
+        },
+        graveyard: [],
+        settings: {
+          geminiApiKey: '',
+          cycleStartDay: 16,
+          spendPulseUrl: '',
+          steadyUrl: '',
+          guildGasUrl: ''
+        },
+        syncMeta: {
+          lastSyncAt: '演示同构数据',
+          spendSource: '演示数据',
+          steadySource: '演示数据'
+        },
+        spendConfig: demo.spendConfig,
+        spendRecords: demo.spendRecords,
+        steadyConfig: demo.steadyConfig,
+        steadyLogs: demo.steadyLogs,
+        debtOverrides: {},
+        ignoredAnomalyIds: [],
+        approvedAnomalyIds: [],
+        diaries: {}
+      };
+
+      // 预置 2026-11-29 与 2026-11-30 两集可立即播放的演示剧集
+      st.diaries['2026-11-29'] = buildLocalChronicle(buildDayDigest('2026-11-29', st), char, '在桥洞喂流浪猫', st, false);
+      st.diaries['2026-11-30'] = buildLocalChronicle(buildDayDigest('2026-11-30', st), char, '', st, false);
+      return st;
     }
 
-    function buildLocalChronicle(digest, char, rawActionText, st = state) {
-      const pickedAction = pickOneDirectedAction(rawActionText);
-      const name = char.name || '阿灰';
-      const cls = char.charClass || '剑士';
-      const hasDebt = digest.oldDebtSpent > 0;
-
-      // 1. 现实锐评（损友口吻，零AI教练废话）
-      let realityRoast = '';
-      if (hasDebt && digest.hobbySpent > 0) {
-        realityRoast = `刚咬牙填了一大窟窿陈年旧债，转头手一痒又给兴趣买了单——你这算盘打得连收账的都看懵了。好在晚上还记得活动两下，没真在屋里躺成咸鱼。`;
-      } else if (hasDebt) {
-        realityRoast = `今天钱包挨了陈年旧账一记闷棍，肉疼归肉疼，起码少了一桩悬在头顶的心事。接下来几天省着点花，别拿外卖安慰自己。`;
-      } else if (digest.totalDose >= 2.0 && digest.mealTier === 'poor') {
-        realityRoast = `吃得像苦行僧，练得像明天就要上战场拼命——你这身体真能扛得住这么抠门的后勤补给吗？嘴上喊累，最后还是死磕完了，挺轴的。`;
-      } else if (digest.workoutCount === 0 && digest.regularSpent > digest.safeDaily) {
-        realityRoast = `脚没怎么动，钱包倒是跑了一场马拉松。行吧，偶尔摆一天烂不算罪大恶极，只要明天别假装忘了今天这茬。`;
-      } else {
-        realityRoast = `不声不响把今天该动的动了、该省的省了，没出什么惊天动地的幺蛾子。平淡得有点无聊，但这种安稳日子其实最难熬出来。`;
-      }
-
-      // 2. 异世界轻小说日记（彻底禁用现代词）
-      let workScene = digest.workScene;
-      if (pickedAction && /书摊|卷轴|买书/.test(pickedAction)) workScene = 'bookstall';
-
-      const workTextMap = {
-        dock: '在南码头跟着脚夫扛了一下午浸潮的矿石箱，收工时肩膀酸得连武器都差点提不稳',
-        forest: '提着旧家伙钻进潮湿雾林，和几只不长眼的绿皮哥布林周旋到虎口发麻',
-        wall: '绕着外城石墙替草药铺跑了两趟急信，风灌进衣领，靴底又磨薄了一层',
-        alley: '溜进酒馆后巷找退役老兵对练，挨了几记闷棍，总算把胸口那股郁气打散',
-        bookstall: '在旧书摊的木棚下蹲了半个下午，翻着发霉的破羊皮卷轴打发时间',
-        attic: '听着窗外淅淅沥沥的雨声，窝在阁楼里擦拭旧装备、顺便喘口气'
-      };
-      const mealTextMap = {
-        poor: '傍晚摸了摸干瘪的钱袋，缩在食肆角落要了半块硬得能砸晕史莱姆的黑麦面包配菜叶清汤，慢吞吞嚼着垫肚子。',
-        normal: '天色暗下来时拐进码头边油腻的小酒馆，点了份冒着热气的碎肉炖菜和半杯温麦茶，一口滚烫下肚才算活过来。',
-        feast: '今晚破例没委屈自己，在壁炉旁要了盘滋滋冒油的烤兽肉配浓汤，油香顺着喉咙滑下去，连旧债带来的闷气都轻了半分。'
-      };
-
-      const actionSentence = pickedAction ? `趁着空当，我还特意去「${pickedAction}」，算是给灰扑扑的日子添了点乐子。` : '';
-      const debtSentence = hasDebt ? '刚攥热乎的几枚银币还没捂出温度，转角就撞上商会收债人被截走大半——几个月前远征留下的旧债，今晚又啃掉了一角。' : '';
-      const careSentence = (st.todayCareLog && st.todayCareLog.length > 0)
-        ? `恍惚间像是被什么看不见的善意照料过（${st.todayCareLog.slice(-2).join('、')}），浑身竟暖和了不少。`
-        : '';
-      const inWorldLoss = (st.discardFeedback?.inWorldEvents?.length > 0)
-        ? `路过当铺街口时，心里还是微微空了一下——想起前阵子${st.discardFeedback.inWorldEvents[st.discardFeedback.inWorldEvents.length - 1]}。`
-        : '';
-      const relationCameo = (st.relations && st.relations.length > 0)
-        ? `半路上还碰见了${st.relations[0].name}，互相点了点头没多废话。`
-        : '';
-
-      const fantasyDiary = `清晨推开旅馆吱呀作响的木门，${name}整了整旧斗篷踏上石板路。身为一名讨生活的${cls}，白天的营生半点不轻松——我${workTextMap[workScene]}。${actionSentence}${relationCameo}${debtSentence}\n\n${mealTextMap[digest.mealTier]}${careSentence}${inWorldLoss}夜深了，回到阁楼拧小油灯火苗，明天还得接着在这座城里混口饭吃。`;
-
-      // 偶发惊喜赋予（约 45% 概率在本地生成）
-      const surprisePool = [
-        { kind: 'item', icon: '🧀', name: '半块硬奶酪', origin: '酒馆厨娘见你太瘦，收摊时用油纸包着塞给你的。' },
-        { kind: 'item', icon: '🕯️', name: '半截蜂蜡烛', origin: '在旧书摊角落花一枚裂口铜板顺手换来的，烧起来有淡淡蜂蜜味。' },
-        { kind: 'item', icon: '🧣', name: '起球的灰围巾', origin: '从旅馆失物筐里捡来的无人认领旧物，挡夜风勉强够用。' },
-        { kind: 'relation', icon: '👵', name: '酒馆老板娘玛莎', subtitle: '偶尔赊账', origin: '嘴上嫌你穷酸，真到下雨天还是会多舀一勺肉汤。' },
-        { kind: 'relation', icon: '🐕', name: '断尾流浪狗阿黄', subtitle: '认得你脚步', origin: '分过它半块硬面包边后，每天傍晚都在巷口等你。' }
-      ];
-      const existingNames = new Set([...(st.items || []).map(x => x.name), ...(st.relations || []).map(x => x.name), ...(st.discardFeedback?.oocBanned || [])]);
-      const candidates = surprisePool.filter(x => !existingNames.has(x.name));
-      const surpriseGrant = (candidates.length > 0 && Math.random() < 0.5)
-        ? candidates[Math.floor(Math.random() * candidates.length)]
-        : null;
-
-      return {
-        date: digest.date,
-        isAI: false,
-        createdAt: new Date().toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' }),
-        realityRoast,
-        fantasyDiary,
-        pickedAction,
-        surpriseGrant,
-        theater: {
-          workScene,
-          mealTier: digest.mealTier,
-          weather: digest.weather,
-          debtCollector: hasDebt,
-          subtitles: [
-            `晨雾还没散尽，${name}推开旅馆木门，踩上潮湿的石板路。`,
-            pickedAction ? `白昼奔波之余，${name}去「${pickedAction}」消磨了一段光阴。` : `${cls}的营生半点不轻松，汗水顺着额角砸在异界的尘土里。`,
-            hasDebt ? '暮色里商会收债人截走了大半银币，桌上只剩热气微弱的晚饭。' : '壁炉火星噼啪跳动，一口热饭总算抚平了白天的酸痛。',
-            '深夜油灯摇曳，小人物数完微凉的铜板，在安静里坠入梦乡。'
-          ]
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          const base = createInitialState();
+          return {
+            ...base,
+            ...parsed,
+            character: { ...base.character, ...(parsed.character || {}) },
+            life: { ...base.life, ...(parsed.life || {}) },
+            settings: { ...base.settings, ...(parsed.settings || {}) },
+            syncMeta: { ...base.syncMeta, ...(parsed.syncMeta || {}) },
+            discardFeedback: { ...base.discardFeedback, ...(parsed.discardFeedback || {}) },
+            diaries: parsed.diaries && Object.keys(parsed.diaries).length ? parsed.diaries : base.diaries
+          };
         }
-      };
+        const st = createInitialState();
+        const legacyRaw = localStorage.getItem(LEGACY_KEY);
+        if (legacyRaw) {
+          const leg = JSON.parse(legacyRaw);
+          if (leg && leg.settings) {
+            st.settings.spendPulseUrl = leg.settings.spendPulseUrl || '';
+            st.settings.steadyUrl = leg.settings.steadyUrl || '';
+            st.settings.geminiApiKey = leg.settings.geminiApiKey || '';
+            st.settings.cycleStartDay = leg.settings.cycleStartDay || 16;
+          }
+        }
+        return st;
+      } catch (e) {
+        return createInitialState();
+      }
     }
 
-    async function fetchWithBackoff(url, options, retries = 2) {
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (_) {}
+    }
+
+    state = loadState();
+
+    /**
+     * ============================================================================
+     * 模块 6：Gemini API 编剧引擎（含指数退避 + 严格 JSON 结构 + 兜底）
+     * ============================================================================
+     */
+    const GEMINI_SYSTEM_PROMPT = `你是「异界残卷」的轻小说编剧兼损友旁白。
+严格规则：
+1. 输出严格合法的 JSON，字段：realityRoast, fantasyDiary, weather, sceneConfig({workType,mealTier,weather}), actSubtitles(4句数组), surprise(可选对象或null)。
+2. realityRoast：2-3句简体中文，损友口吻锐评今日现实反差，绝不出现“值得肯定、继续保持、财务健康”等AI说教词。
+3. fantasyDiary：220~340字异世界底层小人物轻小说日记，绝对禁用任何现代词汇（如日元、预算、健身房、卡路里、APP等）。自然融入主角职业、外貌、每月被商会收债人截走旧债的背景、饮食消费对应的伙食档次、运动强度对应的白昼营生，以及玩家指定的今日动作（如有）与照料记录。
+4. sceneConfig.workType 仅限 'dock'|'hunt'|'errand'|'spar'|'rest'；mealTier 仅限 'poor'|'normal'|'feast'；weather 仅限 'rain'|'clear'|'fog'。
+5. surprise：约50%概率为 null，50%概率赋予一件符合低魔小人物世界观的古怪小物或一段底层NPC羁绊，格式：
+   - 物品：{"kind":"item","icon":"🕯️","name":"名称","origin":"一句来历"}
+   - 关系：{"kind":"relation","icon":"🧓","name":"人名","subtitle":"关系","origin":"一句结识经过"}
+   严禁生成与 oocBanned 列表相似的违和内容。`;
+
+    async function fetchWithBackoff(url, options, maxRetries = 2) {
       let delay = 1000;
-      for (let i = 0; i <= retries; i++) {
+      for (let i = 0; i <= maxRetries; i++) {
         try {
           const res = await fetch(url, options);
-          if ((res.status === 429 || res.status >= 500) && i < retries) {
+          if ((res.status === 429 || res.status >= 500) && i < maxRetries) {
             await new Promise(r => setTimeout(r, delay));
             delay *= 2;
             continue;
           }
           return res;
         } catch (err) {
-          if (i < retries) { await new Promise(r => setTimeout(r, delay)); delay *= 2; continue; }
+          if (i < maxRetries) {
+            await new Promise(r => setTimeout(r, delay));
+            delay *= 2;
+            continue;
+          }
           throw err;
         }
       }
     }
 
-    async function callGeminiChronicle(digest, char, rawActionText) {
+    async function callGeminiDiary(digest, pickedAction) {
       const apiKey = (state.settings.geminiApiKey || '').trim();
-      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${encodeURIComponent(apiKey)}`;
-
-      const actionCandidates = String(rawActionText || '').split(/[\n、,，;；]+/).map(s => s.trim()).filter(Boolean);
-
-      const sysPrompt = `你是「异界残卷 · 养人像素剧场」的轻小说编剧兼现实损友。
-必须严格返回合法 JSON，包含：realityRoast, fantasyDiary, pickedAction, theater, surpriseGrant, vitalDelta。
-铁律：
-1. realityRoast：2~3句现实锐评，损友口吻直戳反差，绝对禁止“值得肯定、继续保持、财务健康、非常棒、加油”等AI教练废话。
-2. fantasyDiary：220~320字异世界小人物轻小说日记，绝对禁用任何现代词汇（绝不可出现日元、元、预算、卡路里、dose、健身房、外卖、APP等）。自然融汇今日伙食、白昼营生、采纳的那个指定动作、背负历史旧债被收债人截钱的窘迫、身上的伤病与被隔屏照料的余温、现有物品或熟人的客串，以及世界观内丢弃物品的余波（严禁提及 oocBanned 列表里的东西）。
-3. pickedAction：若用户提供了 actionCandidates，只能从中挑 1 个写入；若为空则输出 ""。
-4. theater：{ workScene: "dock"|"forest"|"wall"|"alley"|"bookstall"|"attic", mealTier: "poor"|"normal"|"feast", weather: "clear"|"rain"|"fog", debtCollector: boolean, subtitles: 长度严格为4的字符串数组（每句18~32字轻小说旁白，禁现代词） }。
-5. surpriseGrant：可为 null，或 35%~60% 概率偶发赋予 1 件新物品或 1 段新关系：{ kind: "item"|"relation", icon: "单个emoji", name: "短名", subtitle: "关系程度(仅relation)", origin: "简短获得/结识由来" }，绝不可与现有物品/关系或 oocBanned 重复。
-6. vitalDelta：{ hunger: -10..10, hygiene: -10..10, health: -8..8, mood: -10..10 }。`;
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`;
 
       const userPayload = {
-        character: char,
-        life: state.life,
+        character: state.character,
+        vitals: {
+          hunger: state.life.hunger,
+          hygiene: state.life.hygiene,
+          health: state.life.health,
+          mood: state.life.mood,
+          ailment: state.life.ailment,
+          daysSurvived: state.life.daysSurvived
+        },
+        realityDigest: digest,
+        pickedDirectedAction: pickedAction || null,
         todayCareLog: state.todayCareLog,
-        existingItems: state.items.map(i => i.name),
-        existingRelations: state.relations.map(r => r.name),
-        oocBanned: state.discardFeedback.oocBanned.slice(-10),
-        recentInWorldLosses: state.discardFeedback.inWorldEvents.slice(-3),
-        actionCandidates,
-        digest
+        currentItems: state.items.map(i => i.name),
+        currentRelations: state.relations.map(r => r.name),
+        oocBanned: state.discardFeedback.oocBanned,
+        recentFarewells: state.discardFeedback.inWorldEvents.slice(-2)
       };
 
       const res = await fetchWithBackoff(apiUrl, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          systemInstruction: { parts: [{ text: sysPrompt }] },
+          systemInstruction: { parts: [{ text: GEMINI_SYSTEM_PROMPT }] },
           contents: [{ role: 'user', parts: [{ text: JSON.stringify(userPayload) }] }],
-          generationConfig: { responseMimeType: 'application/json', temperature: 0.9 }
+          generationConfig: { responseMimeType: 'application/json' }
         })
       });
 
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
-      const data = await res.json();
-      const raw = data?.candidates?.[0]?.content?.parts?.[0]?.text;
-      if (!raw) throw new Error('空响应');
-      const parsed = JSON.parse(raw.replace(/^```json\s*/i, '').replace(/```$/i, '').trim());
-      const fallback = buildLocalChronicle(digest, char, rawActionText, state);
+      const json = await res.json();
+      const text = json?.candidates?.[0]?.content?.parts?.[0]?.text;
+      if (!text) throw new Error('AI 未返回内容');
+      const cleaned = text.replace(/^```json\s*/i, '').replace(/```$/i, '').trim();
+      const parsed = JSON.parse(cleaned);
+      if (!parsed.realityRoast || !parsed.fantasyDiary) throw new Error('返回字段不完整');
 
-      const validScenes = ['dock', 'forest', 'wall', 'alley', 'bookstall', 'attic'];
-      const validMeals = ['poor', 'normal', 'feast'];
-      const validWeathers = ['clear', 'rain', 'fog'];
-      const th = parsed.theater || {};
+      let surpriseObj = null;
+      if (parsed.surprise && parsed.surprise.name && (parsed.surprise.kind === 'item' || parsed.surprise.kind === 'relation')) {
+        surpriseObj = {
+          kind: parsed.surprise.kind,
+          data: {
+            id: `${parsed.surprise.kind === 'item' ? 'it' : 'rel'}_${Date.now()}`,
+            icon: parsed.surprise.icon || (parsed.surprise.kind === 'item' ? '🎁' : '🤝'),
+            name: String(parsed.surprise.name).slice(0, 16),
+            subtitle: String(parsed.surprise.subtitle || '偶遇相识').slice(0, 10),
+            origin: String(parsed.surprise.origin || '在异界街头偶然结下的缘分。').slice(0, 70)
+          }
+        };
+      }
+
+      const validWork = ['dock', 'hunt', 'errand', 'spar', 'rest'].includes(parsed.sceneConfig?.workType)
+        ? parsed.sceneConfig.workType : digest.workType;
+      const validMeal = ['poor', 'normal', 'feast'].includes(parsed.sceneConfig?.mealTier)
+        ? parsed.sceneConfig.mealTier : digest.mealTier;
+      const validWeather = ['rain', 'clear', 'fog'].includes(parsed.sceneConfig?.weather)
+        ? parsed.sceneConfig.weather : 'rain';
 
       return {
         date: digest.date,
-        isAI: true,
-        createdAt: new Date().toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' }),
-        realityRoast: String(parsed.realityRoast || fallback.realityRoast),
-        fantasyDiary: String(parsed.fantasyDiary || fallback.fantasyDiary),
-        pickedAction: String(parsed.pickedAction || ''),
-        surpriseGrant: parsed.surpriseGrant && parsed.surpriseGrant.name ? parsed.surpriseGrant : null,
-        vitalDelta: parsed.vitalDelta || null,
-        theater: {
-          workScene: validScenes.includes(th.workScene) ? th.workScene : fallback.theater.workScene,
-          mealTier: validMeals.includes(th.mealTier) ? th.mealTier : fallback.theater.mealTier,
-          weather: validWeathers.includes(th.weather) ? th.weather : fallback.theater.weather,
-          debtCollector: Boolean(th.debtCollector),
-          subtitles: Array.isArray(th.subtitles) && th.subtitles.length === 4 ? th.subtitles.map(String) : fallback.theater.subtitles
-        }
+        source: 'Gemini AI 编剧',
+        pickedAction: pickedAction || '',
+        weather: parsed.weather || '微凉 · 细雨',
+        realityRoast: parsed.realityRoast,
+        fantasyDiary: parsed.fantasyDiary,
+        sceneConfig: { workType: validWork, mealTier: validMeal, weather: validWeather },
+        actSubtitles: Array.isArray(parsed.actSubtitles) && parsed.actSubtitles.length === 4
+          ? parsed.actSubtitles
+          : buildLocalChronicle(digest, state.character, pickedAction, state, false).actSubtitles,
+        surprise: surpriseObj
       };
     }
 
     /**
      * ============================================================================
-     * 模块 6：隔屏养人——限时现实照料任务、自然衰减与硬核死亡 (Permadeath)
+     * 模块 7：2D 像素剧场渲染引擎 (320x180 Crisp Canvas + 实时头像 + 照料特效)
      * ============================================================================
      */
-    const LOCAL_CARE_TASKS = {
-      feed: [
-        { real: '去喝完一大杯温水或吃点正经蛋白质食物，并在心里确认下一顿不乱点高油外卖。', isekai: '替TA在街角买到刚出炉的热黑麦面包与一碗热菜汤。' },
-        { real: '起身吃一颗水果、一把坚果或喝杯温牛奶/豆浆，别空着肚子硬扛。', isekai: '往TA的行囊里塞进两块耐饿的燕麦干粮与温麦茶。' }
-      ],
-      clean: [
-        { real: '现在去洗把脸、刷牙，或者把眼前凌乱的书桌收拾干净 3 分钟。', isekai: '替TA在旅馆后院烧了一桶热水，洗掉满身码头的泥灰与汗渍。' },
-        { real: '把堆在椅子上的衣服叠好或扔进洗衣机，顺手擦一下手机屏幕。', isekai: '帮TA把洗得发白的旧斗篷掸净灰尘、在壁炉边烘干。' }
-      ],
-      heal: [
-        { real: '立刻离开屏幕做 3 分钟肩颈拉伸与深呼吸，放松绷紧的肩膀与眼睛。', isekai: '从草药婆手里换到一贴温热的止痛膏药与半碗姜汤。' },
-        { real: '倒一杯热水慢慢喝完，闭眼休息 2 分钟，承诺今晚不报复性熬夜。', isekai: '用干净麻布重新包扎好TA的旧伤，让TA在阁楼好好喘口气。' }
-      ],
-      cheer: [
-        { real: '起身在屋里走动 3 分钟，或者听完一首让你心情松弛的歌。', isekai: '在酒馆暖炉边烤干湿透的皮靴，顺便听吟游诗人弹了半首小曲。' },
-        { real: '深吸一口气，在心里默念一件今天哪怕很小、但还不算太糟的事。', isekai: '巷口的小黑猫蹭了蹭TA的裤脚，乌云散开了一小块。' }
-      ]
+    const theater = {
+      playing: false,
+      time: 0, // 0 ~ 60 seconds
+      speed: 1,
+      lastTs: 0,
+      careFx: null, // { type, untilTs }
+      creatorPose: 0
     };
 
-    const CARE_META = {
-      feed: { label: '🍖 喂食任务', fx: 'feed' },
-      clean: { label: '🧼 清洁任务', fx: 'clean' },
-      heal: { label: '💊 治病疗伤任务', fx: 'heal' },
-      cheer: { label: '🎲 提振心情任务', fx: 'cheer' }
+    const ACT_TITLES = [
+      '第一幕 · 晨雾启程',
+      '第二幕 · 白昼营生',
+      '第三幕 · 暮色食肆',
+      '第四幕 · 深夜油灯'
+    ];
+
+    function px(ctx, x, y, w, h, color) {
+      ctx.fillStyle = color;
+      ctx.fillRect(Math.floor(x), Math.floor(y), Math.floor(w), Math.floor(h));
+    }
+
+    // 绘制可定制像素主角（用于剧场、头像、捏人预览）
+    function drawPixelHero(ctx, x, y, char, opts = {}) {
+      const { walkPhase = 0, pose = 'idle', sick = false, facing = 1 } = opts;
+      const bob = Math.round(Math.sin(walkPhase * 2) * 1);
+      const legOffset = pose === 'walk' ? Math.round(Math.sin(walkPhase * 2) * 2) : 0;
+      const armSwing = pose === 'work' ? Math.round(Math.sin(walkPhase * 3) * 3) : 0;
+
+      const hair = char.hairColor || '#23242d';
+      const cloak = char.cloakColor || '#44634b';
+      const cloakDark = shadeHex(cloak, -28);
+      const cloakLight = shadeHex(cloak, 18);
+      const skin = sick ? '#d8cfb8' : '#efd0b1';
+
+      // 脚底阴影
+      px(ctx, x - 6, y + 1, 13, 3, 'rgba(0,0,0,0.42)');
+
+      // 靴子与双腿
+      px(ctx, x - 4 + legOffset, y - 5, 3, 6, '#2a221d');
+      px(ctx, x + 1 - legOffset, y - 5, 3, 6, '#2a221d');
+
+      // 斗篷与躯干
+      px(ctx, x - 6, y - 16 + bob, 12, 12, cloakDark);
+      px(ctx, x - 5, y - 15 + bob, 10, 10, cloak);
+      px(ctx, x - 3, y - 14 + bob, 6, 4, cloakLight);
+      // 腰带
+      px(ctx, x - 5, y - 8 + bob, 10, 2, '#5a3b22');
+      px(ctx, x - 1, y - 8 + bob, 2, 2, '#d4af63');
+
+      // 头部与五官
+      px(ctx, x - 4, y - 24 + bob, 8, 8, skin);
+      const eyeX = facing >= 0 ? x + 1 : x - 3;
+      px(ctx, eyeX, y - 21 + bob, 1, 2, '#181a22');
+      px(ctx, eyeX - 3 * facing, y - 21 + bob, 1, 2, '#181a22');
+
+      // 发型
+      px(ctx, x - 5, y - 26 + bob, 10, 3, hair);
+      px(ctx, x - 5, y - 24 + bob, 2, 4, hair);
+      px(ctx, x + 3, y - 24 + bob, 2, 3, hair);
+      if (char.hairStyle === '中长发') {
+        px(ctx, x - 6, y - 22 + bob, 2, 8, hair);
+        px(ctx, x + 4, y - 22 + bob, 2, 7, hair);
+      } else if (char.hairStyle === '束发') {
+        px(ctx, x - 7 * facing, y - 24 + bob, 3, 5, hair);
+        px(ctx, x - 5 * facing, y - 23 + bob, 2, 2, '#c84b4b');
+      }
+
+      // 职业专属武器
+      const wx = x + 6 * facing;
+      const wy = y - 14 + bob + armSwing;
+      if (char.charClass === '剑士') {
+        px(ctx, wx, wy - 8, 2, 11, '#b8c2d1');
+        px(ctx, wx - 1, wy + 2, 4, 2, '#d4af63');
+        px(ctx, wx, wy + 4, 2, 3, '#5c3c24');
+      } else if (char.charClass === '魔法师') {
+        px(ctx, wx, wy - 10, 2, 18, '#6e4a2b');
+        px(ctx, wx - 1, wy - 12, 4, 4, '#67c8e8');
+        px(ctx, wx, wy - 11, 2, 2, '#e6f9ff');
+      } else if (char.charClass === '游侠') {
+        px(ctx, x - 5, y - 16 + bob, 10, 2, '#9e3b3b'); // 围巾
+        px(ctx, wx, wy - 7, 2, 13, '#8c5a32');
+        px(ctx, wx - 1 * facing, wy - 5, 1, 9, '#d8d2c5');
+      } else {
+        // 佣兵手斧
+        px(ctx, wx, wy - 7, 2, 14, '#5e3d24');
+        px(ctx, wx + (facing > 0 ? 1 : -4), wy - 7, 4, 5, '#9ea7b8');
+      }
+
+      // 伤病视觉提示（冷汗 / 创可贴）
+      if (sick) {
+        px(ctx, x - 6, y - 23 + bob, 2, 3, '#72c8f0');
+        px(ctx, x + 1, y - 19 + bob, 3, 2, '#e8dcc0');
+      }
+
+      // 随身伴侣
+      if (char.companion === '流浪黑猫') {
+        const cx = x - 14 * facing;
+        const cy = y - 1 + Math.round(Math.sin(walkPhase * 2 + 1) * 0.6);
+        px(ctx, cx, cy - 4, 7, 4, '#1b1d26');
+        px(ctx, cx + (facing > 0 ? 4 : 0), cy - 7, 4, 4, '#1b1d26');
+        px(ctx, cx + (facing > 0 ? 6 : 1), cy - 6, 1, 1, '#e6c555');
+        px(ctx, cx - (facing > 0 ? 2 : -7), cy - 6, 2, 3, '#1b1d26');
+      } else if (char.companion === '旧铜提灯') {
+        const lx = x - 8 * facing;
+        const ly = y - 12 + bob;
+        ctx.fillStyle = 'rgba(230, 157, 69, 0.22)';
+        ctx.beginPath();
+        ctx.arc(lx + 1, ly + 2, 8, 0, Math.PI * 2);
+        ctx.fill();
+        px(ctx, lx, ly, 3, 4, '#e69d45');
+        px(ctx, lx, ly - 1, 3, 1, '#8c6b32');
+      }
+    }
+
+    function drawRain(ctx, tick, count = 28) {
+      ctx.fillStyle = 'rgba(165, 195, 225, 0.35)';
+      for (let i = 0; i < count; i++) {
+        const rx = ((i * 37 + tick * 2.4) % 330) - 5;
+        const ry = ((i * 23 + tick * 5.2) % 185) - 5;
+        ctx.fillRect(Math.floor(rx), Math.floor(ry), 1, 5);
+      }
+    }
+
+    function renderTheaterFrame(nowTs) {
+      const canvas = document.getElementById('pixel-theater-canvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      const W = 320, H = 180;
+      const tick = nowTs / 60;
+
+      ctx.clearRect(0, 0, W, H);
+
+      // 若角色已死亡，展示寂静的雨夜墓碑场景
+      if (!state.life.alive) {
+        px(ctx, 0, 0, W, H, '#0c0f17');
+        px(ctx, 0, 126, W, 54, '#141a24');
+        // 墓碑
+        px(ctx, 146, 84, 28, 44, '#5a6270');
+        px(ctx, 150, 78, 20, 6, '#5a6270');
+        px(ctx, 152, 94, 16, 2, '#2d333d');
+        px(ctx, 155, 100, 10, 2, '#2d333d');
+        // 熄灭的蜡烛与野花
+        px(ctx, 134, 122, 4, 7, '#d8cfb8');
+        px(ctx, 180, 122, 2, 6, '#3fa876');
+        px(ctx, 179, 120, 4, 3, '#d4af63');
+        drawRain(ctx, tick, 40);
+        return;
+      }
+
+      const ep = state.diaries[state.selectedDate] || Object.values(state.diaries)[0];
+      const cfg = ep?.sceneConfig || { workType: 'dock', mealTier: 'normal', weather: 'rain' };
+      const actIdx = clamp(Math.floor(theater.time / 15), 0, 3);
+      const actProgress = (theater.time % 15) / 15;
+      const isSick = state.life.ailment !== '健康';
+
+      if (actIdx === 0) {
+        // 第一幕：晨雾启程
+        px(ctx, 0, 0, W, 118, '#1b2436');
+        px(ctx, 0, 62, W, 56, '#2a3447');
+        // 远山与城墙剪影
+        px(ctx, 0, 92, W, 26, '#171c28');
+        for (let i = 0; i < 12; i++) px(ctx, i * 28, 84, 16, 10, '#171c28');
+        // 旅馆小屋
+        px(ctx, 22, 68, 54, 52, '#2b2421');
+        px(ctx, 18, 60, 62, 10, '#452b24');
+        px(ctx, 34, 84, 14, 14, '#e69d45');
+        px(ctx, 52, 92, 16, 28, '#1a1412');
+        // 石板路
+        px(ctx, 0, 120, W, 60, '#232834');
+        px(ctx, 0, 120, W, 3, '#384052');
+        const heroX = 68 + actProgress * 185;
+        drawPixelHero(ctx, heroX, 132, state.character, { walkPhase: tick * 0.25, pose: 'walk', sick: isSick, facing: 1 });
+        if (cfg.weather === 'rain') drawRain(ctx, tick, 24);
+      } else if (actIdx === 1) {
+        // 第二幕：白昼营生
+        if (cfg.workType === 'dock') {
+          px(ctx, 0, 0, W, 92, '#2d3e52');
+          px(ctx, 0, 92, W, 34, '#1b354d'); // 海面
+          px(ctx, 0, 120, W, 60, '#3a2e25'); // 木码头
+          // 木箱堆
+          px(ctx, 210, 96, 24, 24, '#7a5432');
+          px(ctx, 236, 102, 20, 18, '#694628');
+          px(ctx, 218, 78, 18, 18, '#8a603a');
+          const heroX = 95 + Math.sin(actProgress * Math.PI * 2) * 35;
+          drawPixelHero(ctx, heroX, 130, state.character, { walkPhase: tick * 0.3, pose: 'work', sick: isSick, facing: 1 });
+          px(ctx, heroX + 4, 106, 11, 10, '#8f653c'); // 扛着箱子
+        } else if (cfg.workType === 'hunt') {
+          px(ctx, 0, 0, W, 116, '#1f302c');
+          // 树木剪影
+          for (let i = 0; i < 7; i++) {
+            px(ctx, 18 + i * 48, 42, 12, 76, '#18211e');
+            px(ctx, 6 + i * 48, 28, 36, 36, '#233b30');
+          }
+          px(ctx, 0, 118, W, 62, '#263829');
+          drawPixelHero(ctx, 126, 134, state.character, { walkPhase: tick * 0.35, pose: 'work', sick: isSick, facing: 1 });
+          // 史莱姆小怪
+          const sy = 124 - Math.abs(Math.sin(tick * 0.2)) * 8;
+          px(ctx, 188, sy, 18, 12, '#4ba892');
+          px(ctx, 192, sy + 4, 2, 2, '#0e1015');
+          px(ctx, 200, sy + 4, 2, 2, '#0e1015');
+        } else if (cfg.workType === 'errand') {
+          px(ctx, 0, 0, W, 116, '#39485e');
+          px(ctx, 0, 74, W, 44, '#4b505c'); // 城墙
+          for (let i = 0; i < 16; i++) px(ctx, i * 20, 68, 12, 6, '#4b505c');
+          px(ctx, 0, 118, W, 62, '#2f323d');
+          const heroX = 40 + ((actProgress * 260) % 240);
+          drawPixelHero(ctx, heroX, 134, state.character, { walkPhase: tick * 0.42, pose: 'walk', sick: isSick, facing: 1 });
+        } else if (cfg.workType === 'spar') {
+          px(ctx, 0, 0, W, 118, '#241e26');
+          px(ctx, 0, 118, W, 62, '#2e2729');
+          drawPixelHero(ctx, 132, 134, state.character, { walkPhase: tick * 0.4, pose: 'work', sick: isSick, facing: 1 });
+          // 沙袋/木桩
+          px(ctx, 178, 72, 4, 24, '#6e4e32');
+          px(ctx, 172, 96, 16, 28, '#8c4434');
+        } else {
+          // 雨天阁楼休息
+          px(ctx, 0, 0, W, H, '#181a24');
+          px(ctx, 220, 32, 48, 42, '#24324a');
+          px(ctx, 0, 124, W, 56, '#261e1a');
+          drawPixelHero(ctx, 148, 132, state.character, { walkPhase: tick * 0.1, pose: 'idle', sick: isSick, facing: 1 });
+          drawRain(ctx, tick, 20);
+        }
+      } else if (actIdx === 2) {
+        // 第三幕：暮色食肆
+        px(ctx, 0, 0, W, H, '#211815');
+        // 壁炉暖光
+        px(ctx, 28, 66, 42, 54, '#362a26');
+        px(ctx, 36, 86, 26, 34, '#140f0d');
+        const flicker = Math.round(Math.sin(tick * 0.5) * 2);
+        px(ctx, 41, 102 + flicker, 16, 16 - flicker, '#e67e22');
+        px(ctx, 45, 108 + flicker, 8, 10 - flicker, '#f5cc64');
+        // 地板与木桌
+        px(ctx, 0, 120, W, 60, '#2c201a');
+        drawPixelHero(ctx, 145, 130, state.character, { walkPhase: tick * 0.12, pose: 'idle', sick: isSick, facing: 1 });
+        px(ctx, 162, 116, 48, 6, '#6e472b');
+        px(ctx, 166, 122, 5, 16, '#4d311d');
+        px(ctx, 201, 122, 5, 16, '#4d311d');
+        // 餐点档次
+        if (cfg.mealTier === 'poor') {
+          px(ctx, 174, 112, 10, 4, '#8c6239'); // 黑麦面包
+          px(ctx, 188, 111, 10, 5, '#6c7a6e'); // 清汤
+        } else if (cfg.mealTier === 'feast') {
+          px(ctx, 170, 110, 22, 6, '#b84b34'); // 烤兽肉大盘
+          px(ctx, 195, 109, 8, 7, '#e6a832'); // 麦酒杯
+        } else {
+          px(ctx, 174, 110, 14, 6, '#c77a32'); // 碎肉炖菜
+          px(ctx, 192, 111, 7, 5, '#d4af63'); // 麦茶
+        }
+      } else {
+        // 第四幕：深夜油灯
+        px(ctx, 0, 0, W, H, '#0f121b');
+        // 窗外夜空与星月
+        px(ctx, 42, 26, 56, 48, '#162033');
+        px(ctx, 82, 34, 8, 8, '#f0e2b6');
+        px(ctx, 68, 26, 2, 48, '#2b221e');
+        px(ctx, 42, 49, 56, 2, '#2b221e');
+        // 地板与书桌
+        px(ctx, 0, 122, W, 58, '#1d1816');
+        px(ctx, 182, 104, 58, 6, '#573a24');
+        px(ctx, 186, 110, 5, 22, '#3d2818');
+        px(ctx, 231, 110, 5, 22, '#3d2818');
+        // 油灯暖光晕
+        const glowR = 26 + Math.sin(tick * 0.35) * 3;
+        ctx.fillStyle = 'rgba(230, 157, 69, 0.16)';
+        ctx.beginPath();
+        ctx.arc(216, 98, glowR, 0, Math.PI * 2);
+        ctx.fill();
+        px(ctx, 213, 96, 6, 8, '#d4af63');
+        px(ctx, 215, 92, 2, 4, '#fff1b8');
+        drawPixelHero(ctx, 166, 130, state.character, { walkPhase: tick * 0.08, pose: 'idle', sick: isSick, facing: 1 });
+        if (cfg.weather === 'rain') drawRain(ctx, tick, 18);
+      }
+
+      // 照料完成 3 秒像素治愈特效叠加层
+      if (theater.careFx && nowTs < theater.careFx.untilTs) {
+        const elapsed = (3000 - (theater.careFx.untilTs - nowTs)) / 1000;
+        const fxColor = theater.careFx.type === 'feed' ? '#f5b841'
+          : theater.careFx.type === 'clean' ? '#63c5f2'
+          : theater.careFx.type === 'heal' ? '#f06a7e'
+          : '#52d694';
+        for (let i = 0; i < 10; i++) {
+          const pxX = 110 + ((i * 23) % 100);
+          const pxY = 128 - ((elapsed * 28 + i * 11) % 68);
+          px(ctx, pxX, pxY, 4, 4, fxColor);
+          px(ctx, pxX + 1, pxY + 1, 2, 2, '#fff7e6');
+        }
+      }
+    }
+
+    function renderAvatarCanvases() {
+      const hdrCanvas = document.getElementById('header-avatar-canvas');
+      if (hdrCanvas) {
+        const c = hdrCanvas.getContext('2d');
+        c.clearRect(0, 0, 36, 36);
+        drawPixelHero(c, 18, 32, state.character, { pose: 'idle', sick: state.life.ailment !== '健康' });
+      }
+      const prevCanvas = document.getElementById('creator-preview-canvas');
+      if (prevCanvas && !document.getElementById('modal-creator').classList.contains('hidden')) {
+        const c = prevCanvas.getContext('2d');
+        c.clearRect(0, 0, 44, 44);
+        const poses = ['idle', 'walk', 'work'];
+        const draftChar = getCreatorDraftChar();
+        drawPixelHero(c, 22, 37, draftChar, {
+          walkPhase: performance.now() / 220,
+          pose: poses[theater.creatorPose % 3],
+          sick: false
+        });
+      }
+    }
+
+    function updateTheaterHUD() {
+      const ep = state.diaries[state.selectedDate] || Object.values(state.diaries)[0];
+      const actIdx = clamp(Math.floor(theater.time / 15), 0, 3);
+      const sec = Math.floor(theater.time);
+
+      document.getElementById('theater-act-title').textContent = state.life.alive
+        ? ACT_TITLES[actIdx]
+        : '终章 · 雨夜墓碑';
+      document.getElementById('theater-timecode').textContent = `00:${pad2(sec)} / 01:00`;
+      document.getElementById('theater-timeline-fill').style.width = `${(theater.time / 60) * 100}%`;
+
+      const subEl = document.getElementById('theater-subtitle');
+      if (!state.life.alive) {
+        subEl.textContent = state.life.deathEpitaph || '雨点敲打着石碑，异世界的灯火已经熄灭。';
+      } else if (ep && Array.isArray(ep.actSubtitles)) {
+        subEl.textContent = ep.actSubtitles[actIdx] || '';
+      }
+
+      document.getElementById('ui-play-icon').textContent = theater.playing ? '⏸' : '▶';
+      document.getElementById('ui-play-label').textContent = theater.playing ? '暂停' : '播放';
+      const overlay = document.getElementById('btn-canvas-play');
+      overlay.style.opacity = theater.playing ? '0' : '1';
+      overlay.style.pointerEvents = theater.playing ? 'none' : 'auto';
+    }
+
+    function theaterLoop(nowTs) {
+      if (theater.lastTs) {
+        const dt = Math.min(0.1, (nowTs - theater.lastTs) / 1000);
+        if (theater.playing) {
+          theater.time += dt * theater.speed;
+          if (theater.time >= 60) {
+            theater.time = 60;
+            theater.playing = false;
+          }
+          updateTheaterHUD();
+        }
+      }
+      theater.lastTs = nowTs;
+      renderTheaterFrame(nowTs);
+      renderAvatarCanvases();
+      requestAnimationFrame(theaterLoop);
+    }
+
+    /**
+     * ============================================================================
+     * 模块 8：隔屏养人照料任务、自然衰减与硬核死亡系统 (Permadeath)
+     * ============================================================================
+     */
+    const CARE_TASKS_POOL = {
+      feed: {
+        badge: '🍖 喂食任务',
+        items: [
+          { real: '立刻去喝一杯温水或吃点正经蛋白质食物，别拿零食敷衍自己。', isekai: '映射：替TA在酒馆端上一碗冒着热气的碎肉麦汤。' },
+          { real: '认真吃一顿不刷短视频的饭（或整理好下一顿的健康食材）。', isekai: '映射：往TA的行囊里塞进两块刚出炉的软麦面包。' }
+        ]
+      },
+      clean: {
+        badge: '🧼 清洁任务',
+        items: [
+          { real: '花 5 分钟把眼前的桌面垃圾清空，或者洗把热水脸。', isekai: '映射：帮TA打一桶热水，洗去斗篷上的泥点与汗味。' },
+          { real: '把堆在椅子上的衣服叠好归位，顺手擦一下手机屏幕。', isekai: '映射：替TA把发霉的阁楼木窗推开通风，换上干爽稻草。' }
+        ]
+      },
+      heal: {
+        badge: '💊 治病疗伤任务',
+        items: [
+          { real: '起身拉伸肩颈与背部 3 分钟，做 10 次深慢呼吸。', isekai: '映射：在药铺换来一包止痛草药，替TA敷在酸痛处。' },
+          { real: '远离屏幕闭目养神 5 分钟，或者按时吃药/补充维C。', isekai: '映射：熬好一碗苦涩却管用的驱寒草药汤，让TA发汗退烧。' }
+        ]
+      },
+      cheer: {
+        badge: '🎲 提振心情任务',
+        items: [
+          { real: '推开窗看一眼外面的天空，或者去楼下慢走 5 分钟透透气。', isekai: '映射：陪TA在城墙根看一场日落，顺手摸了摸路过的流浪猫。' },
+          { real: '听完一首你真正喜欢的歌，什么工作账单都先别想。', isekai: '映射：酒馆吟游诗人拨响了鲁特琴，TA的眉头终于舒展开来。' }
+        ]
+      }
     };
 
-    function clampVital(v) { return Math.max(0, Math.min(100, Math.round(v))); }
-
-    function triggerCareTask(type) {
-      if (!state.life.alive) return showToast('当前旅人已逝去，请先迎接下一位旅人。', 'warn');
-      if (state.activeTask) return showToast('当前已有进行中的限时照料任务，请先完成或放弃。', 'warn');
-
-      const durMin = Number(document.getElementById('select-task-duration').value) || 30;
-      const pool = LOCAL_CARE_TASKS[type] || LOCAL_CARE_TASKS.feed;
-      const picked = pool[Math.floor(Math.random() * pool.length)];
+    function startCareTask(type) {
+      if (!state.life.alive) {
+        showToast('TA 已经倒下了，请先迎接下一位旅人', 'warn');
+        return;
+      }
+      if (state.activeTask) {
+        showToast('当前已有进行中的限时照料任务，请先完成或放弃', 'warn');
+        return;
+      }
+      const pool = CARE_TASKS_POOL[type];
+      if (!pool) return;
+      const pick = pool.items[Math.floor(Math.random() * pool.items.length)];
+      const mins = parseInt(document.getElementById('select-task-duration').value, 10) || 30;
 
       state.activeTask = {
         id: `task_${Date.now()}`,
         type,
-        label: CARE_META[type].label,
-        realTask: picked.real,
-        isekaiDesc: picked.isekai,
-        durationMin: durMin,
-        expiresAt: Date.now() + durMin * 60 * 1000
+        label: pool.badge,
+        realTask: pick.real,
+        isekaiDesc: pick.isekai,
+        durationMin: mins,
+        expiresAt: Date.now() + mins * 60 * 1000
       };
       audio.playSync();
       saveState();
       renderAll();
-      showToast(`已派发限时 ${durMin} 分钟的现实照料任务，请在倒计时归零前完成！`, 'info');
+      showToast(`已派发限时照料任务（${mins}分钟内完成）`, 'info');
     }
 
-    function completeActiveTask() {
+    function completeCareTask() {
       if (!state.activeTask || !state.life.alive) return;
       const t = state.activeTask;
+      const L = state.life;
       if (t.type === 'feed') {
-        state.life.hunger = clampVital(state.life.hunger + 28);
-        state.life.mood = clampVital(state.life.mood + 6);
-        state.todayCareLog.push('吃到了热乎饭食');
+        L.hunger = clamp(L.hunger + 28, 0, 100);
+        L.mood = clamp(L.mood + 6, 0, 100);
+        state.todayCareLog.push('饱餐了一顿热食');
       } else if (t.type === 'clean') {
-        state.life.hygiene = clampVital(state.life.hygiene + 32);
-        state.life.mood = clampVital(state.life.mood + 5);
-        state.todayCareLog.push('洗了个热水澡换净衣裳');
+        L.hygiene = clamp(L.hygiene + 30, 0, 100);
+        L.mood = clamp(L.mood + 6, 0, 100);
+        state.todayCareLog.push('痛快洗净了一身泥垢');
       } else if (t.type === 'heal') {
-        state.life.health = clampVital(state.life.health + 26);
-        state.life.ailment = '健康';
-        state.todayCareLog.push('敷了草药、伤病好转');
+        L.health = clamp(L.health + 26, 0, 100);
+        L.ailment = '健康';
+        state.todayCareLog.push('喝下了管用的草药汤');
       } else if (t.type === 'cheer') {
-        state.life.mood = clampVital(state.life.mood + 28);
-        state.todayCareLog.push('在暖炉边缓过劲来');
+        L.mood = clamp(L.mood + 28, 0, 100);
+        state.todayCareLog.push('在傍晚难得松了口气');
       }
 
-      // 触发像素画布 3 秒实时照料互动特效
-      theater.careFx = { type: t.type, endAt: performance.now() + 3200 };
+      theater.careFx = { type: t.type, untilTs: performance.now() + 3000 };
       state.activeTask = null;
       audio.playCareSuccess();
       saveState();
       renderAll();
-      showToast(`✨ 照料成功！${t.isekaiDesc}`, 'success');
+      showToast('✅ 现实任务完成！另一个世界的TA已收到你的照料', 'success');
     }
 
-    function failOrAbandonTask(isTimeout = false) {
+    function abandonCareTask() {
       if (!state.activeTask) return;
+      state.life.mood = clamp(state.life.mood - 5, 0, 100);
       state.activeTask = null;
-      state.life.mood = clampVital(state.life.mood - (isTimeout ? 12 : 5));
-      if (isTimeout) state.life.health = clampVital(state.life.health - 8);
-      audio.playAlarm();
-      checkPermadeath(isTimeout ? '照料任务超时未果，在孤立无援中耗尽了最后的力气' : '');
+      audio.playDiscard();
       saveState();
       renderAll();
-      showToast(isTimeout ? '⏰ 照料任务超时失败！TA 的心情与健康下降了。' : '已放弃当前照料任务（心情 -5）', 'warn');
+      showToast('已放弃照料任务（心情 -5）', 'warn');
     }
 
-    // 模拟流逝一天 / 跨天衰减与伤病判定
-    function applyDayDecay(daysPassed = 1, reasonHint = '') {
-      if (!state.life.alive) return;
-      for (let i = 0; i < daysPassed; i++) {
-        state.life.daysSurvived += 1;
-        state.life.hunger = clampVital(state.life.hunger - 26);
-        state.life.hygiene = clampVital(state.life.hygiene - 22);
-        state.life.mood = clampVital(state.life.mood - 15);
-
-        // 触发或恶化伤病
-        if (state.life.ailment !== '健康') {
-          state.life.health = clampVital(state.life.health - 22);
-        } else {
-          if (state.life.hygiene < 30 && Math.random() < 0.65) state.life.ailment = '风寒发热';
-          else if (state.life.hunger < 25 && Math.random() < 0.65) state.life.ailment = '肠胃不适';
+    function checkTaskTimerTick() {
+      if (!state.activeTask || !state.life.alive) return;
+      const remainMs = state.activeTask.expiresAt - Date.now();
+      const el = document.getElementById('task-countdown');
+      if (remainMs <= 0) {
+        state.activeTask = null;
+        state.life.mood = clamp(state.life.mood - 10, 0, 100);
+        state.life.health = clamp(state.life.health - 12, 0, 100);
+        if (state.life.ailment === '健康' && state.life.health < 65) {
+          state.life.ailment = '风寒发热';
         }
-
-        if (state.life.hunger === 0) {
-          state.life.health = clampVital(state.life.health - 30);
-        }
-        if (checkPermadeath(reasonHint || (state.life.hunger === 0 ? '长期饥饿力竭，倒在了异界寒夜里' : `因「${state.life.ailment}」久拖未治，终究没能熬过黎明`))) {
-          break;
-        }
+        audio.playAlarm();
+        checkPermadeath('限时照料任务超时，在冷雨与饥寒中彻底力竭');
+        saveState();
+        renderAll();
+        showToast('⏰ 照料任务超时！TA 的心情与健康受到惩罚', 'warn');
+        return;
       }
-      state.life.lastDecayTs = Date.now();
-      saveState();
-      renderAll();
+      if (el) {
+        const totalSec = Math.ceil(remainMs / 1000);
+        const mins = Math.floor(totalSec / 60);
+        const secs = totalSec % 60;
+        el.textContent = `${pad2(mins)}:${pad2(secs)}`;
+      }
     }
 
-    function checkPermadeath(causeText) {
-      if (!state.life.alive) return true;
-      if (state.life.health > 0) return false;
+    function applyOneDayDecay(isManualSim = false) {
+      if (!state.life.alive) {
+        if (isManualSim) showToast('当前旅人已长眠，请先点击迎接下一位旅人', 'warn');
+        return;
+      }
+      const L = state.life;
+      L.daysSurvived += 1;
+      L.hunger = clamp(L.hunger - 24, 0, 100);
+      L.hygiene = clamp(L.hygiene - 20, 0, 100);
+      L.mood = clamp(L.mood - 14, 0, 100);
+      L.lastDecayTs = Date.now();
+      state.todayCareLog = [];
 
-      // 触发硬核死亡 (Permadeath)
+      // 触发伤病判定
+      if (L.ailment === '健康') {
+        if (L.hunger < 25) L.ailment = '肠胃不适';
+        else if (L.hygiene < 25) L.ailment = '风寒发热';
+        else if (L.mood < 20) L.ailment = '轻伤拉伤';
+      }
+
+      // 扣除健康
+      let healthLoss = 0;
+      if (L.hunger === 0) healthLoss += 25;
+      else if (L.hunger < 25) healthLoss += 12;
+      if (L.hygiene < 25) healthLoss += 10;
+      if (L.ailment !== '健康') healthLoss += 15;
+      L.health = clamp(L.health - healthLoss, 0, 100);
+
+      const died = checkPermadeath(
+        L.hunger === 0 ? '长期饥饿与旧债压垮了最后一口气'
+        : L.ailment !== '健康' ? `${L.ailment}未能及时医治，倒在了异界雨夜`
+        : '身心俱疲，终究没能熬过这个冬天'
+      );
+
+      saveState();
+      renderAll();
+      if (isManualSim && !died) {
+        audio.playAlarm();
+        showToast(`⏳ 已模拟流逝 1 天（当前健康 ${L.health} · 状态：${L.ailment}）`, 'info');
+      }
+    }
+
+    function checkPermadeath(cause) {
+      if (state.life.health > 0 || !state.life.alive) return false;
       state.life.alive = false;
-      state.life.health = 0;
-      const cause = causeText || '在无人照料的冷雨夜里耗尽了最后一丝体温';
-      const lostItems = state.items.map(i => `${i.icon}${i.name}`);
-      const lostRels = state.relations.map(r => `${r.icon}${r.name}`);
-      const epitaph = `${state.character.name}（${state.character.charClass}）在这座灰扑扑的异界小城里挣扎存活了 ${state.life.daysSurvived} 天。${cause}。随其逝去，生前攒下的物件与故人也一并散入风中。`;
-
       state.life.deathCause = cause;
-      state.life.deathEpitaph = epitaph;
+      state.life.deathEpitaph = `${state.character.name}（${state.character.charClass}）在异界挣扎存活了 ${state.life.daysSurvived} 天，最终因「${cause}」长眠于冷雨之中。`;
+
+      const lostItemsCount = state.items.length;
+      const lostRelsCount = state.relations.length;
 
       state.graveyard.unshift({
         id: `grave_${Date.now()}`,
-        date: getTodayStr(),
         name: state.character.name,
         charClass: state.character.charClass,
         daysSurvived: state.life.daysSurvived,
+        diedAt: getTodayStr(),
         cause,
-        lostItems,
-        lostRelations: lostRels,
-        epitaph
+        epitaph: state.life.deathEpitaph,
+        lostItemsCount,
+        lostRelsCount
       });
 
-      // 一切拥有的全部失去
+      // Permadeath：失去一切持有物与羁绊
       state.items = [];
       state.relations = [];
       state.activeTask = null;
-      state.todayCareLog = [];
-
       audio.playDeathBell();
-      saveState();
-      renderAll();
+      theater.playing = false;
       return true;
     }
 
-    function reincarnateNewHero() {
+    function reincarnateNewTraveler() {
+      const names = ['小禾', '阿烬', '林克', '老七', '青石', '渡鸦'];
+      const nextName = names[Math.floor(Math.random() * names.length)];
+      state.character.name = nextName;
       state.life = {
         alive: true,
         daysSurvived: 1,
         hunger: 80,
         hygiene: 80,
-        health: 95,
-        mood: 75,
+        health: 100,
+        mood: 80,
         ailment: '健康',
         lastDecayTs: Date.now(),
         deathCause: '',
@@ -1719,464 +2219,117 @@ function doPost(e) {
       };
       state.items = [];
       state.relations = [];
-      state.activeTask = null;
       state.todayCareLog = [];
-      state.character.name = '新旅人';
+      state.activeTask = null;
+      audio.playCareSuccess();
       saveState();
       renderAll();
       openCreatorModal();
-      showToast('🌱 新周目已开启，请为下一位异界旅人捏脸命名。', 'success');
+      showToast(`🌱 新旅人「${nextName}」已踏入异界，可自由重新捏脸设定`, 'success');
     }
 
     /**
      * ============================================================================
-     * 模块 7：60秒 2D 像素剧场引擎 (320×180 锐利像素 + 实时状态与互动特效)
+     * 模块 9：三端表格同步（SpendPulse / STEADY / Guild GAS）与 CSV 导入
      * ============================================================================
      */
-    const theater = {
-      duration: 60,
-      time: 0,
-      playing: false,
-      speed: 1,
-      lastTs: 0,
-      lastActIdx: -1,
-      careFx: null // { type, endAt }
-    };
-
-    function px(ctx, x, y, w, h, c) {
-      ctx.fillStyle = c;
-      ctx.fillRect(Math.floor(x), Math.floor(y), Math.floor(w), Math.floor(h));
-    }
-
-    function drawProtagonist(ctx, x, y, char, opts = {}) {
-      const { pose = 'walk', t = 0, flip = false, scale = 1, showStatus = true } = opts;
-      ctx.save();
-      ctx.translate(Math.floor(x), Math.floor(y));
-      if (scale !== 1) ctx.scale(scale, scale);
-      if (flip) { ctx.translate(16, 0); ctx.scale(-1, 1); }
-
-      const hair = char.hairColor || '#23242d';
-      const cloak = char.cloakColor || '#44634b';
-      const cloakDark = shadeHex(cloak, -30);
-      const skin = '#e7c3a3';
-      const walkStep = Math.floor(t * 6.5) % 4;
-      const shiver = (showStatus && state.life.ailment !== '健康') ? (Math.floor(t * 16) % 2 === 0 ? -0.5 : 0.5) : 0;
-      const by = (pose === 'walk' || pose === 'carry') ? (walkStep % 2 === 1 ? -1 : 0) : (pose === 'sit' || pose === 'eat' ? 3 : 0);
-
-      ctx.translate(shiver, 0);
-
-      // 阴影
-      if (pose !== 'sit' && pose !== 'eat') px(ctx, 3, 21, 10, 2, 'rgba(0,0,0,0.35)');
-
-      // 背后装备
-      if (char.charClass === '剑士' && pose !== 'attack') {
-        px(ctx, 1, 4 + by, 2, 2, '#d4af63');
-        px(ctx, 2, 6 + by, 2, 2, '#9ca8b8');
-        px(ctx, 12, 13 + by, 2, 3, '#7c8899');
-      } else if (char.charClass === '佣兵') {
-        px(ctx, 1, 8 + by, 4, 8, '#6e4c32');
-        px(ctx, 2, 10 + by, 2, 2, '#d4af63');
-      } else if (char.charClass === '游侠' && pose !== 'attack') {
-        px(ctx, 1, 6 + by, 2, 10, '#8a5a36');
-      }
-
-      // 腿与靴
-      if (pose === 'sit' || pose === 'eat') {
-        px(ctx, 5, 16 + by, 7, 3, '#2c3040');
-        px(ctx, 10, 18 + by, 3, 2, '#1f1b22');
-      } else {
-        let lx = 5, rx = 9, ly = 17, ry = 17;
-        if (pose === 'walk' || pose === 'carry') {
-          if (walkStep === 1) { lx = 4; rx = 10; ly = 16; }
-          if (walkStep === 3) { lx = 6; rx = 8; ry = 16; }
-        }
-        px(ctx, lx, ly, 3, 4, '#2c3040'); px(ctx, lx, ly + 2, 3, 2, '#1f1b22');
-        px(ctx, rx, ry, 3, 4, '#2c3040'); px(ctx, rx, ry + 2, 3, 2, '#1f1b22');
-      }
-
-      // 身体与旧斗篷
-      px(ctx, 4, 9 + by, 8, 8, cloak);
-      px(ctx, 4, 9 + by, 2, 8, cloakDark);
-      px(ctx, 4, 14 + by, 8, 2, '#34261f');
-      px(ctx, 8, 14 + by, 2, 2, '#d4af63');
-      if (char.charClass === '游侠') px(ctx, 4, 9 + by, 8, 2, '#a3483b');
-
-      // 头部
-      px(ctx, 4, 2 + by, 8, 7, skin);
-      px(ctx, 7, 5 + by, 1, 2, '#1b1922');
-      px(ctx, 10, 5 + by, 1, 2, '#1b1922');
-
-      // 染病/受伤绷带
-      if (showStatus && state.life.ailment !== '健康') {
-        px(ctx, 4, 3 + by, 8, 2, '#ebe4d5');
-        px(ctx, 9, 3 + by, 2, 1, '#c84b4b');
-      }
-
-      // 头发
-      px(ctx, 3, 1 + by, 10, 3, hair);
-      px(ctx, 3, 3 + by, 2, 4, shadeHex(hair, -22));
-      if (char.hairStyle === '中长发') { px(ctx, 3, 6 + by, 2, 4, hair); px(ctx, 11, 5 + by, 2, 4, hair); }
-      if (char.hairStyle === '束发') { px(ctx, 0, 5 + by, 3, 5, hair); }
-
-      // 魔法师尖帽
-      if (char.charClass === '魔法师') {
-        px(ctx, 2, 1 + by, 12, 2, cloakDark);
-        px(ctx, 4, -2 + by, 8, 3, cloak);
-        px(ctx, 6, -4 + by, 4, 2, cloakDark);
-        px(ctx, 4, 0 + by, 8, 1, '#d4af63');
-      }
-
-      // 动作手持
-      if (pose === 'carry') {
-        px(ctx, 8, 3 + by, 10, 8, '#8a5d34');
-        px(ctx, 8, 3 + by, 10, 2, '#a87645');
-      } else if (pose === 'attack') {
-        const sw = Math.floor(t * 7) % 2;
-        if (char.charClass === '魔法师') {
-          px(ctx, 12, 4 + by, 2, 14, '#7a5131');
-          px(ctx, 11, 2 + by, 4, 3, '#6ad0ff');
-          const ox = 17 + ((t * 46) % 34);
-          px(ctx, ox, 6 + by, 4, 4, '#6ad0ff');
-        } else {
-          px(ctx, 12, sw ? 9 + by : 4 + by, sw ? 9 : 2, sw ? 2 : 8, '#e3ecf7');
-          if (sw) px(ctx, 21, 7 + by, 2, 6, '#f2d99b');
-        }
-      } else if (char.companion === '旧铜提灯' && pose !== 'sit') {
-        px(ctx, 13, 13 + by, 3, 4, '#c78c3a');
-        px(ctx, 14, 14 + by, 1, 2, '#fff1b8');
-      }
-
-      // 实时状态指示：脏污苍蝇 / 低心情乌云
-      if (showStatus) {
-        if (state.life.hygiene < 35) {
-          const fx = 6 + Math.sin(t * 9) * 5;
-          const fy = -5 + Math.cos(t * 7) * 2;
-          px(ctx, fx, fy, 2, 1, '#9ca3af');
-          px(ctx, fx + 5, fy - 2, 2, 1, '#9ca3af');
-        }
-        if (state.life.mood < 35) {
-          px(ctx, 3, -9, 10, 4, '#4b5563');
-          px(ctx, 5, -11, 6, 2, '#6b7280');
-        }
-      }
-
-      ctx.restore();
-    }
-
-    function drawCat(ctx, x, y, t, sit = false) {
-      const cx = Math.floor(x), cy = Math.floor(y);
-      const step = Math.floor(t * 7) % 2;
-      px(ctx, cx + 1, cy + 3, 6, 3, '#171923');
-      px(ctx, cx + 4, cy + 1, 4, 3, '#222534');
-      px(ctx, cx + 5, cy + 2, 1, 1, '#f0c75e');
-      if (!sit) {
-        px(ctx, cx + 1 + step, cy + 6, 1, 2, '#171923');
-        px(ctx, cx + 6 - step, cy + 6, 1, 2, '#171923');
-      }
-    }
-
-    function drawRain(ctx, t) {
-      ctx.fillStyle = 'rgba(165, 195, 232, 0.36)';
-      for (let i = 0; i < 42; i++) {
-        const rx = ((i * 37 + t * 50) % 340) - 10;
-        const ry = ((i * 23 + t * 170) % 190) - 10;
-        ctx.fillRect(Math.floor(rx), Math.floor(ry), 1, 5);
-      }
-    }
-
-    function renderDeathScene(ctx, t) {
-      px(ctx, 0, 0, 320, 180, '#0a0d16');
-      px(ctx, 0, 118, 320, 62, '#141923');
-      // 像素墓碑
-      px(ctx, 146, 86, 28, 36, '#4b5366');
-      px(ctx, 150, 82, 20, 4, '#5b6478');
-      px(ctx, 158, 92, 4, 14, '#282d3a');
-      px(ctx, 153, 96, 14, 4, '#282d3a');
-      // 熄灭的提灯
-      px(ctx, 182, 114, 6, 8, '#54412a');
-      drawRain(ctx, t);
-      ctx.fillStyle = '#d4af63';
-      ctx.font = 'bold 10px "Noto Serif SC", serif';
-      ctx.textAlign = 'center';
-      ctx.fillText(`R.I.P  ${state.character.name}`, 160, 66);
-    }
-
-    function renderTheaterCanvas() {
-      const canvas = document.getElementById('pixel-theater-canvas');
-      if (!canvas) return;
-      const ctx = canvas.getContext('2d');
-      ctx.imageSmoothingEnabled = false;
-
-      const t = theater.time;
-      if (!state.life.alive) {
-        renderDeathScene(ctx, performance.now() / 1000);
+    async function syncExternalSheets() {
+      const spRaw = (state.settings.spendPulseUrl || '').trim();
+      const stRaw = (state.settings.steadyUrl || '').trim();
+      if (!spRaw && !stRaw) {
+        showToast('请先在「设定与GAS云端」填入 SpendPulse 或 STEADY 链接', 'warn');
+        openSettingsModal();
         return;
       }
-
-      const diary = getCurrentDiary();
-      const th = diary.theater || { workScene: 'dock', mealTier: 'normal', weather: 'clear', debtCollector: false, subtitles: ['', '', '', ''] };
-      const act = Math.min(3, Math.floor(t / 15));
-      const lt = t - act * 15;
-      const char = state.character;
-
-      if (act === 0) {
-        // 第1幕：晨雾启程
-        px(ctx, 0, 0, 320, 122, th.weather === 'rain' ? '#1c2438' : '#2f2c48');
-        px(ctx, 0, 80, 320, 42, th.weather === 'rain' ? '#36435e' : '#7b5460');
-        const shift = Math.floor(lt * 14);
-        for (let i = -1; i < 6; i++) {
-          const hx = i * 76 - (shift % 76);
-          px(ctx, hx + 6, 84, 58, 42, '#2a2736');
-          px(ctx, hx + 14, 74, 42, 10, '#3b2c39');
-          px(ctx, hx + 18, 96, 8, 10, '#d9984c');
-        }
-        px(ctx, 0, 124, 320, 56, '#262836');
-        const hx = 68 + Math.min(110, lt * 7);
-        if (char.companion === '流浪黑猫') drawCat(ctx, hx - 16, 126, t, false);
-        drawProtagonist(ctx, hx, 112, char, { pose: 'walk', t });
-        if (th.weather === 'rain' || state.life.ailment !== '健康') drawRain(ctx, t);
-      } else if (act === 1) {
-        // 第2幕：白昼营生
-        const sc = th.workScene || 'dock';
-        if (sc === 'dock') {
-          px(ctx, 0, 0, 320, 90, '#466482');
-          px(ctx, 0, 88, 320, 34, '#234463');
-          px(ctx, 0, 116, 320, 64, '#5a3d28');
-          px(ctx, 26, 102, 16, 14, '#855a34');
-          const trip = (lt % 6) / 6;
-          const right = trip < 0.5;
-          const hx = right ? 70 + trip * 2 * 140 : 210 - (trip - 0.5) * 2 * 140;
-          drawProtagonist(ctx, hx, 104, char, { pose: 'carry', t, flip: !right });
-        } else if (sc === 'forest' || sc === 'alley') {
-          px(ctx, 0, 0, 320, 115, sc === 'forest' ? '#243a3d' : '#1b1924');
-          px(ctx, 0, 115, 320, 65, sc === 'forest' ? '#2c3b2a' : '#262430');
-          const hit = Math.floor(t * 7) % 2 === 1;
-          px(ctx, 198, 114 - (hit ? 4 : 0), 14, 12, hit ? '#ffffff' : (sc === 'forest' ? '#52b574' : '#855d3c'));
-          drawProtagonist(ctx, 146 + (hit ? 6 : 0), 104, char, { pose: 'attack', t });
-        } else if (sc === 'wall') {
-          px(ctx, 0, 0, 320, 116, '#405675');
-          px(ctx, 0, 72, 320, 44, '#525769');
-          px(ctx, 0, 116, 320, 64, '#4c4237');
-          drawProtagonist(ctx, 138, 104, char, { pose: 'walk', t: t * 1.6 });
-        } else if (sc === 'bookstall') {
-          px(ctx, 0, 0, 320, 122, '#2d2638');
-          px(ctx, 0, 122, 320, 58, '#363240');
-          px(ctx, 170, 98, 64, 24, '#6b472b');
-          px(ctx, 174, 92, 10, 6, '#ebe4d5'); px(ctx, 190, 92, 12, 6, '#d4af63');
-          drawProtagonist(ctx, 138, 108, char, { pose: 'idle', t });
-        } else {
-          px(ctx, 0, 0, 320, 130, '#191722');
-          px(ctx, 190, 38, 52, 40, '#182438');
-          px(ctx, 0, 130, 320, 50, '#291e18');
-          drawProtagonist(ctx, 120, 102, char, { pose: 'sit', t });
-          drawRain(ctx, t);
-        }
-      } else if (act === 2) {
-        // 第3幕：暮色食肆 + 收债人黑影
-        px(ctx, 0, 0, 320, 130, '#211719');
-        px(ctx, 28, 66, 52, 64, '#3b3740');
-        px(ctx, 42, 104 - (Math.floor(t * 8) % 3), 20, 18, '#e68c32');
-        px(ctx, 0, 130, 320, 50, '#2b1e18');
-        px(ctx, 146, 114, 86, 6, '#6e482c');
-        drawProtagonist(ctx, 124, 101, char, { pose: 'eat', t });
-
-        // 餐食精灵
-        if (th.mealTier === 'poor') {
-          px(ctx, 164, 108, 14, 6, '#634530'); px(ctx, 184, 109, 14, 5, '#8fa17c');
-        } else if (th.mealTier === 'normal') {
-          px(ctx, 164, 106, 20, 8, '#c77c3c'); px(ctx, 190, 104, 8, 10, '#69442a');
-        } else {
-          px(ctx, 162, 105, 28, 8, '#a64328'); px(ctx, 196, 103, 9, 11, '#d4af63');
-        }
-        // 若当日还旧债，右侧画出收债人黑影
-        if (th.debtCollector) {
-          px(ctx, 256, 98, 14, 28, '#10121a');
-          px(ctx, 258, 90, 10, 8, '#10121a');
-          px(ctx, 260, 93, 2, 1, '#e69d45');
-        }
-        if (char.companion === '流浪黑猫') drawCat(ctx, 88, 124, t, true);
-      } else {
-        // 第4幕：深夜油灯
-        px(ctx, 0, 0, 320, 132, '#0d1019');
-        px(ctx, 64, 28, 66, 48, '#0c1528');
-        px(ctx, 106, 36, 8, 8, '#f2dfa8');
-        px(ctx, 0, 132, 320, 48, '#1a1414');
-        px(ctx, 146, 112, 92, 6, '#4f3624');
-        drawProtagonist(ctx, 156, 98, char, { pose: 'sit', t });
-        // 油灯
-        px(ctx, 212, 104, 10, 8, '#7a5228');
-        px(ctx, 216, 98 + (Math.floor(t * 9) % 2), 2, 4, '#fff2b8');
-        ctx.fillStyle = 'rgba(235, 168, 72, 0.16)';
-        ctx.beginPath(); ctx.arc(217, 100, 34, 0, Math.PI * 2); ctx.fill();
-        if (char.companion === '流浪黑猫') drawCat(ctx, 126, 126, t, true);
-      }
-
-      // 实时照料 3 秒互动特效层
-      if (theater.careFx && performance.now() < theater.careFx.endAt) {
-        const rem = (theater.careFx.endAt - performance.now()) / 3200;
-        const rise = (1 - rem) * 28;
-        ctx.font = '14px sans-serif';
-        ctx.textAlign = 'center';
-        const iconMap = { feed: '🍞✨', clean: '🫧✨', heal: '🧪💚', cheer: '💛✨' };
-        ctx.fillText(iconMap[theater.careFx.type] || '✨', 160, 86 - rise);
-      }
-    }
-
-    function renderHeaderAvatar() {
-      const c = document.getElementById('header-avatar-canvas');
-      if (!c) return;
-      const ctx = c.getContext('2d');
-      ctx.imageSmoothingEnabled = false;
-      px(ctx, 0, 0, 36, 36, '#121622');
-      if (!state.life.alive) {
-        px(ctx, 12, 10, 12, 18, '#5b6478');
-        return;
-      }
-      drawProtagonist(ctx, 2, 6, state.character, { pose: 'idle', t: 0.4, scale: 2, showStatus: false });
-    }
-
-    function updateTheaterHUD() {
-      const sec = Math.min(60, Math.max(0, theater.time));
-      document.getElementById('theater-timeline-fill').style.width = `${(sec / 60) * 100}%`;
-      document.getElementById('theater-timecode').textContent = `${pad2(Math.floor(sec / 60))}:${pad2(Math.floor(sec % 60))} / 01:00`;
-
-      const act = Math.min(3, Math.floor(sec / 15));
-      const names = ['第一幕 · 晨雾启程', '第二幕 · 白昼营生', '第三幕 · 暮色食肆', '第四幕 · 深夜油灯'];
-      document.getElementById('theater-act-title').textContent = state.life.alive ? names[act] : '终幕 · 冷雨孤碑';
-
-      const diary = getCurrentDiary();
-      const sub = state.life.alive
-        ? ((diary.theater?.subtitles && diary.theater.subtitles[act]) || '夜灯摇曳，另一端的世界正静静运转。')
-        : (state.life.deathEpitaph || '灯火已熄，一切归于沉寂。');
-      document.getElementById('theater-subtitle').textContent = sub;
-    }
-
-    function setPlaying(flag) {
-      theater.playing = !!flag;
-      const ov = document.getElementById('btn-canvas-play');
-      document.getElementById('ui-play-icon').textContent = theater.playing ? '⏸' : '▶';
-      document.getElementById('ui-play-label').textContent = theater.playing ? '暂停' : '播放';
-      if (theater.playing) {
-        if (theater.time >= 59.9) theater.time = 0;
-        ov.classList.add('opacity-0');
-        theater.lastTs = performance.now();
-      } else {
-        ov.classList.remove('opacity-0');
-      }
-    }
-
-    const creatorPreview = { active: false, draft: null, pose: 'walk', t: 0 };
-
-    function loop(now) {
-      const dt = theater.lastTs ? Math.min(0.1, (now - theater.lastTs) / 1000) : 0.016;
-      theater.lastTs = now;
-      if (theater.playing) {
-        theater.time += dt * theater.speed;
-        if (theater.time >= 60) { theater.time = 60; setPlaying(false); }
-        updateTheaterHUD();
-      }
-      renderTheaterCanvas();
-
-      if (creatorPreview.active && creatorPreview.draft) {
-        creatorPreview.t += dt;
-        const cc = document.getElementById('creator-preview-canvas');
-        if (cc) {
-          const ctx = cc.getContext('2d');
-          ctx.imageSmoothingEnabled = false;
-          px(ctx, 0, 0, 44, 44, '#131826');
-          px(ctx, 0, 33, 44, 11, '#1e2436');
-          if (creatorPreview.draft.companion === '流浪黑猫') drawCat(ctx, 4, 26, creatorPreview.t, false);
-          drawProtagonist(ctx, 14, 12, creatorPreview.draft, { pose: creatorPreview.pose, t: creatorPreview.t, showStatus: false });
-        }
-      }
-      requestAnimationFrame(loop);
-    }
-
-    // 每秒刷新限时任务倒计时
-    setInterval(() => {
-      if (!state.activeTask) return;
-      const remMs = state.activeTask.expiresAt - Date.now();
-      if (remMs <= 0) {
-        failOrAbandonTask(true);
-        return;
-      }
-      const totalSec = Math.ceil(remMs / 1000);
-      const mm = pad2(Math.floor(totalSec / 60));
-      const ss = pad2(totalSec % 60);
-      const el = document.getElementById('task-countdown');
-      if (el) el.textContent = `${mm}:${ss}`;
-    }, 1000);
-
-    /**
-     * ============================================================================
-     * 模块 8：三端 GAS 表格同步 & RFC-4180 CSV 解析
-     * ============================================================================
-     */
-    async function syncSpendAndSteady() {
-      const spendRaw = (state.settings.spendPulseUrl || '').trim();
-      const steadyUrl = (state.settings.steadyUrl || '').trim();
-      if (!spendRaw && !steadyUrl) {
-        showToast('请先在「⚙️ 设定与GAS云端」填入 SpendPulse 或 STEADY 链接，或载入演示数据。', 'warn');
-        return;
-      }
-      const spendUrl = spendRaw
-        ? (spendRaw.includes('action=pull') ? spendRaw : (spendRaw.includes('?') ? `${spendRaw}&action=pull` : `${spendRaw}?action=pull`))
-        : '';
 
       const icon = document.getElementById('icon-quick-sync');
-      icon.classList.add('animate-spin');
+      if (icon) icon.classList.add('animate-spin');
+
       const errs = [];
-      let ok = 0;
+      let okCount = 0;
 
-      const jobs = [];
-      if (spendUrl) {
-        jobs.push(fetch(spendUrl).then(r => r.json()).then(d => {
-          if (d.status !== 'ok') throw new Error(d.message || 'SpendPulse 异常');
-          state.spendRecords = (d.records || []).map((r, i) => ({
-            id: String(r.id || `fin_${i}`), date: normalizeSpendDate(r),
-            amount: Number(r.amount) || 0, type: String(r.type || 'expense'),
-            category: String(r.category || 'other'), note: String(r.note || ''),
-            tags: Array.isArray(r.tags) ? r.tags : []
+      if (spRaw) {
+        const spUrl = spRaw.includes('action=pull') ? spRaw : (spRaw.includes('?') ? `${spRaw}&action=pull` : `${spRaw}?action=pull`);
+        try {
+          const r = await fetch(spUrl);
+          const data = await r.json();
+          if (data.status !== 'ok') throw new Error(data.message || '返回异常');
+          state.spendRecords = (data.records || []).map((x, i) => ({
+            id: String(x.id || `fin_${i}`),
+            date: normalizeSpendDate(x),
+            amount: Number(x.amount) || 0,
+            type: String(x.type || 'expense'),
+            category: String(x.category || 'other'),
+            note: String(x.note || ''),
+            tags: Array.isArray(x.tags) ? x.tags : []
           }));
-          if (d.config) state.spendConfig = d.config;
-          ok++;
-        }).catch(e => errs.push(`SpendPulse: ${e.message}`)));
+          if (data.config) {
+            state.spendConfig = {
+              budget: Number(data.config.budget) || 0,
+              currency: String(data.config.currency || '¥'),
+              fixedExpenses: Array.isArray(data.config.fixedExpenses) ? data.config.fixedExpenses : []
+            };
+          }
+          state.syncMeta.spendSource = 'GAS云端';
+          okCount++;
+        } catch (e) {
+          errs.push(`SpendPulse: ${e.message}`);
+        }
       }
-      if (steadyUrl) {
-        jobs.push(fetch(steadyUrl).then(r => r.json()).then(d => {
-          if (d.status !== 'ok') throw new Error(d.message || 'STEADY 异常');
-          state.steadyLogs = (d.logs || []).map((l, i) => ({
-            id: String(l.id || `log_${i}`), timestamp: Number(l.timestamp) || 0,
-            dateStr: String(l.dateStr || ''), category: String(l.category || 'strength'),
-            actionName: String(l.actionName || '训练'), weightKg: Number(l.weightKg) || 0,
-            reps: Number(l.reps) || 0, sets: Number(l.sets) || 0, durationMin: Number(l.durationMin) || 0,
-            bodyWeightSnap: Number(l.bodyWeightSnap) || 0, effort: String(l.effort || '适中'),
-            dose: Number(l.dose) || 0, note: String(l.note || '')
+
+      if (stRaw) {
+        try {
+          const r = await fetch(stRaw);
+          const data = await r.json();
+          if (data.status !== 'ok') throw new Error(data.message || '返回异常');
+          state.steadyLogs = (data.logs || []).map((l, i) => ({
+            id: String(l.id || `log_${i}`),
+            timestamp: Number(l.timestamp) || 0,
+            dateStr: String(l.dateStr || ''),
+            category: String(l.category || 'strength'),
+            actionName: String(l.actionName || '训练'),
+            weightKg: Number(l.weightKg) || 0,
+            reps: Number(l.reps) || 0,
+            sets: Number(l.sets) || 0,
+            durationMin: Number(l.durationMin) || 0,
+            bodyWeightSnap: Number(l.bodyWeightSnap) || 0,
+            effort: String(l.effort || '适中'),
+            dose: Number(l.dose) || 0,
+            note: String(l.note || '')
           }));
-          if (d.config) state.steadyConfig = d.config;
-          ok++;
-        }).catch(e => errs.push(`STEADY: ${e.message}`)));
+          if (data.config) {
+            state.steadyConfig = {
+              bodyWeight: Number(data.config.bodyWeight) || 89,
+              weeklyTarget: Number(data.config.weeklyTarget) || 15.5,
+              weeklyDays: Number(data.config.weeklyDays) || 4
+            };
+          }
+          state.syncMeta.steadySource = 'GAS云端';
+          okCount++;
+        } catch (e) {
+          errs.push(`STEADY: ${e.message}`);
+        }
       }
 
-      await Promise.all(jobs);
-      icon.classList.remove('animate-spin');
+      if (icon) icon.classList.remove('animate-spin');
 
-      if (ok > 0) {
-        state.syncMeta = { lastSyncAt: new Date().toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' }), source: 'GAS 云端' };
+      if (okCount > 0) {
+        state.syncMeta.lastSyncAt = new Date().toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' });
         audio.playSync();
         saveState();
         renderAll();
-        showToast('🔄 已成功同步现实表格数据！', 'success');
       }
-      if (errs.length) showToast(errs.join('；'), 'warn');
+      if (errs.length) showToast(`部分同步失败：${errs.join('；')}`, 'warn');
+      else if (okCount > 0) showToast('表格同步成功！已按 timestamp 校准并过滤异常行', 'success');
     }
 
     async function pushGuildCloud() {
       const url = (state.settings.guildGasUrl || '').trim();
-      if (!url) return showToast('请先填入本应用的 Guild GAS Web App URL', 'warn');
+      if (!url) { showToast('请先填写 Guild GAS Web App URL', 'warn'); return; }
       try {
         const res = await fetch(url, {
           method: 'POST',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
           body: JSON.stringify({
             action: 'sync_guild',
             state: {
@@ -2184,8 +2337,8 @@ function doPost(e) {
               life: state.life,
               items: state.items,
               relations: state.relations,
-              graveyard: state.graveyard,
-              discardFeedback: state.discardFeedback
+              discardFeedback: state.discardFeedback,
+              graveyard: state.graveyard
             },
             diaries: state.diaries
           })
@@ -2193,18 +2346,18 @@ function doPost(e) {
         const data = await res.json();
         if (data.status !== 'ok') throw new Error(data.message || '推送失败');
         audio.playSync();
-        showToast(`☁️ 已推送人物档案与 ${data.diaryCount || 0} 卷日记至云端表格！`, 'success');
+        showToast(`☁️ 已推送人物与 ${data.diaryCount || 0} 卷日记至云端表格`, 'success');
       } catch (e) {
-        showToast(`推送失败：${e.message}`, 'warn');
+        showToast(`云端推送失败：${e.message}`, 'warn');
       }
     }
 
     async function pullGuildCloud() {
-      const raw = (state.settings.guildGasUrl || '').trim();
-      if (!raw) return showToast('请先填入本应用的 Guild GAS Web App URL', 'warn');
-      const url = raw.includes('?') ? `${raw}&action=pull_guild` : `${raw}?action=pull_guild`;
+      const url = (state.settings.guildGasUrl || '').trim();
+      if (!url) { showToast('请先填写 Guild GAS Web App URL', 'warn'); return; }
+      const pullUrl = url.includes('action=pull_guild') ? url : (url.includes('?') ? `${url}&action=pull_guild` : `${url}?action=pull_guild`);
       try {
-        const res = await fetch(url);
+        const res = await fetch(pullUrl);
         const data = await res.json();
         if (data.status !== 'ok') throw new Error(data.message || '拉取失败');
         if (data.state) {
@@ -2212,254 +2365,504 @@ function doPost(e) {
           if (data.state.life) state.life = { ...state.life, ...data.state.life };
           if (Array.isArray(data.state.items)) state.items = data.state.items;
           if (Array.isArray(data.state.relations)) state.relations = data.state.relations;
-          if (Array.isArray(data.state.graveyard)) state.graveyard = data.state.graveyard;
           if (data.state.discardFeedback) state.discardFeedback = data.state.discardFeedback;
+          if (Array.isArray(data.state.graveyard)) state.graveyard = data.state.graveyard;
         }
-        if (data.diaries && Object.keys(data.diaries).length) state.diaries = { ...state.diaries, ...data.diaries };
+        if (data.diaries && Object.keys(data.diaries).length) {
+          state.diaries = { ...state.diaries, ...data.diaries };
+        }
         audio.playSync();
         saveState();
         renderAll();
-        showToast('☁️ 已从云端表格恢复人物与残卷！', 'success');
+        showToast('☁️ 已从云端表格恢复人物与残卷档案！', 'success');
       } catch (e) {
-        showToast(`拉取失败：${e.message}`, 'warn');
+        showToast(`云端拉取失败：${e.message}`, 'warn');
       }
     }
 
+    // RFC-4180 CSV 解析器
     function parseCSV(text) {
-      const rows = []; let row = [], f = '', inQ = false;
-      const s = text.replace(/^\uFEFF/, '');
-      for (let i = 0; i < s.length; i++) {
-        const c = s[i];
+      const rows = [];
+      let row = [], field = '', inQ = false;
+      const clean = text.replace(/^\uFEFF/, '');
+      for (let i = 0; i < clean.length; i++) {
+        const c = clean[i];
         if (inQ) {
-          if (c === '"') { if (s[i + 1] === '"') { f += '"'; i++; } else inQ = false; }
-          else f += c;
+          if (c === '"' && clean[i + 1] === '"') { field += '"'; i++; }
+          else if (c === '"') inQ = false;
+          else field += c;
         } else {
           if (c === '"') inQ = true;
-          else if (c === ',') { row.push(f); f = ''; }
+          else if (c === ',') { row.push(field); field = ''; }
           else if (c === '\r' || c === '\n') {
-            if (c === '\r' && s[i + 1] === '\n') i++;
-            row.push(f); if (row.some(x => x.trim())) rows.push(row);
-            row = []; f = '';
-          } else f += c;
+            if (c === '\r' && clean[i + 1] === '\n') i++;
+            row.push(field);
+            if (row.some(x => x.trim() !== '')) rows.push(row);
+            row = []; field = '';
+          } else field += c;
         }
       }
-      if (f || row.length) { row.push(f); if (row.some(x => x.trim())) rows.push(row); }
+      if (field || row.length) {
+        row.push(field);
+        if (row.some(x => x.trim() !== '')) rows.push(row);
+      }
       if (rows.length < 2) return [];
-      const h = rows[0].map(x => x.trim());
-      return rows.slice(1).map(r => { const o = {}; h.forEach((k, idx) => o[k] = r[idx] || ''); return o; });
+      const headers = rows[0].map(h => h.trim());
+      return rows.slice(1).map(r => {
+        const obj = {};
+        headers.forEach((h, i) => { obj[h] = r[i] !== undefined ? r[i] : ''; });
+        return obj;
+      });
     }
 
-    function importCSV(kind, file) {
+    function importCSVFile(kind, file) {
       if (!file) return;
-      const rd = new FileReader();
-      rd.onload = () => {
+      const reader = new FileReader();
+      reader.onload = () => {
         try {
-          const rows = parseCSV(String(rd.result || ''));
-          if (!rows.length) return showToast('CSV 为空', 'warn');
+          const rows = parseCSV(String(reader.result || ''));
+          if (!rows.length) throw new Error('CSV 为空');
           if (kind === 'spend_rec') {
             state.spendRecords = rows.map((r, i) => {
-              let tags = []; try { tags = JSON.parse(r.tags || '[]'); } catch (_) {}
-              return { id: String(r.id || `fin_c_${i}`), date: normalizeSpendDate(r), amount: Number(r.amount) || 0, type: r.type || 'expense', category: r.category || 'other', note: r.note || '', tags };
+              let tags = [];
+              try { tags = JSON.parse(r.tags || '[]'); } catch (_) {}
+              return { id: String(r.id || `fin_csv_${i}`), date: normalizeSpendDate(r), amount: Number(r.amount) || 0, type: r.type || 'expense', category: r.category || 'other', note: r.note || '', tags };
             });
+            state.syncMeta.spendSource = 'CSV导入';
           } else if (kind === 'spend_cfg') {
             rows.forEach(r => {
               if (r.key === 'budget') state.spendConfig.budget = Number(r.value) || 0;
-              if (r.key === 'fixedExpenses') { try { state.spendConfig.fixedExpenses = JSON.parse(r.value || '[]'); } catch (_) {} }
+              if (r.key === 'currency' && r.value) state.spendConfig.currency = r.value;
+              if (r.key === 'fixedExpenses') {
+                try { state.spendConfig.fixedExpenses = JSON.parse(r.value || '[]'); } catch (_) {}
+              }
             });
           } else if (kind === 'steady_log') {
             state.steadyLogs = rows.map((l, i) => ({
-              id: String(l.id || `log_c_${i}`), timestamp: Number(l.timestamp) || 0, dateStr: l.dateStr || '',
+              id: String(l.id || `log_csv_${i}`), timestamp: Number(l.timestamp) || 0, dateStr: l.dateStr || '',
               category: l.category || 'strength', actionName: l.actionName || '训练',
               weightKg: Number(l.weightKg) || 0, reps: Number(l.reps) || 0, sets: Number(l.sets) || 0,
               durationMin: Number(l.durationMin) || 0, bodyWeightSnap: Number(l.bodyWeightSnap) || 0,
               effort: l.effort || '适中', dose: Number(l.dose) || 0, note: l.note || ''
             }));
+            state.syncMeta.steadySource = 'CSV导入';
           } else if (kind === 'steady_cfg') {
             rows.forEach(r => {
               if (r.key === 'bodyWeight') state.steadyConfig.bodyWeight = Number(r.value) || 89;
               if (r.key === 'weeklyTarget') state.steadyConfig.weeklyTarget = Number(r.value) || 15.5;
+              if (r.key === 'weeklyDays') state.steadyConfig.weeklyDays = Number(r.value) || 4;
             });
           }
-          state.syncMeta = { lastSyncAt: new Date().toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' }), source: 'CSV导入' };
-          saveState(); renderAll();
-          showToast(`成功导入 ${file.name}`, 'success');
-        } catch (e) { showToast(`CSV 解析失败：${e.message}`, 'warn'); }
+          state.syncMeta.lastSyncAt = new Date().toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' });
+          audio.playSync();
+          saveState();
+          renderAll();
+          showToast(`成功导入 ${file.name}（${rows.length} 行）`, 'success');
+        } catch (err) {
+          showToast(`CSV 解析失败：${err.message}`, 'warn');
+        }
       };
-      rd.readAsText(file, 'utf-8');
+      reader.readAsText(file, 'utf-8');
     }
 
     /**
      * ============================================================================
-     * 模块 9：全面 UI 渲染与交互弹窗
+     * 模块 10：生成今日残卷（随机挑一指定动作 + AI 编剧 / 本地兜底 + 惊喜赋予）
      * ============================================================================
      */
-    function getAvailableDates() {
-      const set = new Set([getTodayStr(), ...Object.keys(state.diaries || {})]);
-      (state.spendRecords || []).forEach(r => set.add(normalizeSpendDate(r)));
-      (state.steadyLogs || []).forEach(l => set.add(normalizeSteadyDate(l)));
-      return [...set].sort((a, b) => b.localeCompare(a));
-    }
-
-    function getCurrentDiary() {
-      const d = state.selectedDate;
-      if (!state.diaries[d]) {
-        state.diaries[d] = buildLocalChronicle(buildDayDigest(d, state), state.character, '', state);
+    async function generateTodayDiary() {
+      if (!state.life.alive) {
+        showToast('TA 已倒下，请先迎接下一位旅人后再点亮夜灯', 'warn');
+        return;
       }
-      return state.diaries[d];
+      const btn = document.getElementById('btn-generate-diary');
+      const label = document.getElementById('ui-gen-label');
+      btn.disabled = true;
+      label.textContent = '夜灯摇曳 · 正在落笔...';
+
+      const rawActions = document.getElementById('input-directed-actions').value.trim();
+      const candidates = rawActions.split(/[、,，/\n]+/).map(s => s.trim()).filter(Boolean);
+      const pickedAction = candidates.length ? candidates[Math.floor(Math.random() * candidates.length)] : '';
+
+      const targetDate = getTodayStr();
+      const digest = buildDayDigest(targetDate, state);
+
+      let entry = null;
+      const hasKey = (state.settings.geminiApiKey || '').trim().length > 0;
+      if (hasKey) {
+        try {
+          entry = await callGeminiDiary(digest, pickedAction);
+        } catch (err) {
+          showToast(`Gemini 暂不可用（${err.message}），已切换本地编剧落笔`, 'warn');
+          entry = buildLocalChronicle(digest, state.character, pickedAction, state, true);
+        }
+      } else {
+        entry = buildLocalChronicle(digest, state.character, pickedAction, state, true);
+      }
+
+      // 处理 AI 专属惊喜赋予
+      if (entry.surprise) {
+        if (entry.surprise.kind === 'item') {
+          state.items.unshift(entry.surprise.data);
+        } else if (entry.surprise.kind === 'relation') {
+          state.relations.unshift(entry.surprise.data);
+        }
+        audio.playSurprise();
+      } else {
+        audio.playCareSuccess();
+      }
+
+      state.diaries[targetDate] = entry;
+      state.selectedDate = targetDate;
+      document.getElementById('input-directed-actions').value = '';
+
+      saveState();
+      renderAll();
+
+      // 自动从 00:00 开播新剧集
+      theater.time = 0;
+      theater.playing = true;
+      updateTheaterHUD();
+
+      btn.disabled = false;
+      label.textContent = '点燃夜灯 · 生成今日残卷';
+      showToast(pickedAction ? `🔥 今日残卷已成！采纳动作：「${pickedAction}」` : '🔥 今日残卷已成，像素剧场已自动开播', 'success');
     }
 
+    /**
+     * ============================================================================
+     * 模块 11：丢弃物品 / 断交关系弹窗（单向权限 + OOC/世界观内理由）
+     * ============================================================================
+     */
+    let pendingDiscard = null; // { kind: 'item'|'relation', id, name }
+    let selectedDiscardPreset = '';
+
+    window.openDiscardModal = function(kind, id) {
+      const list = kind === 'item' ? state.items : state.relations;
+      const obj = list.find(x => x.id === id);
+      if (!obj) return;
+      pendingDiscard = { kind, id, name: obj.name };
+
+      const presets = kind === 'item'
+        ? [
+            { id: 'ooc', label: '🚫 太奇怪 / 不符合世界观（屏蔽此类生成）', isOoc: true },
+            { id: 'pawn', label: '🪙 缺钱典当换了几个铜板', text: `把「${obj.name}」送去当铺换了几个铜板` },
+            { id: 'lost', label: '🌧️ 干活或赶路时不小心弄丢了', text: `在泥泞的路上不小心弄丢了「${obj.name}」` }
+          ]
+        : [
+            { id: 'ooc', label: '🚫 太奇怪 / 不符合世界观（屏蔽此类生成）', isOoc: true },
+            { id: 'drift', label: '🍂 道不同渐行渐远，不再往来', text: `与「${obj.name}」道不同渐行渐远` },
+            { id: 'move', label: '🧳 对方搬离了这座城', text: `「${obj.name}」收拾行囊搬离了这座城` }
+          ];
+
+      selectedDiscardPreset = presets[0].id;
+      document.getElementById('discard-modal-title').textContent = kind === 'item' ? '丢弃持有物' : '与对方断交';
+      document.getElementById('discard-modal-target').textContent = `目标：${obj.icon} ${obj.name}`;
+      document.getElementById('discard-custom-reason').value = '';
+
+      const box = document.getElementById('discard-preset-list');
+      box.innerHTML = presets.map(p => `
+        <button type="button" data-preset="${p.id}" data-ooc="${p.isOoc ? '1' : '0'}" data-text="${escapeHTML(p.text || '')}" class="discard-preset-btn w-full text-left px-3 py-2.5 rounded-xl border transition cursor-pointer ${
+          p.id === selectedDiscardPreset
+            ? 'bg-parchgold/18 border-parchgold text-parchink font-semibold'
+            : 'bg-charcoal border-slate-700 text-parchdim hover:border-slate-500'
+        }">${escapeHTML(p.label)}</button>
+      `).join('');
+
+      box.querySelectorAll('.discard-preset-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          selectedDiscardPreset = btn.dataset.preset;
+          box.querySelectorAll('.discard-preset-btn').forEach(b => {
+            const active = b.dataset.preset === selectedDiscardPreset;
+            b.className = `discard-preset-btn w-full text-left px-3 py-2.5 rounded-xl border transition cursor-pointer ${
+              active
+                ? 'bg-parchgold/18 border-parchgold text-parchink font-semibold'
+                : 'bg-charcoal border-slate-700 text-parchdim hover:border-slate-500'
+            }`;
+          });
+        });
+      });
+
+      const m = document.getElementById('modal-discard');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    };
+
+    function confirmDiscardAction() {
+      if (!pendingDiscard) return;
+      const { kind, id, name } = pendingDiscard;
+      const custom = document.getElementById('discard-custom-reason').value.trim();
+      const activeBtn = document.querySelector(`.discard-preset-btn[data-preset="${selectedDiscardPreset}"]`);
+      const isOoc = activeBtn && activeBtn.dataset.ooc === '1';
+
+      if (kind === 'item') state.items = state.items.filter(x => x.id !== id);
+      else state.relations = state.relations.filter(x => x.id !== id);
+
+      if (isOoc && !custom) {
+        if (!state.discardFeedback.oocBanned.includes(name)) state.discardFeedback.oocBanned.push(name);
+      } else {
+        const ev = custom ? `因为「${custom}」告别了「${name}」` : (activeBtn?.dataset.text || `告别了「${name}」`);
+        state.discardFeedback.inWorldEvents.push(ev);
+      }
+
+      audio.playDiscard();
+      saveState();
+      renderAll();
+      closeDiscardModal();
+      showToast(isOoc && !custom ? `已移除「${name}」并加入 OOC 屏蔽清单` : `已告别「${name}」，往后日记会记得这次离别`, 'info');
+    }
+
+    function closeDiscardModal() {
+      const m = document.getElementById('modal-discard');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+      pendingDiscard = null;
+    }
+
+    /**
+     * ============================================================================
+     * 模块 12：像素捏人弹窗 (Creator Modal)
+     * ============================================================================
+     */
+    let creatorDraft = null;
+
+    function getCreatorDraftChar() {
+      return creatorDraft || state.character;
+    }
+
+    function openCreatorModal() {
+      creatorDraft = { ...state.character };
+      document.getElementById('cr-name').value = creatorDraft.name || '';
+      document.getElementById('cr-appearance').value = creatorDraft.appearance || '';
+      document.getElementById('cr-backstory').value = creatorDraft.backstory || '';
+      renderCreatorPickers();
+      const m = document.getElementById('modal-creator');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+
+    function closeCreatorModal() {
+      const m = document.getElementById('modal-creator');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+      creatorDraft = null;
+    }
+
+    function renderCreatorPickers() {
+      if (!creatorDraft) return;
+
+      document.getElementById('cr-class-picker').innerHTML = CLASSES.map(c => `
+        <button type="button" data-val="${c.id}" class="cr-cls-btn p-2 rounded-xl border text-xs text-center transition cursor-pointer ${
+          creatorDraft.charClass === c.id ? 'bg-parchgold/20 border-parchgold text-parchgold font-bold' : 'bg-charcoal border-slate-700 text-parchdim'
+        }">
+          <div class="text-base">${c.icon}</div>
+          <div class="mt-0.5">${c.id}</div>
+        </button>
+      `).join('');
+
+      document.getElementById('cr-hair-color').innerHTML = HAIR_COLORS.map(h => `
+        <button type="button" data-val="${h.hex}" title="${h.name}" class="cr-hc-btn w-7 h-7 rounded-lg border-2 cursor-pointer transition ${
+          creatorDraft.hairColor === h.hex ? 'border-parchgold scale-110' : 'border-slate-700'
+        }" style="background:${h.hex}"></button>
+      `).join('');
+
+      document.getElementById('cr-hair-style').innerHTML = HAIR_STYLES.map(s => `
+        <button type="button" data-val="${s}" class="cr-hs-btn px-2.5 py-1.5 rounded-lg border text-xs cursor-pointer ${
+          creatorDraft.hairStyle === s ? 'bg-parchgold/20 border-parchgold text-parchgold font-bold' : 'bg-charcoal border-slate-700 text-parchdim'
+        }">${s}</button>
+      `).join('');
+
+      document.getElementById('cr-cloak-color').innerHTML = CLOAK_COLORS.map(c => `
+        <button type="button" data-val="${c.hex}" title="${c.name}" class="cr-cc-btn w-7 h-7 rounded-lg border-2 cursor-pointer transition ${
+          creatorDraft.cloakColor === c.hex ? 'border-parchgold scale-110' : 'border-slate-700'
+        }" style="background:${c.hex}"></button>
+      `).join('');
+
+      document.getElementById('cr-companion').innerHTML = COMPANIONS.map(c => `
+        <button type="button" data-val="${c}" class="cr-cp-btn px-2.5 py-1.5 rounded-lg border text-xs cursor-pointer ${
+          creatorDraft.companion === c ? 'bg-parchgold/20 border-parchgold text-parchgold font-bold' : 'bg-charcoal border-slate-700 text-parchdim'
+        }">${c}</button>
+      `).join('');
+
+      document.querySelectorAll('.cr-cls-btn').forEach(b => b.addEventListener('click', () => { creatorDraft.charClass = b.dataset.val; renderCreatorPickers(); }));
+      document.querySelectorAll('.cr-hc-btn').forEach(b => b.addEventListener('click', () => { creatorDraft.hairColor = b.dataset.val; renderCreatorPickers(); }));
+      document.querySelectorAll('.cr-hs-btn').forEach(b => b.addEventListener('click', () => { creatorDraft.hairStyle = b.dataset.val; renderCreatorPickers(); }));
+      document.querySelectorAll('.cr-cc-btn').forEach(b => b.addEventListener('click', () => { creatorDraft.cloakColor = b.dataset.val; renderCreatorPickers(); }));
+      document.querySelectorAll('.cr-cp-btn').forEach(b => b.addEventListener('click', () => { creatorDraft.companion = b.dataset.val; renderCreatorPickers(); }));
+    }
+
+    /**
+     * ============================================================================
+     * 模块 13：全量 UI 渲染与交互辅助
+     * ============================================================================
+     */
     function renderAll() {
-      const stats = computeRealityStats(state.selectedDate, state);
+      const stats = computeRealityStats(getTodayStr(), state);
 
       // 1. 顶部栏
       document.getElementById('hdr-name').textContent = state.character.name;
       document.getElementById('hdr-class').textContent = state.character.charClass;
-      document.getElementById('hdr-days').textContent = state.life.alive ? `存活 ${state.life.daysSurvived} 天` : '已逝去';
-      const hb = document.getElementById('hdr-health-badge');
-      hb.textContent = state.life.alive ? state.life.ailment : '阵亡';
-      hb.className = !state.life.alive ? 'text-blood font-bold' : (state.life.ailment === '健康' ? 'text-herb font-semibold' : 'text-amber-400 font-bold');
-      renderHeaderAvatar();
+      document.getElementById('hdr-days').textContent = state.life.alive ? `存活 ${state.life.daysSurvived} 天` : '已长眠';
+      const hdrHealth = document.getElementById('hdr-health-badge');
+      if (!state.life.alive) {
+        hdrHealth.textContent = '已故';
+        hdrHealth.className = 'text-blood font-bold';
+      } else if (state.life.ailment !== '健康') {
+        hdrHealth.textContent = state.life.ailment;
+        hdrHealth.className = 'text-amber-300 font-bold';
+      } else {
+        hdrHealth.textContent = '健康';
+        hdrHealth.className = 'text-herb font-semibold';
+      }
 
-      // 导航切换状态
+      document.getElementById('ui-audio-icon').textContent = audio.sfxEnabled ? '🔊' : '🔇';
+      document.getElementById('ui-bgm-text').textContent = audio.bgmEnabled ? '🎵 八音盒：开' : '🎵 八音盒：关';
+
+      // 徽章
+      const anomBadge = document.getElementById('badge-anomaly-desktop');
+      if (stats.quarantined.length > 0) {
+        anomBadge.textContent = stats.quarantined.length;
+        anomBadge.classList.remove('hidden');
+      } else {
+        anomBadge.classList.add('hidden');
+      }
+      const graveBadge = document.getElementById('badge-grave-desktop');
+      if (state.graveyard.length > 0) {
+        graveBadge.textContent = state.graveyard.length;
+        graveBadge.classList.remove('hidden');
+      } else {
+        graveBadge.classList.add('hidden');
+      }
+
+      // 导航激活态
       document.querySelectorAll('.nav-btn-desktop').forEach(b => {
-        const act = b.dataset.tab === state.activeTab;
-        b.className = act
-          ? 'nav-btn-desktop px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer bg-parchgold/20 text-parchgold border border-parchgold/45 flex items-center gap-1.5'
-          : 'nav-btn-desktop px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer text-parchdim hover:text-parchink flex items-center gap-1.5';
+        const active = b.dataset.tab === state.activeTab;
+        b.className = active
+          ? 'nav-btn-desktop px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer flex items-center gap-1.5 bg-parchgold/20 text-parchgold border border-parchgold/45'
+          : 'nav-btn-desktop px-3.5 py-1.5 rounded-lg text-xs font-bold transition cursor-pointer flex items-center gap-1.5 text-parchdim hover:text-parchink border border-transparent';
       });
       document.querySelectorAll('.nav-btn-mobile').forEach(b => {
-        const act = b.dataset.tab === state.activeTab;
-        b.className = act
+        const active = b.dataset.tab === state.activeTab;
+        b.className = active
           ? 'nav-btn-mobile flex flex-col items-center py-1.5 rounded-xl text-[11px] font-bold bg-parchgold/18 text-parchgold'
           : 'nav-btn-mobile flex flex-col items-center py-1.5 rounded-xl text-[11px] font-medium text-parchdim';
       });
       document.querySelectorAll('.app-view').forEach(v => v.classList.add('hidden'));
-      document.getElementById(`view-${state.activeTab}`).classList.remove('hidden');
-
-      // 异常与墓园角标
-      const ba = document.getElementById('badge-anomaly-desktop');
-      if (stats.quarantined.length > 0) { ba.textContent = stats.quarantined.length; ba.classList.remove('hidden'); }
-      else ba.classList.add('hidden');
-      const bg = document.getElementById('badge-grave-desktop');
-      if (state.graveyard.length > 0) { bg.textContent = state.graveyard.length; bg.classList.remove('hidden'); }
-      else bg.classList.add('hidden');
+      const activeSection = document.getElementById(`view-${state.activeTab}`);
+      if (activeSection) activeSection.classList.remove('hidden');
 
       // 2. 死亡卡片显隐
-      const dc = document.getElementById('death-eulogy-card');
+      const deathCard = document.getElementById('death-eulogy-card');
       if (!state.life.alive) {
-        dc.classList.remove('hidden');
+        deathCard.classList.remove('hidden');
         document.getElementById('death-headline').textContent = `${state.character.name} 倒在了异世界的冷雨中`;
         document.getElementById('death-epitaph').textContent = state.life.deathEpitaph;
-        const lastGrave = state.graveyard[0];
-        document.getElementById('death-lost-summary').textContent = lastGrave
-          ? `永久失去：物品(${lastGrave.lostItems.length ? lastGrave.lostItems.join('、') : '无'}) · 故人(${lastGrave.lostRelations.length ? lastGrave.lostRelations.join('、') : '无'})`
-          : '';
+        const latestGrave = state.graveyard[0];
+        document.getElementById('death-lost-summary').textContent = latestGrave
+          ? `本次周目失去：${latestGrave.lostItemsCount} 件持有物 · ${latestGrave.lostRelsCount} 段人际羁绊（已永久刻碑入墓园）`
+          : '一切持有物与羁绊均已随风散去。';
       } else {
-        dc.classList.add('hidden');
+        deathCard.classList.add('hidden');
       }
 
-      // 3. 剧集日期选择器
-      const dates = getAvailableDates();
-      if (!dates.includes(state.selectedDate)) state.selectedDate = dates[0];
-      const sel = document.getElementById('select-episode-date');
-      sel.innerHTML = dates.map(d => `<option value="${d}" ${d === state.selectedDate ? 'selected' : ''}>${d}${state.diaries[d] ? ' ✦' : ''}</option>`).join('');
+      // 3. 剧集下拉列表与日记展示
+      const dates = Object.keys(state.diaries).sort((a, b) => b.localeCompare(a));
+      if (!state.diaries[state.selectedDate] && dates.length) state.selectedDate = dates[0];
+      const epSelect = document.getElementById('select-episode-date');
+      epSelect.innerHTML = dates.map(d => `<option value="${d}" ${d === state.selectedDate ? 'selected' : ''}>${d}</option>`).join('');
 
-      // 4. 四维状态与限时任务
+      const ep = state.diaries[state.selectedDate];
+      if (ep) {
+        document.getElementById('diary-date-label').textContent = ep.date;
+        document.getElementById('ui-reality-roast').textContent = ep.realityRoast;
+        document.getElementById('ui-fantasy-diary').textContent = ep.fantasyDiary;
+        document.getElementById('ui-diary-source').textContent = ep.source || '本地编剧';
+        document.getElementById('ui-diary-sign').textContent = `卷末落款 · ${state.character.name}（${state.character.charClass}）`;
+        document.getElementById('ui-diary-weather').textContent = ep.weather || '微凉 · 细雨';
+
+        const actTag = document.getElementById('ui-picked-action-tag');
+        if (ep.pickedAction) {
+          actTag.textContent = `今日采纳动作：${ep.pickedAction}`;
+          actTag.classList.remove('hidden');
+        } else {
+          actTag.classList.add('hidden');
+        }
+
+        const surBanner = document.getElementById('ui-surprise-banner');
+        if (ep.surprise && ep.surprise.data) {
+          surBanner.innerHTML = `<span>✨</span><span>今日异界际遇获得${ep.surprise.kind === 'item' ? '新小物' : '新羁绊'}：<strong>${escapeHTML(ep.surprise.data.icon)} ${escapeHTML(ep.surprise.data.name)}</strong> — ${escapeHTML(ep.surprise.data.origin)}</span>`;
+          surBanner.classList.remove('hidden');
+        } else {
+          surBanner.classList.add('hidden');
+        }
+      }
+      updateTheaterHUD();
+
+      // 4. 四维生存状态与限时照料任务
       const L = state.life;
       ['hunger', 'hygiene', 'health', 'mood'].forEach(k => {
         document.getElementById(`val-${k}`).textContent = L[k];
         document.getElementById(`bar-${k}`).style.width = `${L[k]}%`;
       });
-      const ap = document.getElementById('vital-ailment-pill');
-      ap.textContent = L.alive ? L.ailment : '已阵亡';
-      ap.className = !L.alive
-        ? 'px-2 py-0.5 rounded-full text-[11px] font-sans font-bold bg-blood/25 text-rose-300 border border-blood/50'
-        : (L.ailment === '健康'
-          ? 'px-2 py-0.5 rounded-full text-[11px] font-sans font-semibold bg-herb/15 text-herb border border-herb/40'
-          : 'px-2 py-0.5 rounded-full text-[11px] font-sans font-bold bg-amber-950 text-amber-300 border border-amber-500/50');
+      const pill = document.getElementById('vital-ailment-pill');
+      pill.textContent = L.alive ? L.ailment : '已长眠';
+      pill.className = !L.alive
+        ? 'px-2 py-0.5 rounded-full text-[11px] font-sans font-semibold bg-blood/25 text-rose-300 border border-blood/50'
+        : L.ailment !== '健康'
+          ? 'px-2 py-0.5 rounded-full text-[11px] font-sans font-semibold bg-amber-500/20 text-amber-300 border border-amber-500/50'
+          : 'px-2 py-0.5 rounded-full text-[11px] font-sans font-semibold bg-herb/15 text-herb border border-herb/40';
 
       const taskBox = document.getElementById('active-care-task-box');
       if (state.activeTask && L.alive) {
         taskBox.classList.remove('hidden');
         document.getElementById('task-type-badge').textContent = state.activeTask.label;
-        document.getElementById('task-real-desc').textContent = `现实任务：${state.activeTask.realTask}`;
-        document.getElementById('task-isekai-map').textContent = `异界映射：${state.activeTask.isekaiDesc}`;
+        document.getElementById('task-real-desc').textContent = state.activeTask.realTask;
+        document.getElementById('task-isekai-map').textContent = state.activeTask.isekaiDesc;
+        checkTaskTimerTick();
       } else {
         taskBox.classList.add('hidden');
       }
 
-      // 5. 两段式日记
-      const diary = getCurrentDiary();
-      document.getElementById('diary-date-label').textContent = state.selectedDate;
-      document.getElementById('ui-reality-roast').textContent = diary.realityRoast;
-      document.getElementById('ui-fantasy-diary').textContent = diary.fantasyDiary;
-      document.getElementById('ui-diary-source').textContent = diary.isAI ? `Gemini 编剧 · ${diary.createdAt}` : `本地编剧 · ${diary.createdAt}`;
-      document.getElementById('ui-diary-sign').textContent = `卷末落款 · ${state.character.name}（${state.character.charClass}）`;
-      const wMap = { clear: '晴夜 · 微风', rain: '微凉 · 细雨', fog: '薄雾 · 暮色' };
-      document.getElementById('ui-diary-weather').textContent = wMap[diary.theater?.weather] || '晴夜 · 微风';
-
-      const paTag = document.getElementById('ui-picked-action-tag');
-      if (diary.pickedAction) {
-        paTag.textContent = `今日采纳动作：${diary.pickedAction}`;
-        paTag.classList.remove('hidden');
-      } else paTag.classList.add('hidden');
-
-      const sb = document.getElementById('ui-surprise-banner');
-      if (diary.surpriseGrant && diary.surpriseGrant.name) {
-        sb.classList.remove('hidden');
-        sb.textContent = `🎁 今日际遇惊喜：AI 赋予了${diary.surpriseGrant.kind === 'relation' ? '新羁绊' : '新持有物'}「${diary.surpriseGrant.icon || '✨'} ${diary.surpriseGrant.name}」`;
-      } else sb.classList.add('hidden');
-
-      // 6. 行囊与羁绊
+      // 5. 行囊与羁绊（仅可丢弃/断交）
       document.getElementById('count-items').textContent = `${state.items.length} 件`;
       document.getElementById('list-items').innerHTML = state.items.length === 0
-        ? `<div class="p-4 rounded-xl bg-charcoal/60 border border-slate-800 text-xs text-parchdim text-center">行囊空空，等待 AI 在某晚际遇中赋予小物件</div>`
+        ? `<div class="p-4 rounded-xl bg-charcoal/60 border border-slate-800/80 text-center text-xs text-parchdim">行囊空空，待 AI 在往后际遇中偶发赋予。</div>`
         : state.items.map(it => `
-          <div class="p-3 rounded-xl bg-charcoal/80 border border-slate-800 flex items-start justify-between gap-2">
-            <div class="min-w-0">
-              <div class="text-xs font-bold text-parchink">${escapeHTML(it.icon || '📦')} ${escapeHTML(it.name)}</div>
-              <p class="text-[11px] text-parchdim mt-1 leading-relaxed">${escapeHTML(it.origin || '')}</p>
+            <div class="p-3 rounded-xl bg-charcoal/85 border border-slate-800 flex items-start justify-between gap-2.5">
+              <div class="min-w-0">
+                <div class="font-bold text-xs text-parchink">${escapeHTML(it.icon)} ${escapeHTML(it.name)}</div>
+                <p class="text-[11px] text-parchdim mt-1 leading-relaxed">${escapeHTML(it.origin)}</p>
+              </div>
+              <button type="button" onclick="openDiscardModal('item','${it.id}')" class="px-2 py-1 rounded-lg bg-slatebox hover:bg-blood/25 border border-slate-700 hover:border-blood/50 text-[10px] text-parchdim hover:text-rose-300 shrink-0 cursor-pointer">丢弃</button>
             </div>
-            <button onclick="openDiscardModal('item','${it.id}')" class="px-2 py-1 rounded-lg bg-slatebox hover:bg-blood/25 border border-slate-700 hover:border-blood/50 text-[11px] text-parchdim hover:text-rose-300 shrink-0 cursor-pointer">丢弃</button>
-          </div>
-        `).join('');
+          `).join('');
 
       document.getElementById('count-relations').textContent = `${state.relations.length} 段`;
       document.getElementById('list-relations').innerHTML = state.relations.length === 0
-        ? `<div class="p-4 rounded-xl bg-charcoal/60 border border-slate-800 text-xs text-parchdim text-center">暂无熟人，孤身一人在这座异界小城里游荡</div>`
+        ? `<div class="p-4 rounded-xl bg-charcoal/60 border border-slate-800/80 text-center text-xs text-parchdim">孤身一人，尚无异界熟人。</div>`
         : state.relations.map(rel => `
-          <div class="p-3 rounded-xl bg-charcoal/80 border border-slate-800 flex items-start justify-between gap-2">
-            <div class="min-w-0">
-              <div class="flex items-center gap-1.5 flex-wrap">
-                <span class="text-xs font-bold text-parchink">${escapeHTML(rel.icon || '🤝')} ${escapeHTML(rel.name)}</span>
-                ${rel.subtitle ? `<span class="px-1.5 py-0.5 rounded bg-parchgold/15 text-parchgold text-[10px]">${escapeHTML(rel.subtitle)}</span>` : ''}
+            <div class="p-3 rounded-xl bg-charcoal/85 border border-slate-800 flex items-start justify-between gap-2.5">
+              <div class="min-w-0">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="font-bold text-xs text-parchink">${escapeHTML(rel.icon)} ${escapeHTML(rel.name)}</span>
+                  <span class="px-1.5 py-0.5 rounded bg-parchgold/15 text-parchgold text-[10px]">${escapeHTML(rel.subtitle || '相识')}</span>
+                </div>
+                <p class="text-[11px] text-parchdim mt-1 leading-relaxed">${escapeHTML(rel.origin)}</p>
               </div>
-              <p class="text-[11px] text-parchdim mt-1 leading-relaxed">${escapeHTML(rel.origin || '')}</p>
+              <button type="button" onclick="openDiscardModal('relation','${rel.id}')" class="px-2 py-1 rounded-lg bg-slatebox hover:bg-blood/25 border border-slate-700 hover:border-blood/50 text-[10px] text-parchdim hover:text-rose-300 shrink-0 cursor-pointer">断交</button>
             </div>
-            <button onclick="openDiscardModal('relation','${rel.id}')" class="px-2 py-1 rounded-lg bg-slatebox hover:bg-blood/25 border border-slate-700 hover:border-blood/50 text-[11px] text-parchdim hover:text-rose-300 shrink-0 cursor-pointer">断交</button>
-          </div>
-        `).join('');
+          `).join('');
 
-      // 7. 视图2：表格同步与核对
-      renderSyncTab(stats);
-
-      // 8. 视图3：往日残卷与墓园
-      renderArchiveTab();
-
-      updateTheaterHUD();
-      renderTheaterCanvas();
-    }
-
-    function renderSyncTab(stats) {
-      document.getElementById('sync-meta-line').textContent = `上次同步：${state.syncMeta.lastSyncAt} (${state.syncMeta.source}) · 所有数字在此透明核对`;
+      // 6. 表格同步与核对视图
+      document.getElementById('sync-meta-line').textContent = `上次同步：${state.syncMeta.lastSyncAt} · SpendPulse(${state.syncMeta.spendSource}) / STEADY(${state.syncMeta.steadySource})`;
       document.getElementById('sync-cycle-span').textContent = `${stats.cycle.startStr.slice(5)}~${stats.cycle.endStr.slice(5)}`;
       document.getElementById('sync-real-balance').textContent = fmtMoney(stats.realBalance, stats.cur);
       document.getElementById('sync-debt-cleared').textContent = `本周期旧债识别：${fmtMoney(stats.cycleDebt, stats.cur)}`;
       document.getElementById('sync-remain-days').textContent = `余 ${stats.cycle.remainDays} 天`;
       document.getElementById('sync-safe-daily').textContent = fmtMoney(stats.safeDaily, stats.cur);
       document.getElementById('sync-today-reg').textContent = `当日常规消费：${fmtMoney(stats.todayReg, stats.cur)}`;
-      document.getElementById('sync-week-days').textContent = `${stats.weekDays} / ${state.steadyConfig.weeklyDays || 4} 天`;
       document.getElementById('sync-week-dose').textContent = `${stats.weekDose.toFixed(2)} dose`;
+      document.getElementById('sync-week-days').textContent = `${stats.weekDays} / ${state.steadyConfig.weeklyDays || 4} 天`;
       document.getElementById('sync-bodyweight').textContent = `最新体重快照：${stats.bw.toFixed(1)} kg`;
 
       // 异常拦截区
@@ -2467,196 +2870,173 @@ function doPost(e) {
       if (stats.quarantined.length > 0) {
         qBox.classList.remove('hidden');
         document.getElementById('sync-quarantine-list').innerHTML = stats.quarantined.map(l => `
-          <div class="p-3 rounded-xl bg-charcoal/85 border border-amber-500/40 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
+          <div class="p-3 rounded-xl bg-charcoal/90 border border-amber-500/40 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
             <div>
               <span class="font-bold text-amber-200">${escapeHTML(l.actionName)}</span>
               <span class="tabular ml-2 px-1.5 py-0.5 rounded bg-blood/25 text-rose-300">sets:${l.sets} · dose:${Number(l.dose).toFixed(2)}</span>
               <span class="tabular ml-2 text-parchdim">${normalizeSteadyDate(l)}</span>
             </div>
             <div class="flex gap-2 shrink-0">
-              <button onclick="ignoreAnomaly('${l.id}')" class="px-2.5 py-1 rounded-lg bg-blood/25 text-rose-200 border border-blood/50 cursor-pointer">忽略剔除</button>
-              <button onclick="approveAnomaly('${l.id}')" class="px-2.5 py-1 rounded-lg bg-slatebox text-parchink border border-slate-600 cursor-pointer">确认无误入账</button>
+              <button type="button" onclick="quarantineIgnore('${l.id}')" class="px-2.5 py-1 rounded-lg bg-blood/25 text-rose-200 border border-blood/50 cursor-pointer">忽略剔除</button>
+              <button type="button" onclick="quarantineApprove('${l.id}')" class="px-2.5 py-1 rounded-lg bg-slatebox text-parchink border border-slate-600 cursor-pointer">放行入账</button>
             </div>
           </div>
         `).join('');
-      } else qBox.classList.add('hidden');
+      } else {
+        qBox.classList.add('hidden');
+      }
 
       // SpendPulse 列表
       document.getElementById('sync-spend-count').textContent = `${state.spendRecords.length} 笔`;
-      const sortedSpend = [...state.spendRecords].sort((a, b) => normalizeSpendDate(b).localeCompare(normalizeSpendDate(a))).slice(0, 30);
-      document.getElementById('sync-spend-list').innerHTML = sortedSpend.map(r => {
-        const debt = isOldDebt(r);
+      document.getElementById('sync-spend-list').innerHTML = [...state.spendRecords].reverse().slice(0, 30).map(r => {
+        const debt = isOldDebt(r, state);
         return `
-          <div class="p-2.5 rounded-xl bg-charcoal/75 border ${debt ? 'border-amber-600/45' : 'border-slate-800'} flex items-center justify-between gap-2 text-xs">
+          <div class="p-2.5 rounded-xl bg-charcoal/80 border ${debt ? 'border-amber-600/45' : 'border-slate-800'} flex items-center justify-between gap-2 text-xs">
             <div class="min-w-0">
               <div class="flex items-center gap-1.5">
                 <span class="tabular text-[10px] text-parchdim">${normalizeSpendDate(r)}</span>
                 <span class="font-semibold text-parchink truncate">${escapeHTML(r.note || r.category)}</span>
               </div>
               ${r.type !== 'income' ? `
-                <button onclick="toggleDebt('${r.id}')" class="mt-1 px-1.5 py-0.5 rounded text-[10px] border cursor-pointer ${debt ? 'bg-amber-500/20 text-amber-300 border-amber-500/50' : 'bg-slatebox text-parchdim border-slate-700'}">
-                  ${debt ? '🏷️ 历史旧债' : '标为旧债'}
-                </button>` : ''}
+                <button type="button" onclick="toggleDebtOverride('${r.id}')" class="mt-1 px-1.5 py-0.5 rounded text-[10px] border cursor-pointer ${
+                  debt ? 'bg-amber-500/20 border-amber-500/50 text-amber-300' : 'bg-slatebox border-slate-700 text-parchdim'
+                }">${debt ? '🏷️ 历史旧债' : '标为旧债'}</button>
+              ` : ''}
             </div>
-            <span class="tabular font-bold shrink-0 ${debt ? 'text-amber-300' : 'text-parchink'}">${fmtMoney(r.amount, stats.cur)}</span>
+            <span class="tabular font-bold shrink-0 ${r.type === 'income' ? 'text-herb' : (debt ? 'text-amber-300' : 'text-parchink')}">
+              ${r.type === 'income' ? '+' : '-'}${fmtMoney(r.amount, stats.cur)}
+            </span>
           </div>
         `;
       }).join('');
 
       // STEADY 列表
       document.getElementById('sync-steady-count').textContent = `${stats.validLogs.length} 条`;
-      const sortedSteady = [...stats.validLogs].sort((a, b) => (b.timestamp || 0) - (a.timestamp || 0)).slice(0, 30);
-      document.getElementById('sync-steady-list').innerHTML = sortedSteady.map(l => `
-        <div class="p-2.5 rounded-xl bg-charcoal/75 border border-slate-800 flex items-center justify-between gap-2 text-xs">
+      document.getElementById('sync-steady-list').innerHTML = [...stats.validLogs].reverse().slice(0, 30).map(l => `
+        <div class="p-2.5 rounded-xl bg-charcoal/80 border border-slate-800 flex items-center justify-between gap-2 text-xs">
           <div class="min-w-0">
             <div class="flex items-center gap-1.5">
               <span class="tabular text-[10px] text-parchdim">${normalizeSteadyDate(l)}</span>
-              <span class="font-bold text-parchink">${escapeHTML(l.actionName)}</span>
-              <span class="text-[10px] px-1.5 py-0.5 rounded bg-slatebox text-parchdim">${escapeHTML(l.effort)}</span>
+              <span class="font-semibold text-parchink truncate">${escapeHTML(l.actionName)}</span>
+              <span class="px-1.5 py-0.5 rounded text-[10px] bg-slatebox text-parchdim">${escapeHTML(l.effort)}</span>
             </div>
           </div>
           <span class="tabular font-bold text-parchgold shrink-0">${Number(l.dose).toFixed(2)} dose</span>
         </div>
       `).join('');
-    }
 
-    function renderArchiveTab() {
-      const keys = Object.keys(state.diaries || {}).sort((a, b) => b.localeCompare(a));
-      document.getElementById('archive-diary-count').textContent = `${keys.length} 卷`;
-      document.getElementById('archive-diary-list').innerHTML = keys.map(d => {
-        const c = state.diaries[d];
-        return `
-          <div class="p-4 rounded-xl bg-charcoal/80 border border-slate-800 hover:border-parchgold/40 transition space-y-2">
-            <div class="flex items-center justify-between gap-2">
-              <div class="flex items-center gap-2">
-                <span class="tabular font-bold text-sm text-parchgold">${d}</span>
-                ${c.pickedAction ? `<span class="text-[10px] px-1.5 py-0.5 rounded bg-candle/20 text-parchgold">🎯 ${escapeHTML(c.pickedAction)}</span>` : ''}
+      // 7. 往日残卷与墓园视图
+      document.getElementById('archive-diary-count').textContent = `${dates.length} 卷`;
+      document.getElementById('archive-diary-list').innerHTML = dates.length === 0
+        ? `<div class="py-8 text-center text-xs text-parchdim">暂无残卷记录。</div>`
+        : dates.map(d => {
+            const item = state.diaries[d];
+            return `
+              <div class="p-4 rounded-xl bg-charcoal/85 border border-slate-800 space-y-2">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="tabular font-bold text-sm text-parchgold">${escapeHTML(d)}</span>
+                    <span class="text-[11px] text-parchdim">${escapeHTML(item.weather || '')}</span>
+                  </div>
+                  <div class="flex items-center gap-2">
+                    <button type="button" onclick="replayEpisode('${d}')" class="px-2.5 py-1 rounded-lg bg-parchgold/18 hover:bg-parchgold/30 border border-parchgold/45 text-parchgold text-xs font-bold cursor-pointer">▶ 剧场重播</button>
+                    <button type="button" onclick="confirmDeleteDiary('${d}')" class="text-xs text-parchdim hover:text-rose-400 cursor-pointer">删除</button>
+                  </div>
+                </div>
+                <p class="text-xs text-parchink/90 line-clamp-2">${escapeHTML(item.realityRoast)}</p>
               </div>
-              <button onclick="replayArchiveDate('${d}')" class="px-3 py-1 rounded-lg bg-parchgold/18 hover:bg-parchgold/30 border border-parchgold/45 text-parchgold text-xs font-bold cursor-pointer">▶ 剧场重播</button>
-            </div>
-            <p class="text-xs text-parchdim leading-relaxed">${escapeHTML(c.realityRoast)}</p>
-          </div>
-        `;
-      }).join('');
+            `;
+          }).join('');
 
       document.getElementById('archive-grave-count').textContent = `${state.graveyard.length} 座`;
       document.getElementById('archive-grave-list').innerHTML = state.graveyard.length === 0
-        ? `<div class="col-span-full text-center py-8 text-xs text-parchdim">墓园尚为空地。好好照料屏幕里的TA，别让这里竖起第一块碑。</div>`
+        ? `<div class="col-span-full py-8 text-center text-xs text-parchdim">墓园尚且空旷，愿每一位异界旅人都能平安熬过寒冬。</div>`
         : state.graveyard.map(g => `
-          <div class="p-4 rounded-xl bg-[#11131b] border border-slate-700/80 space-y-2">
-            <div class="flex items-center justify-between">
-              <span class="font-serif font-bold text-base text-slate-200">🪦 ${escapeHTML(g.name)} · ${escapeHTML(g.charClass)}</span>
-              <span class="tabular text-[11px] text-parchdim">存活 ${g.daysSurvived} 天</span>
+            <div class="p-4 rounded-xl bg-[#12141c] border border-slate-700/80 space-y-2">
+              <div class="flex items-center justify-between">
+                <span class="font-serif font-bold text-sm text-slate-200">🪦 ${escapeHTML(g.name)}（${escapeHTML(g.charClass)}）</span>
+                <span class="tabular text-[11px] text-parchdim">存活 ${g.daysSurvived} 天</span>
+              </div>
+              <p class="text-xs font-serif text-parchdim leading-relaxed">${escapeHTML(g.epitaph)}</p>
+              <div class="text-[11px] text-rose-300/75 tabular">陨落于 ${escapeHTML(g.diedAt)} · 遗失 ${g.lostItemsCount} 物 / ${g.lostRelsCount} 羁绊</div>
             </div>
-            <p class="font-serif text-xs text-parchdim leading-relaxed">${escapeHTML(g.epitaph)}</p>
-            <div class="text-[11px] text-rose-300/80 pt-1 border-t border-slate-800">
-              失去物件：${g.lostItems.length ? escapeHTML(g.lostItems.join('、')) : '无'} ｜ 失去故人：${g.lostRelations.length ? escapeHTML(g.lostRelations.join('、')) : '无'}
-            </div>
-          </div>
-        `).join('');
+          `).join('');
     }
 
-    // 丢弃/断交弹窗逻辑
-    let discardCtx = null;
-    window.openDiscardModal = function(kind, id) {
-      const target = kind === 'item' ? state.items.find(x => x.id === id) : state.relations.find(x => x.id === id);
-      if (!target) return;
-      discardCtx = { kind, id, name: target.name, selectedType: 'inworld', selectedLabel: '' };
-      document.getElementById('discard-modal-title').textContent = kind === 'item' ? '丢弃持有物' : '断交 / 淡忘人际关系';
-      document.getElementById('discard-modal-target').textContent = `对象：${target.icon || ''} ${target.name}`;
-      document.getElementById('discard-custom-reason').value = '';
-
-      const presets = [
-        { type: 'ooc', label: '🌀 纯粹觉得AI生成的太奇怪 / 出戏 (OOC，以后别再提)' },
-        { type: 'inworld', label: kind === 'item' ? '🪙 手头太紧拿去典当换铜板了' : '🚪 渐行渐远不再往来' },
-        { type: 'inworld', label: '🎒 觉得累赘 / 不符合角色定位' }
-      ];
-      discardCtx.selectedLabel = presets[1].label;
-
-      const listEl = document.getElementById('discard-preset-list');
-      listEl.innerHTML = presets.map((p, idx) => `
-        <label class="flex items-center gap-2 p-2.5 rounded-xl bg-charcoal border border-slate-700 cursor-pointer hover:border-parchgold/50">
-          <input type="radio" name="discard-preset" value="${idx}" ${idx === 1 ? 'checked' : ''} class="accent-amber-500" />
-          <span class="text-parchink">${p.label}</span>
-        </label>
-      `).join('');
-
-      listEl.querySelectorAll('input').forEach(inp => {
-        inp.addEventListener('change', () => {
-          const p = presets[Number(inp.value)];
-          discardCtx.selectedType = p.type;
-          discardCtx.selectedLabel = p.label;
-        });
-      });
-
-      const m = document.getElementById('modal-discard');
-      m.classList.remove('hidden'); m.classList.add('flex');
-    };
-
-    function confirmDiscard() {
-      if (!discardCtx) return;
-      const custom = document.getElementById('discard-custom-reason').value.trim();
-      const reason = custom || discardCtx.selectedLabel;
-
-      if (discardCtx.kind === 'item') state.items = state.items.filter(x => x.id !== discardCtx.id);
-      else state.relations = state.relations.filter(x => x.id !== discardCtx.id);
-
-      if (discardCtx.selectedType === 'ooc') {
-        state.discardFeedback.oocBanned.push(discardCtx.name);
-        showToast(`已屏蔽「${discardCtx.name}」(OOC)，AI 将当作从未存在。`, 'info');
-      } else {
-        state.discardFeedback.inWorldEvents.push(`告别了「${discardCtx.name}」（理由：${reason}）`);
-        showToast(`已记录世界观内离别：「${discardCtx.name}」，下次日记将会有所呼应。`, 'info');
-      }
-
+    // 全局桥接方法（供动态列表按钮调用）
+    window.quarantineIgnore = function(id) {
+      if (!state.ignoredAnomalyIds.includes(id)) state.ignoredAnomalyIds.push(id);
       audio.playDiscard();
       saveState();
       renderAll();
-      const m = document.getElementById('modal-discard');
-      m.classList.add('hidden'); m.classList.remove('flex');
-      discardCtx = null;
+      showToast('已忽略剔除该异常训练记录', 'info');
+    };
+    window.quarantineApprove = function(id) {
+      if (!state.approvedAnomalyIds.includes(id)) state.approvedAnomalyIds.push(id);
+      audio.playSync();
+      saveState();
+      renderAll();
+      showToast('已放行该训练记录入账', 'success');
+    };
+    window.toggleDebtOverride = function(id) {
+      const rec = state.spendRecords.find(r => r.id === id);
+      if (!rec) return;
+      state.debtOverrides[id] = !isOldDebt(rec, state);
+      audio.playSync();
+      saveState();
+      renderAll();
+    };
+    window.replayEpisode = function(dateStr) {
+      state.selectedDate = dateStr;
+      state.activeTab = 'theater';
+      theater.time = 0;
+      theater.playing = true;
+      saveState();
+      renderAll();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+    window.confirmDeleteDiary = function(dateStr) {
+      openConfirmModal('删除该卷残卷？', `确定要删除 ${dateStr} 的日记与剧集档案吗？`, () => {
+        delete state.diaries[dateStr];
+        saveState();
+        renderAll();
+        showToast(`已删除 ${dateStr} 残卷`, 'info');
+      });
+    };
+
+    // Toast 与通用确认框
+    function showToast(msg, type = 'info') {
+      const root = document.getElementById('toast-root');
+      const el = document.createElement('div');
+      const cls = type === 'success'
+        ? 'bg-emerald-950/95 border-herb/60 text-emerald-100'
+        : type === 'warn'
+          ? 'bg-rose-950/95 border-blood/70 text-rose-100'
+          : 'bg-slatebox/95 border-parchgold/50 text-parchink';
+      el.className = `pointer-events-auto px-3.5 py-2.5 rounded-xl border shadow-2xl text-xs font-medium leading-relaxed transition-all duration-300 opacity-0 translate-y-2 ${cls}`;
+      el.textContent = msg;
+      root.appendChild(el);
+      requestAnimationFrame(() => el.classList.remove('opacity-0', 'translate-y-2'));
+      setTimeout(() => {
+        el.classList.add('opacity-0', 'translate-y-2');
+        setTimeout(() => el.remove(), 300);
+      }, 3200);
     }
 
-    // 捏人弹窗
-    function renderCreatorPickers() {
-      const d = creatorPreview.draft;
-      document.getElementById('cr-class-picker').innerHTML = CLASSES.map(c => `
-        <button type="button" data-v="${c.id}" class="p-2 rounded-xl border text-left cursor-pointer ${d.charClass === c.id ? 'bg-parchgold/20 border-parchgold text-parchgold' : 'bg-charcoal border-slate-700 text-parchdim'}">
-          <div class="text-xs font-bold">${c.icon} ${c.id}</div>
-          <div class="text-[10px] opacity-75">${c.desc}</div>
-        </button>`).join('');
-      document.querySelectorAll('#cr-class-picker button').forEach(b => b.onclick = () => { d.charClass = b.dataset.v; renderCreatorPickers(); });
-
-      document.getElementById('cr-hair-color').innerHTML = HAIR_COLORS.map(c => `
-        <button type="button" data-v="${c.hex}" class="flex items-center gap-1 px-2 py-1 rounded-lg border text-[11px] cursor-pointer ${d.hairColor === c.hex ? 'border-parchgold bg-parchgold/15 text-parchgold' : 'border-slate-700 bg-charcoal text-parchdim'}">
-          <span class="w-3 h-3 rounded-sm inline-block" style="background:${c.hex}"></span>${c.name}
-        </button>`).join('');
-      document.querySelectorAll('#cr-hair-color button').forEach(b => b.onclick = () => { d.hairColor = b.dataset.v; renderCreatorPickers(); });
-
-      document.getElementById('cr-hair-style').innerHTML = HAIR_STYLES.map(s => `
-        <button type="button" data-v="${s}" class="px-2.5 py-1 rounded-lg border text-[11px] cursor-pointer ${d.hairStyle === s ? 'border-parchgold bg-parchgold/15 text-parchgold' : 'border-slate-700 bg-charcoal text-parchdim'}">${s}</button>`).join('');
-      document.querySelectorAll('#cr-hair-style button').forEach(b => b.onclick = () => { d.hairStyle = b.dataset.v; renderCreatorPickers(); });
-
-      document.getElementById('cr-cloak-color').innerHTML = CLOAK_COLORS.map(c => `
-        <button type="button" data-v="${c.hex}" class="flex items-center gap-1 px-2 py-1 rounded-lg border text-[11px] cursor-pointer ${d.cloakColor === c.hex ? 'border-parchgold bg-parchgold/15 text-parchgold' : 'border-slate-700 bg-charcoal text-parchdim'}">
-          <span class="w-3 h-3 rounded-sm inline-block" style="background:${c.hex}"></span>${c.name}
-        </button>`).join('');
-      document.querySelectorAll('#cr-cloak-color button').forEach(b => b.onclick = () => { d.cloakColor = b.dataset.v; renderCreatorPickers(); });
-
-      document.getElementById('cr-companion').innerHTML = COMPANIONS.map(s => `
-        <button type="button" data-v="${s}" class="px-2.5 py-1 rounded-lg border text-[11px] cursor-pointer ${d.companion === s ? 'border-parchgold bg-parchgold/15 text-parchgold' : 'border-slate-700 bg-charcoal text-parchdim'}">${s}</button>`).join('');
-      document.querySelectorAll('#cr-companion button').forEach(b => b.onclick = () => { d.companion = b.dataset.v; renderCreatorPickers(); });
+    let confirmCallback = null;
+    function openConfirmModal(title, msg, onYes) {
+      document.getElementById('confirm-title').textContent = title;
+      document.getElementById('confirm-msg').textContent = msg;
+      confirmCallback = onYes;
+      const m = document.getElementById('modal-confirm');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
     }
-
-    function openCreatorModal() {
-      creatorPreview.draft = { ...state.character };
-      creatorPreview.active = true;
-      document.getElementById('cr-name').value = state.character.name;
-      document.getElementById('cr-appearance').value = state.character.appearance;
-      document.getElementById('cr-backstory').value = state.character.backstory;
-      renderCreatorPickers();
-      const m = document.getElementById('modal-creator');
-      m.classList.remove('hidden'); m.classList.add('flex');
+    function closeConfirmModal() {
+      const m = document.getElementById('modal-confirm');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+      confirmCallback = null;
     }
 
     function openSettingsModal() {
@@ -2666,234 +3046,172 @@ function doPost(e) {
       document.getElementById('set-steady-url').value = state.settings.steadyUrl || '';
       document.getElementById('set-guild-url').value = state.settings.guildGasUrl || '';
       const m = document.getElementById('modal-settings');
-      m.classList.remove('hidden'); m.classList.add('flex');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+    function closeSettingsModal() {
+      const m = document.getElementById('modal-settings');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+    function saveSettingsFromModal() {
+      state.settings.geminiApiKey = document.getElementById('set-gemini-key').value.trim();
+      state.settings.cycleStartDay = clamp(parseInt(document.getElementById('set-cycle-day').value, 10) || 16, 1, 28);
+      state.settings.spendPulseUrl = document.getElementById('set-spend-url').value.trim();
+      state.settings.steadyUrl = document.getElementById('set-steady-url').value.trim();
+      state.settings.guildGasUrl = document.getElementById('set-guild-url').value.trim();
+      saveState();
+      renderAll();
     }
 
-    let confirmAction = null;
-    function showConfirm(title, msg, fn) {
-      document.getElementById('confirm-title').textContent = title;
-      document.getElementById('confirm-msg').textContent = msg;
-      confirmAction = fn;
-      const m = document.getElementById('modal-confirm');
-      m.classList.remove('hidden'); m.classList.add('flex');
+    function copyTextSafe(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('📋 已复制 Guild_Code.gs 完整代码到剪贴板', 'success');
+      } catch (_) {
+        showToast('复制失败，请手动查看源码', 'warn');
+      }
+      document.body.removeChild(ta);
     }
-
-    function showToast(msg, type = 'info') {
-      const root = document.getElementById('toast-root');
-      const el = document.createElement('div');
-      const cls = type === 'success' ? 'bg-emerald-950/95 border-herb/60 text-emerald-100'
-        : type === 'warn' ? 'bg-rose-950/95 border-blood/60 text-rose-100'
-        : 'bg-slatebox/95 border-parchgold/45 text-parchink';
-      el.className = `pointer-events-auto px-3.5 py-2.5 rounded-xl border shadow-2xl text-xs leading-relaxed transition-all duration-300 opacity-0 translate-y-2 ${cls}`;
-      el.textContent = msg;
-      root.appendChild(el);
-      requestAnimationFrame(() => el.classList.remove('opacity-0', 'translate-y-2'));
-      setTimeout(() => { el.classList.add('opacity-0', 'translate-y-2'); setTimeout(() => el.remove(), 300); }, 3500);
-    }
-
-    // 全局挂载供内联按钮调用
-    window.toggleDebt = (id) => {
-      const r = state.spendRecords.find(x => x.id === id);
-      if (!r) return;
-      state.debtOverrides[id] = !isOldDebt(r);
-      saveState(); renderAll();
-    };
-    window.ignoreAnomaly = (id) => {
-      if (!state.ignoredAnomalyIds.includes(id)) state.ignoredAnomalyIds.push(id);
-      saveState(); renderAll(); showToast('已忽略剔除该异常记录', 'info');
-    };
-    window.approveAnomaly = (id) => {
-      if (!state.approvedAnomalyIds.includes(id)) state.approvedAnomalyIds.push(id);
-      saveState(); renderAll(); showToast('已放行该训练记录', 'success');
-    };
-    window.replayArchiveDate = (d) => {
-      state.selectedDate = d;
-      state.activeTab = 'theater';
-      theater.time = 0;
-      saveState(); renderAll(); setPlaying(true);
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    };
 
     /**
      * ============================================================================
-     * 模块 10：事件绑定与启动
+     * 模块 14：DOMContentLoaded 统一事件绑定与主循环启动
      * ============================================================================
      */
     document.addEventListener('DOMContentLoaded', () => {
       renderAll();
-      requestAnimationFrame(loop);
+      requestAnimationFrame(theaterLoop);
+      setInterval(checkTaskTimerTick, 1000);
+
+      document.body.addEventListener('pointerdown', () => audio.unlock(), { once: true });
 
       // 导航切换
-      document.querySelectorAll('.nav-btn-desktop, .nav-btn-mobile').forEach(b => {
-        b.addEventListener('click', () => {
-          state.activeTab = b.dataset.tab;
-          saveState(); renderAll();
+      document.querySelectorAll('.nav-btn-desktop, .nav-btn-mobile').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.activeTab = btn.dataset.tab;
+          saveState();
+          renderAll();
           window.scrollTo({ top: 0, behavior: 'smooth' });
         });
       });
 
-      // 播放控制
-      const togglePlay = () => setPlaying(!theater.playing);
-      document.getElementById('btn-play-pause').addEventListener('click', togglePlay);
-      document.getElementById('btn-canvas-play').addEventListener('click', togglePlay);
-      document.getElementById('btn-replay').addEventListener('click', () => { theater.time = 0; setPlaying(true); });
-      document.getElementById('btn-speed').addEventListener('click', e => {
-        theater.speed = theater.speed === 1 ? 2 : 1;
-        e.currentTarget.textContent = `${theater.speed}x`;
-      });
-
-      // 音效与八音盒
+      // 顶部快捷按钮
+      document.getElementById('btn-open-creator').addEventListener('click', openCreatorModal);
+      document.getElementById('btn-quick-sync').addEventListener('click', syncExternalSheets);
+      document.getElementById('btn-open-settings').addEventListener('click', openSettingsModal);
       document.getElementById('btn-audio-master').addEventListener('click', () => {
         audio.sfxEnabled = !audio.sfxEnabled;
-        document.getElementById('ui-audio-icon').textContent = audio.sfxEnabled ? '🔊' : '🔇';
-        if (audio.sfxEnabled) audio.playSync();
+        if (!audio.sfxEnabled) audio.toggleBgm(false);
+        else audio.playSync();
+        renderAll();
+        showToast(audio.sfxEnabled ? '🔊 音效已开启' : '🔇 音效已静音', 'info');
+      });
+
+      // 像素剧场控制
+      const togglePlay = () => {
+        if (theater.time >= 60) theater.time = 0;
+        theater.playing = !theater.playing;
+        updateTheaterHUD();
+      };
+      document.getElementById('btn-canvas-play').addEventListener('click', togglePlay);
+      document.getElementById('btn-play-pause').addEventListener('click', togglePlay);
+      document.getElementById('btn-replay').addEventListener('click', () => {
+        theater.time = 0;
+        theater.playing = true;
+        updateTheaterHUD();
+      });
+      document.getElementById('btn-speed').addEventListener('click', () => {
+        theater.speed = theater.speed === 1 ? 2 : 1;
+        document.getElementById('btn-speed').textContent = `${theater.speed}x`;
       });
       document.getElementById('btn-bgm-toggle').addEventListener('click', () => {
+        if (!audio.sfxEnabled) audio.sfxEnabled = true;
         audio.toggleBgm();
-        document.getElementById('ui-bgm-text').textContent = audio.bgmEnabled ? '🎵 八音盒：开' : '🎵 八音盒：关';
+        renderAll();
       });
-
-      // 时间轴点击跳转
-      const tl = document.getElementById('theater-timeline');
-      const seek = (cx) => {
-        const rect = tl.getBoundingClientRect();
-        theater.time = Math.min(1, Math.max(0, (cx - rect.left) / rect.width)) * 60;
-        updateTheaterHUD(); renderTheaterCanvas();
-      };
-      tl.addEventListener('click', e => seek(e.clientX));
-      document.querySelectorAll('.act-jump').forEach(b => b.addEventListener('click', () => {
-        theater.time = Number(b.dataset.jump) || 0;
-        updateTheaterHUD(); setPlaying(true);
-      }));
-
-      // 切换剧集日期
       document.getElementById('select-episode-date').addEventListener('change', e => {
         state.selectedDate = e.target.value;
         theater.time = 0;
-        saveState(); renderAll(); setPlaying(false);
+        saveState();
+        renderAll();
       });
-
-      // 四个限时照料任务触发
-      document.querySelectorAll('.care-trigger-btn').forEach(b => {
-        b.addEventListener('click', () => triggerCareTask(b.dataset.care));
+      document.getElementById('theater-timeline').addEventListener('click', e => {
+        const rect = e.currentTarget.getBoundingClientRect();
+        const ratio = clamp((e.clientX - rect.left) / rect.width, 0, 1);
+        theater.time = ratio * 60;
+        updateTheaterHUD();
       });
-      document.getElementById('btn-complete-task').addEventListener('click', completeActiveTask);
-      document.getElementById('btn-abandon-task').addEventListener('click', () => failOrAbandonTask(false));
-
-      // 灵感胶囊点击填入指定动作框
-      document.querySelectorAll('.action-chip').forEach(b => {
-        b.addEventListener('click', () => {
-          const box = document.getElementById('input-directed-actions');
-          const v = box.value.trim();
-          box.value = v ? `${v}、${b.textContent}` : b.textContent;
+      document.querySelectorAll('.act-jump').forEach(btn => {
+        btn.addEventListener('click', () => {
+          theater.time = Number(btn.dataset.jump) || 0;
+          theater.playing = true;
+          updateTheaterHUD();
         });
       });
 
-      // 点燃夜灯 · 生成今日残卷
-      document.getElementById('btn-generate-diary').addEventListener('click', async () => {
-        if (!state.life.alive) return showToast('当前旅人已逝去，请先迎接下一位旅人。', 'warn');
-        const btn = document.getElementById('btn-generate-diary');
-        const lbl = document.getElementById('ui-gen-label');
-        const rawAct = document.getElementById('input-directed-actions').value.trim();
-        const digest = buildDayDigest(state.selectedDate, state);
-
-        btn.disabled = true;
-        lbl.textContent = '夜灯摇曳 · 正在编织残卷...';
-
-        try {
-          let result;
-          try {
-            result = await callGeminiChronicle(digest, state.character, rawAct);
-          } catch (err) {
-            result = buildLocalChronicle(digest, state.character, rawAct, state);
-          }
-
-          // 应用 AI 专属赋予的新物品或关系
-          if (result.surpriseGrant && result.surpriseGrant.name) {
-            const sg = result.surpriseGrant;
-            if (sg.kind === 'relation') {
-              state.relations.unshift({ id: `rel_${Date.now()}`, icon: sg.icon || '🤝', name: sg.name, subtitle: sg.subtitle || '初识', origin: sg.origin || '' });
-            } else {
-              state.items.unshift({ id: `it_${Date.now()}`, icon: sg.icon || '📦', name: sg.name, origin: sg.origin || '' });
-            }
-            audio.playSurprise();
-          }
-
-          // 应用小幅状态变动
-          if (result.vitalDelta) {
-            ['hunger', 'hygiene', 'health', 'mood'].forEach(k => {
-              if (Number.isFinite(result.vitalDelta[k])) {
-                state.life[k] = clampVital(state.life[k] + result.vitalDelta[k]);
-              }
-            });
-          }
-
-          state.diaries[state.selectedDate] = result;
-          document.getElementById('input-directed-actions').value = '';
-          saveState(); renderAll();
-          theater.time = 0; setPlaying(true);
-          showToast(result.isAI ? '🕯️ Gemini 编剧已写就今日残卷，像素剧场开播！' : '🕯️ 今日残卷已落墨，像素剧场开播！', 'success');
-        } finally {
-          btn.disabled = false;
-          lbl.textContent = '点燃夜灯 · 生成今日残卷';
-        }
+      // 照料任务与转生
+      document.querySelectorAll('.care-trigger-btn').forEach(btn => {
+        btn.addEventListener('click', () => startCareTask(btn.dataset.care));
       });
+      document.getElementById('btn-complete-task').addEventListener('click', completeCareTask);
+      document.getElementById('btn-abandon-task').addEventListener('click', abandonCareTask);
+      document.getElementById('btn-reincarnate').addEventListener('click', reincarnateNewTraveler);
 
-      // 转生按钮
-      document.getElementById('btn-reincarnate').addEventListener('click', reincarnateNewHero);
-
-      // 捏人弹窗
-      document.getElementById('btn-open-creator').addEventListener('click', openCreatorModal);
-      const closeCreator = () => { creatorPreview.active = false; document.getElementById('modal-creator').classList.add('hidden'); };
-      document.getElementById('btn-close-creator').addEventListener('click', closeCreator);
-      document.getElementById('btn-cancel-creator').addEventListener('click', closeCreator);
-      document.getElementById('btn-creator-pose').addEventListener('click', () => {
-        creatorPreview.pose = creatorPreview.pose === 'walk' ? 'attack' : 'walk';
+      // 指定今日动作灵感胶囊 & 生成残卷
+      document.querySelectorAll('.action-chip').forEach(chip => {
+        chip.addEventListener('click', () => {
+          const ta = document.getElementById('input-directed-actions');
+          const txt = chip.textContent.trim();
+          ta.value = ta.value.trim() ? `${ta.value.trim()}、${txt}` : txt;
+          ta.focus();
+        });
       });
-      document.getElementById('btn-save-creator').addEventListener('click', () => {
-        state.character = {
-          ...creatorPreview.draft,
-          name: document.getElementById('cr-name').value.trim() || '阿灰',
-          appearance: document.getElementById('cr-appearance').value.trim(),
-          backstory: document.getElementById('cr-backstory').value.trim()
-        };
-        saveState(); closeCreator(); renderAll();
-        showToast(`化身「${state.character.name} · ${state.character.charClass}」设定已保存！`, 'success');
-      });
+      document.getElementById('btn-generate-diary').addEventListener('click', generateTodayDiary);
 
-      // 设定与 GAS 弹窗
-      document.getElementById('btn-open-settings').addEventListener('click', openSettingsModal);
+      // 表格同步页按钮
+      document.getElementById('btn-sync-tab-pull').addEventListener('click', syncExternalSheets);
       document.getElementById('btn-sync-tab-settings').addEventListener('click', openSettingsModal);
-      const closeSettings = () => document.getElementById('modal-settings').classList.add('hidden');
-      document.getElementById('btn-close-settings').addEventListener('click', closeSettings);
 
-      const saveSettings = () => {
-        state.settings.geminiApiKey = document.getElementById('set-gemini-key').value.trim();
-        state.settings.cycleStartDay = Math.min(28, Math.max(1, parseInt(document.getElementById('set-cycle-day').value, 10) || 16));
-        state.settings.spendPulseUrl = document.getElementById('set-spend-url').value.trim();
-        state.settings.steadyUrl = document.getElementById('set-steady-url').value.trim();
-        state.settings.guildGasUrl = document.getElementById('set-guild-url').value.trim();
+      // 捏人弹窗按钮
+      document.getElementById('btn-close-creator').addEventListener('click', closeCreatorModal);
+      document.getElementById('btn-cancel-creator').addEventListener('click', closeCreatorModal);
+      document.getElementById('btn-creator-pose').addEventListener('click', () => { theater.creatorPose++; });
+      document.getElementById('btn-save-creator').addEventListener('click', () => {
+        if (!creatorDraft) return;
+        creatorDraft.name = document.getElementById('cr-name').value.trim() || '阿灰';
+        creatorDraft.appearance = document.getElementById('cr-appearance').value.trim();
+        creatorDraft.backstory = document.getElementById('cr-backstory').value.trim();
+        state.character = { ...creatorDraft };
+        audio.playCareSuccess();
         saveState();
-      };
-      document.getElementById('btn-save-settings-only').addEventListener('click', () => { saveSettings(); closeSettings(); renderAll(); showToast('设定已保存', 'success'); });
-      document.getElementById('btn-save-sync-all').addEventListener('click', async () => { saveSettings(); closeSettings(); await syncSpendAndSteady(); });
-      document.getElementById('btn-quick-sync').addEventListener('click', syncSpendAndSteady);
-      document.getElementById('btn-sync-tab-pull').addEventListener('click', syncSpendAndSteady);
-
-      // Guild GAS 推送/拉取与复制脚本
-      document.getElementById('btn-guild-push').addEventListener('click', () => { saveSettings(); pushGuildCloud(); });
-      document.getElementById('btn-guild-pull').addEventListener('click', () => { saveSettings(); pullGuildCloud(); });
-      document.getElementById('btn-copy-guild-gs').addEventListener('click', () => {
-        const ta = document.createElement('textarea');
-        ta.value = GUILD_GAS_CODE;
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand('copy');
-        ta.remove();
-        showToast('📋 已复制完整 Guild_Code.gs 脚本，可直接粘贴进 Google Apps Script 部署！', 'success');
+        closeCreatorModal();
+        renderAll();
+        showToast('🎨 化身设定已保存，像素剧场已实时换装', 'success');
       });
 
-      // 载入演示数据 & 模拟流逝一天
+      // 设定与 GAS 弹窗按钮
+      document.getElementById('btn-close-settings').addEventListener('click', closeSettingsModal);
+      document.getElementById('btn-copy-guild-gs').addEventListener('click', () => copyTextSafe(GUILD_GAS_CODE));
+      document.getElementById('btn-guild-push').addEventListener('click', () => { saveSettingsFromModal(); pushGuildCloud(); });
+      document.getElementById('btn-guild-pull').addEventListener('click', () => { saveSettingsFromModal(); pullGuildCloud(); });
+      document.getElementById('btn-save-settings-only').addEventListener('click', () => {
+        saveSettingsFromModal();
+        audio.playSync();
+        closeSettingsModal();
+        showToast('配置已保存至本地', 'success');
+      });
+      document.getElementById('btn-save-sync-all').addEventListener('click', async () => {
+        saveSettingsFromModal();
+        closeSettingsModal();
+        await syncExternalSheets();
+      });
       document.getElementById('btn-load-demo').addEventListener('click', () => {
         const demo = buildDemoData();
         state.spendConfig = demo.spendConfig;
@@ -2902,60 +3220,75 @@ function doPost(e) {
         state.steadyLogs = demo.steadyLogs;
         state.ignoredAnomalyIds = [];
         state.approvedAnomalyIds = [];
-        state.syncMeta = { lastSyncAt: new Date().toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' }), source: '演示数据' };
-        saveState(); closeSettings(); renderAll();
-        showToast('⚡ 已载入 11/29 & 11/30 演示数据（含旧债与 200组异常拦截演示）！', 'success');
+        state.syncMeta = { lastSyncAt: '演示同构数据', spendSource: '演示数据', steadySource: '演示数据' };
+        audio.playSync();
+        saveState();
+        renderAll();
+        closeSettingsModal();
+        showToast('⚡ 已载入同构演示数据（含异常拦截与旧债示例）', 'success');
       });
-
       document.getElementById('btn-sim-next-day').addEventListener('click', () => {
-        closeSettings();
-        applyDayDecay(1);
-        if (state.life.alive) showToast(`⏳ 模拟流逝了一天（存活第 ${state.life.daysSurvived} 天），请留意四维与伤病状态！`, 'info');
+        applyOneDayDecay(true);
       });
 
-      // CSV 导入
-      document.getElementById('csv-spend-rec').addEventListener('change', e => importCSV('spend_rec', e.target.files[0]));
-      document.getElementById('csv-spend-cfg').addEventListener('change', e => importCSV('spend_cfg', e.target.files[0]));
-      document.getElementById('csv-steady-log').addEventListener('change', e => importCSV('steady_log', e.target.files[0]));
-      document.getElementById('csv-steady-cfg').addEventListener('change', e => importCSV('steady_cfg', e.target.files[0]));
+      // 4 份离线 CSV 导入
+      document.getElementById('csv-spend-rec').addEventListener('change', e => importCSVFile('spend_rec', e.target.files[0]));
+      document.getElementById('csv-spend-cfg').addEventListener('change', e => importCSVFile('spend_cfg', e.target.files[0]));
+      document.getElementById('csv-steady-log').addEventListener('change', e => importCSVFile('steady_log', e.target.files[0]));
+      document.getElementById('csv-steady-cfg').addEventListener('change', e => importCSVFile('steady_cfg', e.target.files[0]));
 
-      // JSON 导出/导入/重置
+      // JSON 导出 / 导入 / 重置
       document.getElementById('btn-export-json').addEventListener('click', () => {
         const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
         const url = URL.createObjectURL(blob);
-        const a = document.createElement('a'); a.href = url; a.download = `chronicle_nobody_${getTodayStr()}.json`; a.click();
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `guild_pixel_life_${getTodayStr()}.json`;
+        a.click();
         URL.revokeObjectURL(url);
+        showToast('已导出本地存档 JSON', 'success');
       });
       document.getElementById('input-import-json').addEventListener('change', e => {
-        const f = e.target.files[0]; if (!f) return;
-        const r = new FileReader();
-        r.onload = () => {
+        const file = e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
           try {
-            const p = JSON.parse(String(r.result || '{}'));
-            if (!p.character) throw new Error('无效存档');
-            state = { ...createInitialState(), ...p };
-            saveState(); closeSettings(); renderAll();
+            const parsed = JSON.parse(String(reader.result || '{}'));
+            if (!parsed || !parsed.character || !parsed.life) throw new Error('无效的存档文件');
+            state = { ...createInitialState(), ...parsed };
+            audio.playSync();
+            saveState();
+            renderAll();
+            closeSettingsModal();
             showToast('存档导入成功！', 'success');
-          } catch (err) { showToast(`导入失败：${err.message}`, 'warn'); }
+          } catch (err) {
+            showToast(`导入失败：${err.message}`, 'warn');
+          }
         };
-        r.readAsText(f, 'utf-8');
+        reader.readAsText(file, 'utf-8');
+        e.target.value = '';
       });
       document.getElementById('btn-reset-data').addEventListener('click', () => {
-        showConfirm('重置本地存档？', '将清空当前角色、日记与墓园并恢复初始演示状态（不影响云端表格）。', () => {
+        openConfirmModal('重置全部本地存档？', '将清空当前角色、日记、墓园与本地配置（不影响 Google Sheets 原表），确定继续？', () => {
           localStorage.removeItem(STORAGE_KEY);
           state = createInitialState();
-          closeSettings(); renderAll();
-          showToast('已重置本地存档', 'info');
+          theater.time = 0;
+          theater.playing = false;
+          closeSettingsModal();
+          renderAll();
+          showToast('本地存档已重置为初始状态', 'info');
         });
       });
 
-      // 丢弃与确认弹窗按钮
-      document.getElementById('btn-discard-cancel').addEventListener('click', () => document.getElementById('modal-discard').classList.add('hidden'));
-      document.getElementById('btn-discard-confirm').addEventListener('click', confirmDiscard);
-      document.getElementById('btn-confirm-no').addEventListener('click', () => document.getElementById('modal-confirm').classList.add('hidden'));
+      // 丢弃弹窗 & 通用确认弹窗
+      document.getElementById('btn-discard-cancel').addEventListener('click', closeDiscardModal);
+      document.getElementById('btn-discard-confirm').addEventListener('click', confirmDiscardAction);
+      document.getElementById('btn-confirm-no').addEventListener('click', closeConfirmModal);
       document.getElementById('btn-confirm-yes').addEventListener('click', () => {
-        if (typeof confirmAction === 'function') confirmAction();
-        document.getElementById('modal-confirm').classList.add('hidden');
+        const fn = confirmCallback;
+        closeConfirmModal();
+        if (typeof fn === 'function') fn();
       });
     });
   </script>
